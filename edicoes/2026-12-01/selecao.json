@@ -1,0 +1,777 @@
+{
+  "medicina": [
+    {
+      "id": "ac4d41133534",
+      "titulo": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
+      "url": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
+      "resumo": "Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health priority. To investigate this, a research team from the University of Minnesota focused on senescent cells, which are aging cells that can no longer divide to create healthy new tissue but continue to linger in the body rather than dying off.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-11-30T22:20:04+00:00",
+      "coletado_em": "2026-11-30T22:37:30.229482+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-university-of-minn.jpg",
+      "score": 6.517,
+      "cobertura": []
+    },
+    {
+      "id": "8b28be63f6d1",
+      "titulo": "Global lung cancer trial shows potential path to reduce recurrence after surgery",
+      "url": "https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html",
+      "resumo": "Promising results from a global clinical trial co-led by Trinity College Dublin professor Patrick Forde show a potential new path to reducing cancer recurrence in lung cancer patients after surgery.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-11-30T21:40:17+00:00",
+      "coletado_em": "2026-11-30T22:37:30.229482+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/clinical-trial-shows-p.jpg",
+      "score": 6.443,
+      "cobertura": []
+    },
+    {
+      "id": "23776500cee7",
+      "titulo": "Brasil inicia testes de vacinas terapêuticas contra o câncer em 2027",
+      "url": "https://jornal.usp.br/radio-usp/brasil-inicia-testes-de-vacinas-terapeuticas-contra-o-cancer-em-2027/",
+      "resumo": "Imunizantes são destinados a pacientes já diagnosticados com a doença e buscam estimular o sistema imunológico a reconhecer e combater células tumorais",
+      "fonte": "Jornal da USP",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "medicina",
+        "biologia"
+      ],
+      "publicado": "2026-11-30T18:02:52+00:00",
+      "coletado_em": "2026-11-30T22:37:30.252959+00:00",
+      "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2019/08/20190822_noticia_cancer.jpg",
+      "score": 6.385,
+      "cobertura": []
+    },
+    {
+      "id": "193283232115",
+      "titulo": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+      "url": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+      "resumo": "BioNTech has hired GSK’s top oncology researcher to be its new chief medical officer, the latest signal that the Covid-19 vaccine developer sees its future in cancer.",
+      "fonte": "STAT News",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-11-30T15:05:28+00:00",
+      "coletado_em": "2026-11-30T22:37:30.230442+00:00",
+      "imagem_feed": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2095975132-1024x576.jpg",
+      "score": 6.144,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "906aeca4f97a",
+      "titulo": "An overlooked form of motion may fill a gap in how cells move cargo",
+      "url": "https://phys.org/news/2026-11-overlooked-motion-gap-cells-cargo.html",
+      "resumo": "As you read these words, most cells in your body are moving vital materials like antibodies and RNA from the nucleus to nearby destinations where they're needed. Scientists have long thought cells moved such molecules using two methods: thermal (Brownian) motion or directed (motor-driven) motion along tiny protein fibers called cytoskeletal filaments.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-11-30T21:00:07+00:00",
+      "coletado_em": "2026-11-30T22:37:30.231244+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/cells-1.jpg",
+      "score": 5.871,
+      "cobertura": []
+    },
+    {
+      "id": "71fd3b6db697",
+      "titulo": "Understanding how the genome keeps 'rogue' DNA in check",
+      "url": "https://phys.org/news/2026-11-genome-rogue-dna.html",
+      "resumo": "Scientists in the laboratory of Ali Shilatifard, Ph.D., the Robert Francis Furchgott Professor and chair of Biochemistry and Molecular Genetics, have uncovered new details about how a key enzyme silences genetic elements, according to new research that challenges the conventional understanding of genome regulation.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-11-30T20:40:08+00:00",
+      "coletado_em": "2026-11-30T22:37:30.231244+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/understanding-how-the.jpg",
+      "score": 5.836,
+      "cobertura": []
+    },
+    {
+      "id": "2c496e0db5f8",
+      "titulo": "Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart",
+      "url": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
+      "resumo": "For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-11-30T21:40:12+00:00",
+      "coletado_em": "2026-11-30T22:37:30.231244+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/engineered-microbes-ca.jpg",
+      "score": 5.443,
+      "cobertura": []
+    },
+    {
+      "id": "12bcc21df0ad",
+      "titulo": "Gene family lost during vertebrate evolution helps newts regrow limbs",
+      "url": "https://phys.org/news/2026-11-gene-family-lost-vertebrate-evolution.html",
+      "resumo": "Researchers at the University of Tsukuba have discovered that nsCCN, previously thought to be a CCN family gene unique to newts, belongs to a newly identified group of genes called the CCN-like family. This gene family is absent from mammals and other amniotes but has been retained in amphibians. The researchers also found that nsCCN is expressed in thrombocytes, the nonmammalian counterparts of platelets, and contributes to the early stages of limb regeneration.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-11-30T21:20:08+00:00",
+      "coletado_em": "2026-11-30T22:37:30.231244+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/gene-family-lost-durin.jpg",
+      "score": 5.406,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "b0cea2792c89",
+      "titulo": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+      "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+      "resumo": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits. The post MassRobotics, AWS, NVIDIA seeking physical AI startups appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-11-30T21:27:48+00:00",
+      "coletado_em": "2026-11-30T22:37:30.233395+00:00",
+      "imagem_feed": null,
+      "score": 5.27,
+      "cobertura": []
+    },
+    {
+      "id": "cad51ee3cdb7",
+      "titulo": "Samsung pode lançar seu primeiro robô humanoide em janeiro",
+      "url": "https://tecnoblog.net/noticias/samsung-pode-lancar-seu-primeiro-robo-humanoide-em-janeiro/",
+      "resumo": "Protótipo já teria sido demonstrado ao conselho da empresa. Apresentação pública deve acontecer na CES 2027, em Las Vegas. Samsung pode lançar seu primeiro robô humanoide em janeiro",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-11-30T17:49:13+00:00",
+      "coletado_em": "2026-11-30T22:37:30.257359+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2023/01/samsung-capa-5.png",
+      "score": 5.265,
+      "cobertura": []
+    },
+    {
+      "id": "5242669ea944",
+      "titulo": "China imposes export controls on robotics",
+      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "resumo": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations. The post China imposes export controls on robotics appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-11-30T21:04:29+00:00",
+      "coletado_em": "2026-11-30T22:37:30.233395+00:00",
+      "imagem_feed": null,
+      "score": 5.229,
+      "cobertura": []
+    },
+    {
+      "id": "731bc525b1cd",
+      "titulo": "China restringe exportação de robôs com pernas e tecnologias relacionadas",
+      "url": "https://olhardigital.com.br/2026/11/30/robotica/china-restringe-exportacao-de-robos-com-pernas-e-tecnologias-relacionadas/",
+      "resumo": "Medida começa a valer em dezembro e abrange robôs quadrúpedes, humanoides, modelos com rodas e pernas e componentes O post China restringe exportação de robôs com pernas e tecnologias relacionadas apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "robotica",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-11-30T19:11:18+00:00",
+      "coletado_em": "2026-11-30T22:37:30.255521+00:00",
+      "imagem_feed": null,
+      "score": 5.09,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "9c935575e338",
+      "titulo": "[$] DNF4 and modularity slated to go away in Fedora 46",
+      "url": "https://lwn.net/Articles/1108358/",
+      "resumo": "The Fedora Project switched to DNF5 , a C++ rewrite of the DNF package manager , with the Fedora 41 release in October 2024. However, remnants of the legacy DNF4 stack remain in the distribution as well as throughout the tooling used to build and release Fedora Linux. This will require more planning and porting work before the DNF4 components are removed for good. After a few weeks of deliberation and discussion, the Fedora Engineering Steering Committee (FESCo) has given the green light to move forward with a change proposal to finally remove the legacy DNF4 software stack as well as the support for the modularity initiative that allowed multiple components with different lifecycles.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-11-30T16:25:11+00:00",
+      "coletado_em": "2026-11-30T22:37:30.234744+00:00",
+      "imagem_feed": null,
+      "score": 5.448,
+      "cobertura": []
+    },
+    {
+      "id": "bb60ecb806f6",
+      "titulo": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "resumo": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+      "fonte": "GitHub Blog",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-11-30T16:00:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.233908+00:00",
+      "imagem_feed": null,
+      "score": 5.414,
+      "cobertura": []
+    },
+    {
+      "id": "06d332a91803",
+      "titulo": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-11-30T17:00:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.234032+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/11/java-news-roundup-nov23-2026/en/headerimage/java-news-roundup-image-1796057541963.jpg",
+      "score": 5.145,
+      "cobertura": []
+    },
+    {
+      "id": "1b819ce6dafb",
+      "titulo": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "resumo": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-11-30T20:13:36+00:00",
+      "coletado_em": "2026-11-30T22:37:30.234273+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+      "score": 5.091,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "bb6d38490540",
+      "titulo": "Grab an all-AMD RX 9070 XT gaming PC for $600 off",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-all-amd-rx-9070-xt-gaming-pc-for-usd600-off-packs-a-ryzen-7-7800x3d-and-32-gb-of-ddr5-ram",
+      "resumo": "The iBuypower RDY Element 9 Pro R08V2 is an all-AMD rig with a Ryzen 7 7800X3D processor, an RX 9070 XT graphics card, and 32 GB of RAM currently going for a mere $2,349 with promo code CYBERWEEK.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-11-30T22:26:26+00:00",
+      "coletado_em": "2026-11-30T22:37:30.235407+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/pi9ztE6gzZ9xFXrMC9ecfC-1920-80.png",
+      "score": 5.679,
+      "cobertura": []
+    },
+    {
+      "id": "4e1f8ba91ed1",
+      "titulo": "NVIDIA é acusada de distribuir livros piratas via torrent e repassá-los à Adobe",
+      "url": "https://canaltech.com.br/mercado/nvidia-e-acusada-de-distribuir-livros-piratas-via-torrent-e-repassa-los-a-adobe/",
+      "resumo": "NVIDIA é acusada de distribuir livros piratas via torrent e repassá-los à Adobe A Adobe foi identificada como uma das empresas que supostamente receberam livros piratas da NVIDIA para o desenvolvimento de tecnologias de inteligência artificial (IA). A acusação consta em uma nova versão pública de uma ação judicial movida por escritores contra a fabricante de chips nos Estados Unidos. O documento, protocolado na última terça-feira (24) e divulgado pelo portal TorrentFreak na quarta-feira (25), também acusa a NVIDIA de distribuir obras protegidas por direitos autorais por meio do protocolo BitTorrent. O processo teve início em março de 2024, quando escritores acusaram a NVIDIA de utilizar livros pirateados no treinamento de seus modelos de IA. Uma versão da petição apresentada em julho deste ano já mencionava o compartilhamento de obras com parceiros comerciais, mas mantinha os nomes das empresas sob sigilo. As novas acusações ainda não foram julgadas. A Adobe é mencionada como suposta destinatária dos materiais, mas não figura como ré neste processo. O Canaltech entrou em contato com a Adobe e aguarda um posicionamento da empresa. O texto será atualizado caso haja resposta. O que a ",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-11-30T21:03:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/bW8Me4rS8_RlxRkSZD-c7r4x88o=/1200x675/smart/filters:format(webp):quality(85)/486c9595-4175-434e-9999-3fd4ddf2b81f.png",
+      "score": 5.426,
+      "cobertura": []
+    },
+    {
+      "id": "9b8ee8733904",
+      "titulo": "Save $400 on Apple Macbook Air 13 with M5 chip and 1TB of storage",
+      "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+      "resumo": "Grab a high-end MacBook Air 13 config with the M5 chip, 24 GB of unified memory, and 1 TB of storage for $400 off.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-11-30T19:25:53+00:00",
+      "coletado_em": "2026-11-30T22:37:30.235407+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/QNatkfe5Ei67Q9vmpwwRPd-1920-80.jpg",
+      "score": 5.363,
+      "cobertura": []
+    },
+    {
+      "id": "4f086f5ac6bd",
+      "titulo": "GPU integrada do Intel Razor Lake-AX pode igualar uma RTX 5070 Ti de notebook",
+      "url": "https://canaltech.com.br/hardware/gpu-integrada-do-intel-razor-lake-ax-pode-igualar-uma-rtx-5070-ti-de-notebook/",
+      "resumo": "GPU integrada do Intel Razor Lake-AX pode igualar uma RTX 5070 Ti de notebook Uma RTX 5070 Ti para notebook é capaz de rodar qualquer jogo pesado em 1440p entregando muito desempenho. Imagina esse nível de performance gráfica, mas de forma integrada no processador; esse pode ser o caso da iGPU da futura série Razor Lake-AX da Intel , segundo um novo rumor. Essa capacidade a colocaria no topo dos gráficos integrados, embora ainda esteja um pouco longe de chegar. Para efeitos de comparação, as APUs Ryzen Halo da AMD equipadas com gráficos Radeon 8060S e 8065S operam no patamar entre uma RTX 5060 e uma RTX 5060 Ti de notebook, enquanto a plataforma NVIDIA RTX Spark atual empata com a RTX 5070 mobile. Como a RTX 5070 Ti mobile é entre 20% e 30% mais rápida que a RTX 5070 padrão, o chip da Intel assumiria a liderança isolada entre as soluções integradas disponíveis hoje . iGPU robusta com 32 núcleos Xe3P Esse salto será impulsionado pela arquitetura gráfica Xe3P, prevista para estrear em versões de 16 e 32 núcleos na família Razor Lake-AX . Embora o Razor Lake-AX precise dividir seu limite térmico entre núcleos de CPU (Coyote Cove e Arctic Wolf), controladores e até 192 GB de memória un",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-11-30T13:07:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/U2fTH_SZuwwDuse9kRfurZ8BfNc=/1200x675/smart/filters:format(webp):quality(85)/59809310-587c-429a-bc32-afe412a7e1ac.jpg",
+      "score": 5.255,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "131208538a85",
+      "titulo": "Hubble Studies Galaxy Similar to Milky Way",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "resumo": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
+      "fonte": "NASA",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-11-30T16:16:57+00:00",
+      "coletado_em": "2026-11-30T22:37:30.236226+00:00",
+      "imagem_feed": null,
+      "score": 5.887,
+      "cobertura": []
+    },
+    {
+      "id": "6c057fa72415",
+      "titulo": "Star Wars: Starfighter ganha primeiro trailer com Ryan Gosling e sabre de luz",
+      "url": "https://canaltech.com.br/entretenimento/star-wars-starfighter-ganha-primeiro-trailer-com-ryan-gosling-e-sabre-de-luz/",
+      "resumo": "Star Wars: Starfighter ganha primeiro trailer com Ryan Gosling e sabre de luz A Lucasfilm divulgou nesta segunda-feira (30) o primeiro trailer de Star Wars: Starfighter , spin-off da clássica franquia. Estrelado por Ryan Gosling (La La Land e Barbie), o longa contará a história de Kade Auberon — um piloto que é escolhido para defender uma criança (Flynn Gray, de Wandinha e Ursinho Pooh: Sangue e Mel 2). Parte da prévia gira em torno do mistério sobre quem é o jovem e por que sua mãe (interpretada por Amy Adams, de A Chegada e O Homem de Aço) escolheu justamente Auberon para a missão. A partir desta tarefa, ele precisa trocar sua vida de farra e lutas clandestinas para manter a segurança do menino. Apesar de não informar o que desejam com o personagem de Gray, o vídeo mostra Matt Smith (A Casa do Dragão e Doctor Who) e Mia Goth (Pearl e Frankenstein) como alguns dos vilões que o caçam. Inclusive, em determinado momento aparece a mão de um Sith — com um emblemático sabre de luz vermelho. De acordo com a Lucasfilm, Star Wars: Starfighter estreará em maio de 2027 . A proposta é apresentar uma nova fase da franquia nos cinemas, que seja capaz tanto de se reaproximar dos fãs dos filmes a",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-11-30T19:44:12+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/6I5JYuP-PwaQhnpyLE1iHDo1FcQ=/1200x675/smart/filters:format(webp):quality(85)/60bfa217-790f-4240-9ab1-7e9c2b3217dd.jpeg",
+      "score": 5.793,
+      "cobertura": [
+        "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights"
+      ]
+    },
+    {
+      "id": "e56d8f4aa3a9",
+      "titulo": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
+      "url": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
+      "resumo": "After \"The Mandalorian & Grogu\" failed to impress, Star Wars is plotting a return to the big screen that’s leaving familiar territory behind.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-11-30T18:11:28+00:00",
+      "coletado_em": "2026-11-30T22:37:30.237208+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/M2HYAonpaKUHGMhkMgEz5o-1920-80.jpg",
+      "score": 5.448,
+      "cobertura": [
+        "https://canaltech.com.br/entretenimento/star-wars-starfighter-ganha-primeiro-trailer-com-ryan-gosling-e-sabre-de-luz/"
+      ]
+    },
+    {
+      "id": "07871818d652",
+      "titulo": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
+      "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
+      "resumo": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-11-30T22:00:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.237208+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/pAoB9EuGmd5ugEnbanD4cF-1920-80.png",
+      "score": 5.329,
+      "cobertura": []
+    }
+  ],
+  "quantica": [
+    {
+      "id": "8e28760ced59",
+      "titulo": "French National Quantum Update: November 2026",
+      "url": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+      "resumo": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice & Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French companies also expanded their research and commercial ties in Europe, the Gulf […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-11-30T09:25:58+00:00",
+      "coletado_em": "2026-11-30T22:37:30.238000+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/11/November-2026.png",
+      "score": 5.633,
+      "cobertura": []
+    },
+    {
+      "id": "2c22c277e804",
+      "titulo": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "resumo": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-11-30T21:00:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.238837+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH",
+      "score": 5.121,
+      "cobertura": []
+    },
+    {
+      "id": "f49d93635247",
+      "titulo": "Laser Heating Reveals Stress in Silicon Nanowires That Could Host Qubits",
+      "url": "https://thequantuminsider.com/2026/11/30/laser-heating-reveals-stress-in-silicon-nanowires-that-could-host-qubits/",
+      "resumo": "Insider Brief PRESS RELEASE — Silicon nanowires are promising building blocks for semiconductor quantum devices because of their small dimensions, their compatibility with established silicon manufacturing technologies, and the ability to confine electrical carriers. However, even small residual stresses can alter their electronic properties, while larger stress values may compromise their mechanical stability and final […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-11-30T08:22:42+00:00",
+      "coletado_em": "2026-11-30T22:37:30.238000+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/11/Low-Res_11.26（5）.jpg",
+      "score": 5.078,
+      "cobertura": []
+    },
+    {
+      "id": "0eb010915b7c",
+      "titulo": "SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference",
+      "url": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/",
+      "resumo": "Insider Brief PRESS RELEASE — SEALSQ Corp (NASDAQ: LAES) (“SEALSQ” or “Company”), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today announced that it will participate in Maxim Group’s Emerging Quantum Technology Conference scheduled for Tuesday, December 1, 2026. SEALSQ’s fireside chat is scheduled for 10:00 […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-11-30T17:41:40+00:00",
+      "coletado_em": "2026-11-30T22:37:30.238000+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/11/2026-11-30_22-39.png",
+      "score": 4.704,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "ae337cc1a8e7",
+      "titulo": "GTA 6 no Android? Teste com emulador de PC quase faz tablet derreter",
+      "url": "https://canaltech.com.br/games/gta-6-no-android-teste-com-emulador-de-pc-quase-faz-tablet-derreter/",
+      "resumo": "GTA 6 no Android? Teste com emulador de PC quase faz tablet derreter Um youtuber tentou rodar GTA VI em tablet Android , mas o experimento não deu muito certo. O teste usou uma versão não oficial do jogo da Rockstar para PC, porém não conseguiu passar das telas iniciais de configuração e fez a temperatura da CPU ultrapassar 100ºC . O resultado foi compartilhado pelo canal Mobilaison na plataforma de vídeos, conhecido por fazer testes do tipo em dispositivos móveis. O aparelho usado foi um tablet REDMAGIC Astra Gaming com 24 GB de RAM e Snapdragon 8 Elite. GTA 6 não tem versão oficial para PC e tampouco para celulares e tablets. O teste, portanto, é o resultado de uma grande gambiarra : o youtube precisou rodar um emulador de Windows dentro do Android e depois tentar abrir um port desenvolvido para computadores dentro do tablets. O jogo demora mais de um minuto para mostrar a animação inicial da Rockstar e carrega as telas de configuração inicial, mas não vai além disso. A lentidão ainda é acompanhada de temperaturas de CPU que chegam a 103ºC em alguns momentos. Uma segunda tentativa mostra as telas de carregamento com Jason e Lucia, mas retrata o óbvio: ainda não é possível rodar o",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "astrofisica",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-11-30T20:30:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/6aN6WdkC1e20y6JwONzJSW5E_P8=/1200x675/smart/filters:format(webp):quality(85)/8e5c68de-a803-4bf2-bafb-5b25ac8810cd.png",
+      "score": 5.869,
+      "cobertura": []
+    },
+    {
+      "id": "76877cab69b0",
+      "titulo": "Best Cyber Monday laptop deals: Save on notebooks while you still can",
+      "url": "https://www.pcworld.com/article/1382155/best-black-friday-laptop-deals-2026.html",
+      "resumo": "Deals at a glance Top laptop deals • Under $500: Acer Aspire Lite 15 , $474.98 ($325.01 off at Amazon) • Under $800: Acer Aspire 14 AI , $649.99 ($200 off at Amazon) • Gaming: Lenovo LOQ , $1,279 ($220.99 off at Best Buy) • Premium: Microsoft Surface Laptop , $999 ($250.99 off at Amazon) Finding a top-tier laptop without paying full price is always tough, especially now given the, um, current climate . Fortunately, the Cyber Monday sales are now officially here! How we choose Cyber Monday deals I’ve been overseeing PCWorld’s laptop reviews for years now, assisting our team in carefully evaluating hundreds of laptops of all shapes and sizes (price points, too!). In addition to this effort, I also maintain our laptop deals roundup on a daily basis and our best laptops roundup on a weekly basis, so I’m pretty tuned in to what’s going on in laptop land. If you’re curious about our methodology, go ahead and check out our comprehensive explainer piece on how we test laptops . Updated November 30, 2026 to include the latest deals and prices. Cyber Monday laptop deals under $500 Acer Acer Aspire Lite 15 , $474.98 ($325.01 off at Amazon) Who is this for? The Acer Aspire Lite is perfect for ",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-11-30T15:38:06+00:00",
+      "coletado_em": "2026-11-30T22:37:30.239342+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/1382155-0-31917100-1794921700-Untitled-design-6.jpg?quality=50&strip=all",
+      "score": 5.536,
+      "cobertura": [
+        "https://www.techspot.com/news/114707-best-black-friday-2026-deals-tech-pc-hardware.html",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
+        "https://www.tomshardware.com/gift-guides-seasonal-sales/best-deals-on-tech-pc-hardware",
+        "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+        "https://www.tomshardware.com/software/vpn/the-best-vpn-deals-2026-online-privacy",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
+        "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-monitor-deals",
+        "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-pc-deals-2026",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
+        "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+        "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
+        "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+        "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+      ]
+    },
+    {
+      "id": "902c6315b61f",
+      "titulo": "Best Cyber Monday mini PC deals: Save big on tiny computers",
+      "url": "https://www.pcworld.com/article/2971789/best-cyber-monday-mini-pc-deals-2026.html",
+      "resumo": "We blinked and Cyber Monday deals have already kicked off! We’ve been scouring the web for the most impressive mini PC discounts around. We love a good mini PC because they take up so little space (sometimes you can even mount it to the back of a monitor), they’re powerful, and they’re quite affordable for the performance, especially in this cursed year for PC hardware. Plus, you can typically upgrade a mini PC’s RAM and storage if you ever outgrow it. But finding the right deals can be tricky as there are many things to consider in terms of configuration, discounts, and starting prices. Fear not, because we’re here to help you out — including some top monitor and SSD picks at the end if you want to kit out your new mini PC even more. Deals at a glance Top AMD mini PC deals ACEMAGIC K1 —$322 (30% off on Amazon) BOSGAME P6 Neo —$440 (36% off on Amazon) Reatan A8 —$500 (22% off on Amazon with coupon) Top Intel mini PC deals Glorlin Mini PC —$382 (15% off on Amazon) GEEKOM IT13 MAX —$699 (18% off on Amazon) Acemagic M5 —$500 (44% off on Amazon) Cyber Monday deals on AMD Ryzen mini PCs ACEMAGIC K1 , Ryzen 3 Pro 7330U/16GB RAM/256GB SSD/triple 4K support—$322 (30% off on Amazon) Who is ",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-11-30T21:04:50+00:00",
+      "coletado_em": "2026-11-30T22:37:30.239342+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/2971789-0-95552800-1794929209-Beelink-EQR6-mini-PC-promo-on-background.jpg?quality=50&strip=all",
+      "score": 5.529,
+      "cobertura": [
+        "https://www.techspot.com/news/114707-best-black-friday-2026-deals-tech-pc-hardware.html",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
+        "https://www.tomshardware.com/gift-guides-seasonal-sales/best-deals-on-tech-pc-hardware",
+        "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+        "https://www.tomshardware.com/software/vpn/the-best-vpn-deals-2026-online-privacy",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
+        "https://www.theverge.com/gadgets/1046543/mac-mini-m4-pro-cyber-monday-deal-2026-sale",
+        "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-monitor-deals",
+        "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-pc-deals-2026",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
+        "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+        "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
+        "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+        "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+        "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+      ]
+    },
+    {
+      "id": "5b31b541d88c",
+      "titulo": "Best Cyber Monday Thunderbolt dock deals: Your laptop deserves more ports",
+      "url": "https://www.pcworld.com/article/2133475/best-cyber-monday-thunderbolt-dock-deals-2026.html",
+      "resumo": "Cyber Monday deals on Thunderbolt docks and USB-C laptop docking stations are here! I’ve been writing about, reviewing, and publishing deals on Thunderbolt docks for years. I love them! They’re fantastic additions to your desktop. I will say that dock deals can be harder to find now, as inflation has pushed some prices higher. Still, there are still solid discounts to be had — and, interestingly, some of them are from the vendors’ own sites, themselves. I’ve listed the best deals I’ve found on major etailer sites, below, along with an explanation of why I’ve chosen each deal. Alternatively, you can work from my list of the best Thunderbolt docks as well as the best USB-C hubs , and see which are on sale. Deals at a glance Best Thunderbolt 4 docking station: Plugable Thunderbolt 4 Dock (TBT4-UD5) , 96W charging, $159.96 ($40 off at Amazon) Best Thunderbolt 4 docking station, runner-up: OWC Thunderbolt Go Dock , 90W charging, $148.88 ($150.11 off at OWC MacSales) Best Thunderbolt 5 docking station: Wavlink Thunderbolt 5 Dock , 140W charging, $179.40 ($40.59 off at Amazon) Best Thunderbolt 5 docking station, runner-up: Ugreen Maxidok Thunderbolt 5 Dock , 140W charging, $209.99 ($90 of",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-11-30T18:15:08+00:00",
+      "coletado_em": "2026-11-30T22:37:30.239342+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/2133475-0-92622700-1794921623-Belkin-Thunderbolt-4-Hub-Connect.jpg?quality=50&strip=all",
+      "score": 5.254,
+      "cobertura": [
+        "https://www.techspot.com/news/114707-best-black-friday-2026-deals-tech-pc-hardware.html",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-tech-deals-2026",
+        "https://www.tomshardware.com/gift-guides-seasonal-sales/best-deals-on-tech-pc-hardware",
+        "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+        "https://www.tomshardware.com/software/vpn/the-best-vpn-deals-2026-online-privacy",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-3d-printer-deals",
+        "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-2026-monitor-deals",
+        "https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-pc-deals-2026",
+        "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals-2026",
+        "https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060",
+        "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
+        "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
+        "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+      ]
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "b919ee298c84",
+      "titulo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais",
+      "url": "https://canaltech.com.br/inteligencia-artificial/ia-da-siri-vai-comecar-a-dar-noticias-em-tempo-real-apos-acordo-da-apple-com-jornais/",
+      "resumo": "IA da Siri vai começar a dar notícias em tempo real após acordo da Apple com jornais A Apple anunciou nesta segunda-feira (30) acordos comerciais com veículos de imprensa como CNN, BBC, The Guardian e The Washington Post para utilizar conteúdos jornalísticos nas respostas da Siri AI, nova versão da assistente virtual da fabricante. As parcerias permitirão que a inteligência artificial (IA) consulte reportagens antigas e notícias em tempo real. As respostas incluirão links para os conteúdos originais, permitindo que os usuários acessem diretamente os sites dos veículos. O anúncio ocorre em meio a disputas judiciais entre empresas de tecnologia e veículos de imprensa pelo uso não autorizado de conteúdo jornalístico no desenvolvimento de ferramentas de IA. Quais veículos de imprensa fecharam acordos com a Apple? Entre os grupos de comunicação e veículos anunciados pela Apple estão: Associated Press; The Atlantic; Australian Broadcasting Corporation (ABC); Axios; BBC; The Chosun Daily; CNN; Condé Nast; The Globe and Mail; The Guardian; Hearst; Los Angeles Times; Newsmax; People Inc.; Postmedia; Radio New Zealand (RNZ); Sports Illustrated; The Telegraph; Toronto Star; The Washington Pos",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "astrofisica",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-11-30T20:07:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/SsySc4diiLbKnt3Qchgo2n1MD9c=/1200x675/smart/filters:format(webp):quality(85)/e69ad77b-5bc6-4c4b-be5b-939a3e2ae48c.jpg",
+      "score": 6.33,
+      "cobertura": [
+        "https://tecnoblog.net/noticias/apple-fecha-parcerias-com-jornais-para-levar-noticias-a-siri-ai/"
+      ]
+    },
+    {
+      "id": "5d1996ec2ef3",
+      "titulo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China",
+      "url": "https://canaltech.com.br/inteligencia-artificial/anthropic-adia-treino-de-proxima-ia-por-temor-de-roubo-de-tecnologia-pela-china/",
+      "resumo": "Anthropic adia treino de próxima IA por temor de roubo de tecnologia pela China A Anthropic adiou em pelo menos seis semanas o pré-treinamento de seu próximo modelo de inteligência artificial (IA). A desenvolvedora do Claude pretende utilizar o período para reforçar a segurança de seus sistemas contra possíveis roubos de propriedade intelectual e aprimorar os mecanismos de controle de suas IAs. A decisão foi anunciada pelo CEO da Anthropic, Dario Amodei, nesta segunda-feira (30). Inicialmente previsto para novembro, o início do pré-treinamento foi adiado para janeiro de 2027 . Entre as preocupações do executivo está a possibilidade de empresas chinesas obterem tecnologias desenvolvidas pela Anthropic para acelerar o desenvolvimento de modelos concorrentes. Amodei esclareceu que o adiamento é uma medida preventiva e não foi motivado por um incidente de segurança específico. Anthropic reforça segurança contra roubo de tecnologia A dona do Claude criou ambientes computacionais com acesso restrito para dificultar o roubo dos chamados \"pesos\" dos modelos de IA. Os pesos são parâmetros numéricos ajustados durante o treinamento de uma inteligência artificial que determinam como ela proces",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-11-30T22:02:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/GhwoHoSBvi99hLjpS7Npuodz8qg=/1200x675/smart/filters:format(webp):quality(85)/921c1328-0b0f-4c8d-a7fb-5515adbccec1.png",
+      "score": 6.033,
+      "cobertura": []
+    },
+    {
+      "id": "dbf587531026",
+      "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
+      "url": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
+      "resumo": "Mudança foi registrada no OpenRouter, plataforma que reúne modelos de IA. Lançamento do Gemini 4 Neon pode ter impulsionado IAs do Google. Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "software",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-11-30T18:54:40+00:00",
+      "coletado_em": "2026-11-30T22:37:30.257359+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/06/capas-google-gemini-2026-3.png",
+      "score": 5.864,
+      "cobertura": []
+    },
+    {
+      "id": "2c22c277e804",
+      "titulo": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "resumo": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-11-30T21:00:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.238837+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH",
+      "score": 5.621,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "a8150f2257bd",
+      "titulo": "Taurine helps perovskite solar cells last more than five times as long in lab tests",
+      "url": "https://techxplore.com/news/2026-11-taurine-perovskite-solar-cells-lab.html",
+      "resumo": "A research team has achieved significant improvements in the performance and lifespan of next-generation perovskite solar cells using taurine, a naturally occurring antioxidant commonly known as an ingredient in fatigue-relief supplements.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-11-30T21:00:12+00:00",
+      "coletado_em": "2026-11-30T22:37:30.251084+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/taurine-helps-perovski.jpg",
+      "score": 5.371,
+      "cobertura": []
+    },
+    {
+      "id": "261084739afa",
+      "titulo": "Precise temperature control instead of expensive additives for long-lasting lithium-ion batteries",
+      "url": "https://techxplore.com/news/2026-11-precise-temperature-expensive-additives-lithium.html",
+      "resumo": "Researchers from the Skoltech Engineering Center's Laboratory of Hierarchically Structured Materials and the Skoltech Energy Center, in collaboration with scientists from the Ideas Research Center and Lomonosov Moscow State University, have developed a thermal treatment strategy that preserves the metal gradient in cathode materials for lithium-ion batteries without the need for expensive additives. Using mathematical modeling and quantum chemical calculations, the researchers identified the optimal synthesis conditions for creating batteries with high stability and fast charging rates. The findings have been published in the Journal of Materials Chemistry A.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-11-30T21:40:15+00:00",
+      "coletado_em": "2026-11-30T22:37:30.251084+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/precise-degree-instead.jpg",
+      "score": 4.943,
+      "cobertura": []
+    },
+    {
+      "id": "60d450e59286",
+      "titulo": "Cyber Monday: Motorola Razr Fold (1 TB) segue com preço recorde",
+      "url": "https://tecnoblog.net/achados/cyber-monday-motorola-razr-fold-1-tb-segue-com-preco-recorde/",
+      "resumo": "Razr Fold de 1 TB com tela AMOLED e bateria de 6.000 mAh atinge o menor preço histórico com pagamento via Pix no Magazine Luiza Cyber Monday: Motorola Razr Fold (1 TB) segue com preço recorde",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-11-30T19:23:50+00:00",
+      "coletado_em": "2026-11-30T22:37:30.257359+00:00",
+      "imagem_feed": "https://www.youtube.com/embed/r20GSRWEQw0",
+      "score": 4.41,
+      "cobertura": []
+    },
+    {
+      "id": "c41c4d4cab9e",
+      "titulo": "GTA 6 no PC: projeto ScarlettPort avança com AMD FSR 3 e salta até 71% em FPS",
+      "url": "https://canaltech.com.br/games/gta-6-no-pc-projeto-scarlettport-avanca-com-amd-fsr-3-e-salta-ate-71-em-fps/",
+      "resumo": "GTA 6 no PC: projeto ScarlettPort avança com AMD FSR 3 e salta até 71% em FPS Os projetos de recompilação de GTA 6 para o PC continuam avançando em ritmo acelerado, menos de duas semanas após o lançamento oficial do jogo nos consoles. O destaque mais recente vem do projeto de código aberto ScarlettPort, que liberou uma atualização trazendo ganhos expressivos de desempenho na popular GeForce RTX 3060, além de adicionar suporte experimental ao gerador de quadros AMD FSR 3 . Em três baterias de testes, a taxa de quadros na RTX 3060 saltou de 7,9 para 13,5 FPS, de 7,4 para 12,2 FPS e de 8,1 para 13,6 FPS, um ganho médio entre 65% e 71% . A melhoria foi possível ao eliminar cálculos desnecessários da GPU que preparavam a geometria para o ray tracing mesmo quando o recurso estava desativado. A nova compilação também corrigiu falhas ao iniciar o jogo em 4K com FSR a partir de 1080p, solucionou bugs de renderização em fogo, decalques e reflexos de espelhos, e já permitiu que um jogador com uma RTX 4060 Ti e Core i7-12700K concluísse o prólogo completo com média de 17,4 FPS e picos de 27,2 FPS. Dos 180 FPS em ultrawide às placas de entrada sem Ray Tracing Enquanto o ScarlettPort foca na est",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "energia_materiais"
+      ],
+      "publicado": "2026-11-30T18:08:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/NyCIVnH5Ew-pQPcpH01fylZOiQ0=/1200x675/smart/filters:format(webp):quality(85)/b2e77bb2-3dcf-48cf-beb1-fd7afa405384.jpg",
+      "score": 4.143,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "5809a46bae8a",
+      "titulo": "Skills falsas do Claude Code espalham malware que rouba senhas no Windows",
+      "url": "https://canaltech.com.br/seguranca/skills-falsas-do-claude-code-espalham-malware-que-rouba-senhas-no-windows/",
+      "resumo": "Skills falsas do Claude Code espalham malware que rouba senhas no Windows Criminosos estão distribuindo versões falsas de Skills do Claude Code e de outros assistentes de programação com inteligência artificial (IA) para infectar computadores Windows. As extensões maliciosas instalam um malware capaz de roubar senhas e outras credenciais de acesso . Batizada de TrojanPony, a campanha foi identificada por pesquisadores da empresa de cibersegurança AIR Security e está em atividade desde julho de 2026. Até a última quinta-feira (26), 487 repositórios públicos do GitHub distribuíam o malware. Uma das Skills maliciosas estava disponível na plataforma skills.sh e foi aprovada por três ferramentas independentes de verificação de segurança. Ainda não se sabe quantos usuários foram infectados. Como funcionam as Skills maliciosas? As Skills são conjuntos de instruções e arquivos que ampliam as capacidades de assistentes de IA. No Claude Code, da Anthropic, elas podem ser utilizadas para automatizar tarefas recorrentes, como revisar códigos e gerar documentações. Os criminosos publicaram supostas versões aprimoradas de Skills populares, como ponytail e andrej-karpathy-skills. As cópias mantin",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-11-30T15:58:00+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/aQeXBd5cTDpcY7k1P6OBnm_-a4k=/1200x675/smart/filters:format(webp):quality(85)/4ef463f1-605c-4ee7-be94-35fafeebbf38.png",
+      "score": 3.961,
+      "cobertura": []
+    },
+    {
+      "id": "daa944bb1c1b",
+      "titulo": "Samsung deixa escapar as cores do Galaxy S27 antes do lançamento",
+      "url": "https://canaltech.com.br/smartphone/samsung-deixa-escapar-as-cores-do-galaxy-s27-antes-do-lancamento/",
+      "resumo": "Samsung deixa escapar as cores do Galaxy S27 antes do lançamento A Samsung pode ter revelado antecipadamente as cores dos seus próximos celulares premium. Registros alfandegários identificados pelo site SammyGuru confirmam que o Galaxy S27 e Galaxy S27+ devem chegar em pelo menos quatro opções de cores: preto, azul, rosa-claro e branco . As tonalidades aparecem associadas ao número de modelo SM-S952U , que seria referente à versão norte-americana do Galaxy S27. Como as versões padrão e Plus costumam compartilhar a mesma paleta, a expectativa é que as opções também estejam disponíveis para o modelo maior. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Embora a Samsung ainda não tenha confirmado oficialmente as informações, os registros comerciais são um indício de que essas quatro cores estão nos planos da fabricante. Ainda assim, a documentação pode não representar toda a variedade de acabamentos que será oferecida no lançamento. Galaxy S27 pode ter cores exclusivas O vazamento não descarta a possibilidade da Samsung preparar tonalidades adicionais para a linha. A empresa costuma oferecer algumas opções exclusivas em sua loja oficial, que nem sempre aparecem nos reg",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-11-30T18:00:38+00:00",
+      "coletado_em": "2026-11-30T22:37:30.260771+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/O02RBetBvEeoEX_e8l7MY6neFQQ=/1200x675/smart/filters:format(webp):quality(85)/a367505e-8fee-4aad-ab64-50ef4fa3c6d7.jpg",
+      "score": 1.132,
+      "cobertura": []
+    }
+  ]
+}
