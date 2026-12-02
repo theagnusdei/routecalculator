@@ -1,0 +1,384 @@
+[
+  {
+    "categoria": "medicina",
+    "candidato": {
+      "id": "7ce84b3dcd29",
+      "titulo": "HIV trial finds signs that antibody infusions delayed some diagnoses",
+      "url": "https://medicalxpress.com/news/2026-12-hiv-trial-antibody-infusions-delayed.html",
+      "resumo": "Researchers from the HIV Vaccine Trials Network (HVTN) at Fred Hutch Cancer Center and coauthors have published a new analysis from the AMP Study in Science Translational Medicine.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-02T03:20:02+00:00",
+      "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2021/hiv.jpg",
+      "score": 6.175,
+      "cobertura": []
+    },
+    "texto_fonte": "HIV trial finds signs that antibody infusions delayed some diagnoses\nGet Instant Summarized Text (GIST)\nVRC01 retained 66.3% cumulative prevention efficacy against highly sensitive HIV strains through week 104. After infusions ended, HIV diagnoses were more frequent in VRC01 recipients than in placebo recipients, and the viruses were less sensitive to VRC01, consistent with delayed detection. Antibody combinations may be needed to limit viral escape and breakthrough infections.\nThis summary was automatically generated using AI. Full disclaimer\nResearchers from the HIV Vaccine Trials Network (HVTN) at Fred Hutch Cancer Center and coauthors have published a new analysis from the AMP Study in Science Translational Medicine.\nThe AMP Study consisted of two parallel phase 2b trials evaluating passive infusion of the broadly neutralizing antibody VRC01 in 2,699 at-risk cisgender men and transgender persons in the Americas and Europe and 1,924 at-risk women in sub-Saharan Africa.\nThe recent analysis evaluated participants' immune responses from weeks 80–104 of the AMP Study. The team found that against viruses considered highly sensitive to VRC01, VRC01 maintained cumulative prevention efficacy of 66.3% (32.4%–83.2%) through the end of the study at week 104.\nIn the post-infusion period, weeks 80 to 104, more HIV diagnoses were made in the VRC01 groups than in the placebo groups, and those viruses were more resistant to VRC01. VRC01 appears to have held these infections below the level of detection until antibody levels waned.\nViruses identified over weeks 80 to 104 in VRC01 recipients were less sensitive to VRC01 than those in placebo recipients (geometric mean IC₈₀ of 5.7 versus 2.0 µg/ml) and more often carried Env glycosylation patterns that the study authors identified as molecular signatures of the excess diagnoses seen in this period. PrEP use, which can also delay detection of HIV infection, was an unlikely factor in these data.\nThese results could be explained by several mechanisms that are not mutually exclusive—blockage, delayed detection and selection for resistance. The findings suggest that while single antibodies can block sensitive strains, multiple antibodies will likely be required to prevent both viral escape and breakthrough infections.\nPublication details\nAllan C. deCamp et al., Extended in vivo activity of VRC01 HIV-1 prophylaxis entails initial protective efficacy and subsequent breakthrough infections, Science Translational Medicine (2026). DOI: 10.1126/scitranslmed.aec3480\nJournal information: Science Translational Medicine",
+    "autor_fonte": "Fred Hutchinson Cancer Center",
+    "site_fonte": "Medical Xpress",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2021/hiv.jpg",
+    "imagem_arquivo": "imagens/medicina-hiv-trial-finds-signs-that-antibody-infu.jpg",
+    "imagem_credito": "Medical Xpress",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://medicalxpress.com/news/2026-12-hiv-trial-antibody-infusions-delayed.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "biologia",
+    "candidato": {
+      "id": "d5e983ae93a0",
+      "titulo": "One stretch of DNA, two molecular jobs: Fruit fly study reveals overlooked layer of gene control",
+      "url": "https://phys.org/news/2026-12-dna-molecular-jobs-fruit-fly.html",
+      "resumo": "Researchers at MDI Biological Laboratory and Hannover Medical School have found that a single stretch of DNA in the fruit fly genome produces two entirely different RNA molecules with two entirely different jobs.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-01T17:00:02+00:00",
+      "coletado_em": "2026-12-01T17:18:23.301120+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/one-stretch-of-dna-two.jpg",
+      "score": 5.444,
+      "cobertura": []
+    },
+    "texto_fonte": "One stretch of DNA, two molecular jobs: Fruit fly study reveals overlooked layer of gene control\nGet Instant Summarized Text (GIST)\nIn fruit flies, one DNA locus produces the long noncoding RNA Peony, and transcriptional readthrough also enables production of miR-317. Loss of miR-317 leads to testicular germ cell tumors and increased Notch signaling, whereas Peony overexpression disrupts the testis muscle sheath.\nThis summary was automatically generated using AI. Full disclaimer\nResearchers at MDI Biological Laboratory and Hannover Medical School have found that a single stretch of DNA in the fruit fly genome produces two entirely different RNA molecules with two entirely different jobs.\nTheir work with Drosophila melanogaster reveals a previously unrecognized mechanism for controlling the production of tiny molecules called microRNAs and a new tumor-suppressing role for a known microRNA. The study appears in the journal GENETICS.\nThe findings suggest that cells have a previously overlooked way to tune gene activity, one worth looking for in other animals, including humans, and one that may help explain how some regulatory errors linked to cancer and other diseases arise.\nThe research, led by Travis Carney, Ph.D., and Halyna Shcherbata, Ph.D., focuses on microRNAs. Rather than help build proteins, as other RNAs do, these \"noncoding\" RNAs regulate other genes. Scientists once dismissed noncoding RNAs as no more than genetic filler but now recognize that they can be key regulators of when genes are active and how active they are.\nThe researchers found that both a short microRNA, miR-317, and a longer noncoding RNA they named Peony are produced from one continuous segment of DNA, or locus. Which molecule or molecules the cell makes depends on where the cell's RNA-copying machinery stops reading that DNA.\nThat machinery, an enzyme called RNA polymerase, moves along a gene in only one direction, reading the DNA and building a matching RNA strand as it goes, much like an engine pulling a train along a track.\nA molecular stop sign sits at the end of the sequence for Peony. Most of the time, the enzyme stops there, and the cell makes only Peony. Sometimes it reads past that signal, the scientists found, and the cell makes miR-317 as well. How often it reads through determines the balance between the two molecules.\nA comparable arrangement has been described in humans between the gene VMP1 and the microRNA miR-21, and the team found that a notable share of other Drosophila microRNA genes sit in similarly close arrangements with neighboring genes, raising the possibility that this kind of switch is more widespread than previously recognized.\nThe study also found that miR-317 functions as a tumor suppressor in the fly testis, a role not previously documented for this molecule in any organism. Without it, flies develop germ cell tumors resembling human seminoma, a reproductive cell cancer that, like its fly counterpart, tends to arise early in life. The tumors are linked to loss of miR-317's suppression of several target genes and to elevated activity in Notch signaling, a cell communication pathway conserved across species and tied to numerous human cancers.\nPeony, by contrast, disrupts the muscle sheath surrounding the testis when overproduced, a phenotype the team first spotted nearly a decade ago and named for its resemblance to a flower in bloom.\n\"We are just starting to understand what noncoding RNAs like Peony are actually doing,\" said Shcherbata, a faculty professor at MDI Bio Lab and Hannover Medical School and the study's senior author.\nRoughly 60% to 75% of genes linked to human disease have a counterpart in the fruit fly, though whether this specific mechanism operates in human cells is still unknown. \"Humans don't have the particular microRNA that we studied,\" said lead author Carney. \"But humans do have the genes it regulates, and whether this regulatory mechanism is at work in us merits more exploration.\"\nPublication details\nTravis D Carney et al., A single non-coding RNA locus produces small and long regulatory RNAs with distinct biological functions, GENETICS (2026). DOI: 10.1093/genetics/iyag141",
+    "autor_fonte": "MDI Biological Laboratory",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/one-stretch-of-dna-two.jpg",
+    "imagem_arquivo": "imagens/biologia-one-stretch-of-dna-two-molecular-jobs-fr.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-dna-molecular-jobs-fruit-fly.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "robotica",
+    "candidato": {
+      "id": "b65bade5e089",
+      "titulo": "Top 10 robotics stories of November 2026",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "resumo": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-01T19:59:21+00:00",
+      "coletado_em": "2026-12-02T06:55:51.144296+00:00",
+      "imagem_feed": null,
+      "score": 4.963,
+      "cobertura": []
+    },
+    "texto_fonte": "November 2026 brought a lot of big developments in the robotics industry. A prominent, U.S.-based humanoid developer debuted on the Nasdaq, while another large acquisition was blocked by Chinese regulators.\nHere are the 10 most popular articles on The Robot Report from the past month. Subscribe to The Robot Report newsletter and listen to The Robot Report Podcast to stay up to date on the latest robotics news.\nABB Robotics confirmed to The Robot Report that China’s Office of the Working Mechanism for Foreign Investment Security Review has blocked SoftBank Group Corp.’s planned acquisition of ABB Robotics. Regulators had expressed concern that data for training artificial intelligence models could be transferred overseas. Read More\nAgility Robotics began trading on the Nasdaq Stock Market under the ticker “AGLT,” after the company completed its merger with special-purpose acquisition company, or SPAC, Churchill Capital Corp XI. Agility’s stock opened at $11.26 per share, which was above the $10 per share price used in the SPAC deal. Read More\nServe Robotics launched the AV Delivery Developer Portal, which it said gives developers, businesses, hobbyists, and AI assistants the opportunity to programmatically summon its sidewalk delivery robots. The company said its public application programming interface, or API, allows others to work with its autonomous robot fleet. Read More\nAgility Robotics cleared a major hurdle in its planned initial public offering (IPO). Shareholders of Churchill Capital Corp XI approved the special purpose acquisition company’s (SPAC) proposed business combination with the humanoid developer, moving Agility closer to becoming a publicly-traded company. Read More\nNVIDIA introduced GR00T 2, its updated open frontier world action model, and Isaac Lab 3.0, the latest version of its open-source robot learning framework. The company made these announcements at the Conference on Robot Learning, or CoRL, in Austin, Texas. Read More\nThe Robot Report tracks startups throughout the year, and our second annual Startup Radar spotlights some of the most interesting new companies developing commercial robotics and related technologies. From industrial automation and drones to humanoid robots, 2026 has been a year of innovation in the face of persistent labor shortages and geopolitical challenges. Read More\nSoftBank completed its acquisition of the Robotics and AI Institute (RAI) from Hyundai Motor Group. Financial terms of the deal were not disclosed. SoftBank responded to emailed questions from The Robot Report about the acquisition, but it declined to comment. Read More\nIt has been more than a year since ABB announced it signed an agreement to sell its robotics division to the Japanese tech giant SoftBank Group. The $5.375 billion deal is now being blocked by Chinese regulators, ABB confirmed to The Robot Report. Read More\nGlobalFoundries, a leading semiconductor manufacturer, will become the first customer outside of the automotive industry to test Boston Dynamics’ Atlas humanoid. Atlas testing will begin in early 2027, marking a key step in Boston Dynamics’ efforts to commercialize its humanoid. Read More\nBridging the divide between deterministic physics-based control and policy-driven adaptation, Boston Dynamics released a video showing its Atlas humanoid using wheels to move around. The “experiment” combined classical model-based motor control with whole-body reinforcement learning to maintain dynamic stability across unstructured, real-world terrain. Read More",
+    "autor_fonte": "Brianna Wessling",
+    "site_fonte": "The Robot Report",
+    "imagem_url": "https://www.therobotreport.com/wp-content/uploads/2026/12/TRRTop10Nov26-featured.jpg",
+    "imagem_arquivo": "imagens/robotica-top-10-robotics-stories-of-november-2026.jpg",
+    "imagem_credito": "The Robot Report",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "software",
+    "candidato": {
+      "id": "437fcd49e840",
+      "titulo": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-01T19:50:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.144890+00:00",
+      "imagem_feed": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+      "score": 4.754,
+      "cobertura": []
+    },
+    "texto_fonte": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests, and scheduled codebase hygiene.\nStrands Factory deploys into a customer AWS account on Amazon Bedrock AgentCore Runtime. Engineers reach it from GitHub mentions and Actions, Slack, a web UI, a CLI client, and editors over ACP and MCP. Sessions are durable per issue, pull request, Slack thread, or chat. Team and personal memory live in Amazon Bedrock AgentCore Memory. That AgentCore path is how the factory runs, not a hard limit on the Rust Harness and SDK that Strandly, the team’s own deployment, shipped. Rajdeep Sengupta asked on X whether those crates work with tooling such as cargo-lambda, or only on AgentCore. Morgan Willis, a principal developer advocate at AWS, replied:\nIt’s an SDK/library, so you can package up your code and run it wherever makes sense for you, including Lambda!\nSecurity splits the agent runtime from the sandbox. Credentials, sessions, and memory stay in the agent runtime, which has no shell. Model-written commands run in a sandbox with shell, git, and a persistent workspace, with 40 GiB volumes in the Strands deployment. Without a sandbox, the agent refuses to start. On GitHub, Strandly acts like an outside contributor, with fork-based pull requests, human approval before merge, and factory allow-lists on writes.\nIn practice that covers more than one-off chat tasks. On Strands, the factory reviews pull requests, reproduces bug reports, turns issues into pull requests with tests, ports changes between SDK languages, checks dependency bumps, and drafts release notes. Some of that work runs on a schedule. Reviews are not limited to reading diffs. When the agent suspects a problem, it can run the same experiment against the base and head commits before it posts a finding. Subagents start with a fresh context and a short brief, so a reviewer role does not inherit the author’s full reasoning by default. The orchestrator is expected to synthesize those reports rather than relay them, and to verify the riskiest claims itself.\nThere is no fixed workflow graph. An orchestrator chooses when to spawn subagents, on which model tier, and with which role. Skills carry procedures, roles, and a GOALS.md of acceptance criteria. When the agent stops, a critic with the same tools rechecks claims and can send the work back for up to three attempts.\nThe project is experimental. Protection depends on a dedicated AWS account, a narrowly scoped GitHub identity and branch protection with human approval. Source and CDK stacks are in the Strands devtools repository.",
+    "autor_fonte": "Robert Krzaczyński",
+    "site_fonte": "InfoQ",
+    "imagem_url": "https://res.infoq.com/news/2026/12/aws-strands-rust-preview/en/card_header_image/generatedCard-1796146300777.jpg",
+    "imagem_arquivo": "imagens/software-aws-strands-team-open-sources-factory-ag.jpg",
+    "imagem_credito": "InfoQ",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "hardware",
+    "candidato": {
+      "id": "6926165325a9",
+      "titulo": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB",
+      "url": "https://canaltech.com.br/hardware/placas-de-video-da-gigabyte-estao-travando-por-causa-das-luzes-rgb/",
+      "resumo": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB Quando pensamos em stuttering em jogos de PC, logo culpamos o hardware: falta memória RAM ou de vídeo, ou a CPU não dá conta. Acontece que, às vezes, aplicativos podem ser os culpados. Criadores de conteúdo chineses descobriram que o software de controle de LED RGB da Gigabyte causa quedas de desempenho quando envia um comando para a iluminação da placa de vídeo . A investigação começou quando um espectador do canal chinês 51972, na plataforma Bilibili, relatou engasgos recorrentes em uma máquina equipada com o processador AMD Ryzen 7 9800X3D e uma placa de vídeo GeForce da Gigabyte. A suspeita inicial recaiu sobre uma falha ligada à arquitetura 3D V-Cache da AMD , fenômeno apelidado pela comunidade local de \"AMDip\". No entanto, ao clonar o armazenamento do usuário e testar um hardware idêntico, os pesquisadores notaram que os picos de latência no tempo de quadro ocorriam em sincronia exata com as mudanças de animação dos LEDs e da tela integrada da GPU . A raiz do gargalo estava em um conflito entre o aplicativo Gigabyte Control Center (GCC) e o driver NVIDIA GeForce Game Ready 595.71. Essa atualização da NVIDIA al",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "astrofisica",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-01T18:08:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/cFAy03FDPnWCS7BJyscHIWtNjwU=/1200x675/smart/filters:format(webp):quality(85)/594964b2-021a-407c-934c-a3652bf37619.jpg",
+      "score": 5.055,
+      "cobertura": []
+    },
+    "texto_fonte": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB\nPor Raphael Giannotti |\nQuando pensamos em stuttering em jogos de PC, logo culpamos o hardware: falta memória RAM ou de vídeo, ou a CPU não dá conta. Acontece que, às vezes, aplicativos podem ser os culpados. Criadores de conteúdo chineses descobriram que o software de controle de LED RGB da Gigabyte causa quedas de desempenho quando envia um comando para a iluminação da placa de vídeo.\nA investigação começou quando um espectador do canal chinês 51972, na plataforma Bilibili, relatou engasgos recorrentes em uma máquina equipada com o processador AMD Ryzen 7 9800X3D e uma placa de vídeo GeForce da Gigabyte. A suspeita inicial recaiu sobre uma falha ligada à arquitetura 3D V-Cache da AMD, fenômeno apelidado pela comunidade local de \"AMDip\". No entanto, ao clonar o armazenamento do usuário e testar um hardware idêntico, os pesquisadores notaram que os picos de latência no tempo de quadro ocorriam em sincronia exata com as mudanças de animação dos LEDs e da tela integrada da GPU.\nA raiz do gargalo estava em um conflito entre o aplicativo Gigabyte Control Center (GCC) e o driver NVIDIA GeForce Game Ready 595.71. Essa atualização da NVIDIA alterou a sequência do pipeline de renderização e acabou prejudicando a comunicação entre o GCC e o microcontrolador responsável por gerenciar os efeitos visuais da placa, provocando microtravamentos a cada atualização de cor enviada.\nSolução com IA e demissão da equipe de software\nPara confirmar e resolver o problema, a equipe do canal utilizou engenharia reversa assistida por inteligência artificial para modificar o código do Gigabyte Control Center e acelerar a execução dos comandos de iluminação, o que eliminou imediatamente os engasgos nos testes. Ao entrar em contato com a Gigabyte para reportar o defeito e oferecer a correção, o criador foi informado por um representante na China de que a fabricante já havia demitido toda a equipe responsável pelo desenvolvimento do GCC devido ao alto volume de reclamações acumuladas sobre o aplicativo.\nDe acordo com o Uniko's Hardware, a Gigabyte afirmou já ter corrigido a falha internamente nas compilações mais recentes do software, como a versão 26.11.19.01 listada em sua página de suporte, e confirmou que desenvolve uma nova ferramenta dedicada para substituir o atual controle RGB das GPUs na próxima geração. Enquanto a atualização não chega a todos os usuários, a recomendação para quem enfrenta engasgos em placas da marca é desativar a iluminação ou utilizar alternativas de código aberto, como o OpenRGB.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/cFAy03FDPnWCS7BJyscHIWtNjwU=/1200x675/smart/filters:format(webp):quality(85)/594964b2-021a-407c-934c-a3652bf37619.jpg",
+    "imagem_arquivo": "imagens/hardware-placas-de-video-da-gigabyte-estao-travan.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/placas-de-video-da-gigabyte-estao-travando-por-causa-das-luzes-rgb/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "astrofisica",
+    "candidato": {
+      "id": "343512af732d",
+      "titulo": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "resumo": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-02T05:05:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
+      "score": 5.198,
+      "cobertura": []
+    },
+    "texto_fonte": "Gaia, the retired space telescope, is still generating fresh science data — and you can watch the \"largest-ever goldmine\" of star movements come online in a livestream.\nThe dataset will include 1.5 trillion observations of two billion stars and other objects, the agency added in its YouTube event description. ESA also described the release as Gaia's \"most comprehensive map of our galaxy yet.\"\nGaia Data Release 4 will be unveiled live on Wednesday (Dec. 2) at 8:45 a.m. EST (1345 GMT or 2:45 p.m. local time) on the European Space Agency's YouTube stream, and here at Space.com. \"Based on half the observations gathered over the mission's 11-year lifetime, this treasure trove of cosmic data is set to offer unprecedented insights into our Milky Way galaxy and our galactic neighborhood,\" ESA representatives said in a release about the event.\nGaia performed its science observations between 2014 and 2025, charting the movements of stars in the Milky Way to better map the local neighborhood and understand the evolution of its environment. This newest data release is the fourth the telescope will produce, allowing the overall available Gaia archive to become 400 terabytes in size.\nThe latest results include 5.5 years of observations and have about twice as much data as the previous Gaia release, according to the Dresden University of Technology. \"The release covers all planned data products for this entire period, including individual measurements of the observed celestial objects,\" representatives added in a statement.\nWhile Gaia was still technically operational when it was shut down in March 2025, ESA chose to conclude the science work while the agency could still control the spacecraft, which was running low on fuel after far exceeding its planned five-year lifespan.\nThe agency was seeking to make sure it could responsibly dispose of Gaia away from Lagrange Point 2, the popular observing spot for deep-space missions such as the James Webb Space Telescope. Gaia was instead redirected into an orbit around the sun that should keep the spacecraft well away from Earth for at least the next century.\nAs is true of many space missions, Gaia’s primary science run will continue for years after its demise. A last major set of results, Gaia Data Release 5, will include all stellar observations from 10.5 years of work and is expected to drop late in the 2020s.\nIn a previous interview with Space.com, Kareem El-Badry, a Harvard and Smithsonian Center for Astrophysics (CfA) researcher and frequent Gaia data user, said that last release won’t even be \"science-ready\" until sometime in the 2030s, as \"it takes a lot of human and computation work to process the data.\"\nElizabeth Howell (she/her), Ph.D., was a staff writer in the spaceflight channel between 2022 and 2024 specializing in Canadian space news. She was contributing writer for Space.com for 10 years from 2012 to 2024. Elizabeth's reporting includes multiple exclusives with the White House, leading world coverage about a lost-and-found space tomato on the International Space Station, witnessing five human spaceflight launches on two continents, flying parabolic, working inside a spacesuit, and participating in a simulated Mars mission. Her latest book, \"Why Am I Taller?\" (ECW Press, 2022) is co-written with astronaut Dave Williams.\nYou must confirm your public display name before commenting\nPlease logout and then login again, you will then be prompted to enter your display name.",
+    "autor_fonte": "Elizabeth Howell",
+    "site_fonte": "Space",
+    "imagem_url": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
+    "imagem_arquivo": "imagens/astrofisica-watch-live-europe-unveils-gaia-space-tel.jpg",
+    "imagem_credito": "Space",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "quantica",
+    "candidato": {
+      "id": "3fce7689173c",
+      "titulo": "Wireless communications technique improves quantum error correction in simulations",
+      "url": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+      "resumo": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-01T19:40:07+00:00",
+      "coletado_em": "2026-12-02T06:55:51.149022+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-quantum.jpg",
+      "score": 6.594,
+      "cobertura": [
+        "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
+      ]
+    },
+    "texto_fonte": "Wireless communications technique improves quantum error correction in simulations\nGet Instant Summarized Text (GIST)\nSOGRAND, a wireless decoding algorithm adapted for quantum Tanner codes, uses error probabilities to decode larger blocks in fewer iterations. In simulations, it reduced uncorrectable errors by more than 100-fold versus standard decoders without costly post-processing. Adding ordered statistics decoding lowered the error rate by another factor of 10.\nThis summary was automatically generated using AI. Full disclaimer\nThe qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation.\nA new technique developed by researchers at MIT and Northeastern University can identify and fix these errors much more quickly than traditional methods, which could someday improve the accuracy and scalability of a quantum computer. The research appears in Physical Review A.\nScientists protect quantum information by encoding it across a larger number of qubits, so they can still correct errors if one or a few qubits are destroyed.\nThe researchers introduced a speedier and more accurate way to decode larger chunks of qubits at once. It estimates the likelihood that an error occurred, rather than making a definitive choice, which gives this method more leeway to figure out what went wrong.\nIn simulations, the new method reduced the error rate in quantum computations by two orders of magnitude compared with a baseline approach while significantly accelerating the error-correction process. It is also more flexible than other techniques, making it easier to apply to a wider array of hardware setups.\nIn the long run, this error-correction approach could help quantum computers run the complex calculations needed to solve extremely complicated problems like materials simulation or financial modeling.\n\"This decoding technique was something that felt like it had been a well-understood problem for decades. But just taking a fresh look at the problem is worth it. The proof is in the proverbial pudding. We tried something new and got orders of magnitude improvements in error rate and convergence, which is really exciting,\" says Muriel Médard, the School of Science NEC Professor of Software Science and Engineering, a professor in the Department of Electrical Engineering and Computer Science (EECS), and a co-author of a paper presenting the new technique.\nShe is joined on the paper by lead author Lukas Rapp, an EECS graduate student; Eugene Tang, an assistant professor at Northeastern University; and Ken R. Duffy, a professor at Northeastern University.\nCracking the code\nOne popular way scientists protect quantum information from errors is to encode it using quantum Tanner codes. This technique involves adding redundancy to the system by spreading quantum information over a larger number of interconnected, or entangled, qubits arranged on a grid.\nBut scientists can't check these physical qubits for errors because that process would destroy them and the information they hold. Instead, they read indirect signals called \"syndromes\" to determine that something went wrong.\nA decoding algorithm processes that syndrome data, guesses the most likely error by comparing the data to known error patterns, and determines the best way to correct it.\nTraditional decoding methods check for errors in the grid sequentially, making fixed choices about whether each qubit failed. But because of the complex way qubits are interconnected, these techniques can get stuck in a mathematical loop, called a \"trapping set,\" and fail to arrive at the right answer.\nIn addition, multiple error patterns cause very similar effects, so the decoder can fail to identify the right one. To avoid this problem, researchers often must use a computationally costly post-processing technique.\nTo accelerate and improve the process of quantum error correction, the MIT researchers adapted SOGRAND (Soft-Output Guessing Random Additive Noise Decoding), a more flexible decoding technique they previously developed for wireless communication.\nThis method uses a more generalized structure than other approaches, which allows it to decode much larger blocks of encoded qubits, called component codes, at once. This accelerates the decoding process and helps avoid trapping sets.\n\"We can leverage the fact that our coding method is more flexible to move away from some of these more constrained constructions that end up getting caught in these loops,\" Médard explains.\nA generalized structure\nSOGRAND is a universal decoding algorithm that can crack code by guessing the noise that affected the transmission.\nInstead of making a strict guess about whether a certain qubit is correct, SOGRAND incorporates probability information into its guesses, ranking a set of possible error patterns from most to least likely. This probability information is known as a \"soft output.\"\nIt passes this probability information back and forth across the component codes, refining its estimations through each iteration of the decoding process. In this way, it reduces the number of iterations needed and finds the right answer faster.\n\"The more you know about which qubits are likely to be in error, the more quickly you are going to get to the right answer, and the more likely that the answer you arrive at will be right. This soft output information is like a hint we can use to update our beliefs about the qubits,\" Médard says.\nThe soft output information also allows SOGRAND to evaluate the probability that it hasn't found the correct error pattern yet, helping it fix errors that other methods miss.\nTaken together, these innovations enabled SOGRAND to outperform standard baselines.\nIn simulated experiments, SOGRAND reduced the number of unfixable errors by more than two orders of magnitude compared with standard baselines.\nIt also eliminates the need for a computationally costly and time-consuming cleanup process called ordered statistics decoding. When the researchers combined SOGRAND with ordered statistics decoding, the error rate dropped by another order of magnitude.\nIn the future, the researchers would like to apply this technique in hardware by building a SOGRAND chip for quantum error correction. They are also interested in exploring its effectiveness with other types of quantum error correction codes.\nPublication details\nLukas Rapp et al., Efficient soft-output guessing for enhanced quantum Tanner code decoding, Physical Review A (2026). DOI: 10.1103/hnds-fvry. On arXiv: arxiv.org/abs/2603.18318\nThis story is republished courtesy of MIT News (web.mit.edu/newsoffice/), a popular site that covers news about MIT research, innovation and teaching.",
+    "autor_fonte": "Adam Zewe",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2019/1-quantum.jpg",
+    "imagem_arquivo": "imagens/quantica-wireless-communications-technique-improv.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "computadores_pessoais",
+    "candidato": {
+      "id": "102bed0b29ff",
+      "titulo": "Valve cancels Next Fest: AI just ruined one of the best things about Steam",
+      "url": "https://www.pcworld.com/article/3303150/valve-cancels-next-fest-ai-just-ruined-one-of-the-best-things-about-steam.html",
+      "resumo": "Generative AI is coming for one of the best things about PC gaming: discovering hidden gems. On Monday, Valve announced that it’s canceling February’s Steam Next Fest, the wonderful weeklong celebration of upcoming PC games that lets you play oodles of free demos. Valve’s game approval process simply can’t keep up with the volume of new games. You get three guesses why. A whopping 3,765 games launched on Steam this October, per SteamDB , nearly double the number released a year earlier. As Ars Technica reports , an unofficial analysis suggests nearly half of those games included AI-generated content of some sort. Valve didn’t explicitly point to AI in its announcement, but October’s Steam Next Fest featured over 7,000 demos. Good luck finding the next Balatro in there. Game discovery was already such a problem that former Steam Labs co-founder Ichiro Lambe launched an entire company dedicated to unearthing hidden Steam gems , as PCWorld’s Michael Crider explored in an interview with him. One of the genuinely exciting promises of generative AI is that it can help people who have brilliant ideas but limited technical skills create something wonderful. But making games easier to creat",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-01T16:19:54+00:00",
+      "coletado_em": "2026-12-01T17:18:23.309679+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/07/image_a29c97.png",
+      "score": 5.061,
+      "cobertura": [
+        "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format"
+      ]
+    },
+    "texto_fonte": "Generative AI is coming for one of the best things about PC gaming: discovering hidden gems.\nOn Monday, Valve announced that it’s canceling February’s Steam Next Fest, the wonderful weeklong celebration of upcoming PC games that lets you play oodles of free demos. Valve’s game approval process simply can’t keep up with the volume of new games.\nYou get three guesses why.\nA whopping 3,765 games launched on Steam this October, per SteamDB, nearly double the number released a year earlier. As Ars Technica reports, an unofficial analysis suggests nearly half of those games included AI-generated content of some sort.\nValve didn’t explicitly point to AI in its announcement, but October’s Steam Next Fest featured over 7,000 demos. Good luck finding the next Balatro in there. Game discovery was already such a problem that former Steam Labs co-founder Ichiro Lambe launched an entire company dedicated to unearthing hidden Steam gems, as PCWorld’s Michael Crider explored in an interview with him.\nOne of the genuinely exciting promises of generative AI is that it can help people who have brilliant ideas but limited technical skills create something wonderful. But making games easier to create doesn’t magically give gamers more hours in the day. The little guys with the most to gain from AI-assisted game development are also the ones most likely to get buried by it. It’s a brutal irony.\nValve is hiring more people to review submissions, streamlining its approval process, and overhauling Next Fest’s recommendation system ahead of its planned June return.\nGood. Valve is doing incredible work to free PC gaming from its dependence on Windows and x86. Figuring out how to surface games worth playing in the first place was already a pressing concern before AI, and the generative flood is only making the need more urgent.\nOne of the beautiful things about PC gaming is that anybody can make the next great PC game. It’d be a damned shame if nobody can find it.",
+    "autor_fonte": "Brad Chacos",
+    "site_fonte": "PCWorld",
+    "imagem_url": "https://www.pcworld.com/wp-content/uploads/2026/07/image_a29c97.png?w=1024",
+    "imagem_arquivo": "imagens/computadores_pessoais-valve-cancels-next-fest-ai-just-ruined-o.jpg",
+    "imagem_credito": "PCWorld",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.pcworld.com/article/3303150/valve-cancels-next-fest-ai-just-ruined-one-of-the-best-things-about-steam.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "inteligencia_artificial",
+    "candidato": {
+      "id": "2fddd2f17929",
+      "titulo": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "resumo": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break. Unlike traditional software whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while developers have built deterministic scaffolding around the models to keep agents on the straight and narrow, it remains far from fool-proof. To mitigate this, companies typically severely constrain agents’ actions or require a human to approve critical steps. This adds friction that can limit their usefulness and introduce “allow fatigue” in human overseers, says Cami Novelli-Killeen , director of product management for neurosymbolic AI at AWS. “Formal methods” offer a promising alternative. These techniques define mathematically what software should do and prove it complies. The challenge is that ",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-12-01T16:30:02+00:00",
+      "coletado_em": "2026-12-01T17:18:23.318383+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=980",
+      "score": 5.519,
+      "cobertura": []
+    },
+    "texto_fonte": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break.\nUnlike traditional software, whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while developers have built deterministic scaffolding around the models to keep agents on the straight and narrow, it remains far from foolproof.\nTo mitigate this, companies typically severely constrain agents’ actions or require a human to approve critical steps. This adds friction that can limit their usefulness and introduce “allow fatigue” in human overseers, says Cami Novelli-Killeen, director of product management for neurosymbolic AI at AWS.\n“Formal methods” offer a promising alternative. These techniques define mathematically what software should do and prove it complies. The challenge is that writing these rules has traditionally required expert mathematicians, says Novelli-Killeen. AWS’s new tool, called Greenlight, sidesteps this by using LLMs to automatically convert rules stated in natural language into formally verified policies that constrain an agent’s behavior at runtime. It can even suggest policies based on an agent’s role, and recommend updates as deployed agents encounter new situations.\n“This experience is all about helping a person who is the subject-matter expert in this particular job, and translating their tribal knowledge, translating their common sense, translating what they know to be right and wrong about that job into very precise policies that an agent can follow deterministically,” says Novelli-Killeen.\nHow AWS Greenlight prevents rogue agents\nAgents’ creativity makes listing every bad behavior they should avoid effectively impossible. So Greenlight runs agents in Strands Box, a software sandbox AWS released in October, which intercepts every action that affects the outside world—such as calling an API or writing a file—and then approves or denies it.\nThose decisions are determined by a set of policies written in Dogwood, a new language AWS launched in August to write rules for agents. It relies on a branch of formal methods called first-order temporal logic, which is particularly useful for governing agents as it can handle concepts of how things change over time. “If you say, ‘I want this personal agent to have my credit card details, but I don’t want it to spend more than $1,000 a month,’ that was something that was very difficult to express in previous policy languages,” says Marc Brooker, vice president and distinguished engineer at AWS. “It has to remember how much it’s spent so far and...it has to know what a month is.”\nThe sandbox is set to deny by default, says Novelli-Killeen, and the user then “pokes holes in the box” by writing policies governing what actions it can take. What’s new with Greenlight is that this process is now automated. The tool is a plug-in for AI coding assistants such as Claude Code, Codex, and Kiro, and when building an agent, users simply prompt the assistant to propose policies to govern it.\nThe tool reads the agent’s documentation and logs to infer its job, proposes policies in natural language, and writes formal versions in Dogwood in the background. Users can also add their own rules in natural language and inspect the Dogwood versions if desired. The goal, says Novelli-Killeen, is an experience that “feels like you have a mathematician sitting next to you helping you figure out the specifications for your agent.”\nThe tool then converts the rules from Dogwood into Lean, a programming language for writing machine-checkable mathematical proofs. Proprietary “automated reasoning engines” then check how the rules interact with each other and the agent’s tools to spot unintended loopholes. Once approved, the policies are compiled to Structured Query Language and every action the agent attempts is checked against them, which typically adds just tens of milliseconds to a tool call, says Brooker. Crucially, because the rules have a formal mathematical foundation, each decision can come with an auditable proof of why it was made.\nWhat made the tool possible is LLMs’ growing ability to translate natural language into formal languages, an outstanding problem in computer science for decades. “This is one of those problems that’s gone over the last five years from almost intractable to very, very tractable,” says Brooker.\nWhere Greenlight may fall short\nHowever, there will always be a danger of translation errors, says André Platzer, a professor at Karlsruhe Institute of Technology in Germany who applies formal methods to autonomous systems. Paraphrasing renowned computer scientist Alan Perlis, he notes that there is “no formal way to go from the informal to the formal.”\n“You’re never really sure whether the informal natural English language was rendered correctly in logic,” Platzer says.\nNor does the tool solve a longstanding problem in formal methods: They can only prove that an action doesn’t violate the user’s specification, not that the specification captures the desired behavior. “There’s a difference between ‘Did I build the right thing’ [and] ‘Did I build the thing right,’ ” says Platzer. “Ultimately, you need to answer both.”\nNonetheless, he thinks Greenlight could be of real practical benefit because few people understand formal logic. Making formal methods accessible to nonexperts could be “super impactful” even if the results aren’t airtight.\nNovelli-Killeen concedes the tool is not a “one and done” solution and must be part of a process of continuous improvement. To that end, a replay feature lets users run previous agent sessions against new policies to see how they perform. “What we’re trying to do is add moments of determinism while maintaining that creativity and flexibility of the agent,” she adds.\nIt could be a promising alternative to existing agent governance approaches, says Jason Andersen, vice president and principal analyst for apps, agents, and automation at Moor Insights & Strategy, who was briefed on Greenlight ahead of launch. The most popular approach to governance today uses multiple LLMs to vet an agent’s output, but this is expensive and still boils down to one probabilistic model assessing another. “[Greenlight] is a different approach to correctness that is arguably better,” he says. “It’s two different methodologies of evaluation versus two of the same.”\nHe thinks it’s likely to prove particularly valuable for agents running critical business processes with low tolerance for errors, especially in domains such as finance and medicine.\nEdd Gent is a freelance science and technology writer based in Bengaluru, India. His writing focuses on emerging technologies across computing, engineering, energy and bioscience. He's on Twitter at @EddytheGent and email at edd dot gent at outlook dot com. His PGP fingerprint is ABB8 6BB3 3E69 C4A7 EC91 611B 5C12 193D 5DFC C01B. His public key is here. DM for Signal info.",
+    "autor_fonte": "Edd Gent",
+    "site_fonte": "IEEE Spectrum",
+    "imagem_url": "https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
+    "imagem_arquivo": "imagens/inteligencia_artificial-aws-bets-formal-logic-can-keep-ai-agents.jpg",
+    "imagem_credito": "IEEE Spectrum",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "energia_materiais",
+    "candidato": {
+      "id": "b93b895dcd1f",
+      "titulo": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
+      "url": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
+      "resumo": "A team of researchers from Skoltech—a VEB.RF Group institution—and their colleagues from Lomonosov Moscow State University have proposed a way to keep track of the charge level of an operating vanadium flow battery, as well as its long-term health, by monitoring the changing color of the electrolyte solution. Vanadium flow batteries are massive energy storage devices used to supply backup power to data centers and other critical facilities in the event of a blackout, as well as to balance the energy grid by smoothing out the variable generation from solar and wind farms and the daily peaks in electricity consumption. The study is published in the Journal of Energy Storage.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-01T16:40:10+00:00",
+      "coletado_em": "2026-12-01T17:18:23.320280+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/-50-shades-of-vanadium-1.jpg",
+      "score": 4.928,
+      "cobertura": []
+    },
+    "texto_fonte": "Scientists determine vanadium flow battery charge level based on electrolyte solution color\nGet Instant Summarized Text (GIST)\nOptical monitoring of the negative electrolyte tracked the state of charge of a laboratory vanadium flow battery within 1.2–1.9 percentage points of chemical titration. Over 111 cycles, the narrowing range of charge levels indicated capacity loss to within 0.8 percentage points of the reference measurement.\nThis summary was automatically generated using AI. Full disclaimer\nA team of researchers from Skoltech—a VEB.RF Group institution—and their colleagues from Lomonosov Moscow State University have proposed a way to keep track of the charge level of an operating vanadium flow battery, as well as its long-term health, by monitoring the changing color of the electrolyte solution. Vanadium flow batteries are massive energy storage devices used to supply backup power to data centers and other critical facilities in the event of a blackout, as well as to balance the energy grid by smoothing out the variable generation from solar and wind farms and the daily peaks in electricity consumption. The study is published in the Journal of Energy Storage.\nVanadium flow batteries are large-scale energy storage devices increasingly used to stabilize the energy grid and provide backup power in China and Britain, among other countries. The batteries, which incorporate large volumes of liquid electrolyte in tanks, soak up energy during the night or when the weather favors wind and solar generation and release this energy during evening peak hours or when there is little wind and sunlight or an emergency interruption in the power supply.\nWhat these batteries lack in compactness they make up for in safety, scalability and longevity. The water-based liquid electrolytes are nonflammable and nearly eliminate the risk of fires. Modular design allows for easy expansion and customization: Adding electrolyte increases capacity and stacking modules increases power (with lithium-ion tech, capacity and power have to be scaled in tandem). The electrolyte does not irreversibly degrade over time and can be reused or recycled, so maintenance is relatively inexpensive, and an installation can last 20 years or more.\n\"As with any battery, it is crucial that you know how much charge you have at any given time. It is annoying enough to see your phone charge slowly inch toward 10% and then abruptly drop to 0% due to some faulty calculation, but when you're operating on an industrial scale, such inaccuracies can prove really costly,\" said the study's lead author, Ilia Khristoforov, a Ph.D. student in Skoltech's Engineering Systems program.\n\"In a phone battery, to stick to that example, charge is stored in a sheet of solid material,\" the researcher went on. \"Our kind of storage relies on multiple vanadium compounds turning into one another in a water solution of sulfuric acid. Add enough electrolyte, and you can scale up the system to kilowatt-hours or megawatt-hours. That said, knowing the amount of charge becomes even more important, because critical infrastructure may depend on it.\"\nThe most accurate way to gauge the charge is chemical analysis of the relative concentrations of vanadium ions in the electrolyte. Other methods drift in long-term use: Counting the current that flows in and out accumulates errors, and measuring the battery's voltage at rest is thrown off once the two halves of the battery fall out of balance.\n\"Naturally, extracting a portion of the solution for chemical analysis is impractical, because you have to take the system apart. Our method is noninvasive: We simply let the electrolyte flow through a flat, transparent compartment, where we can shine light through it and thus track the variation of its color,\" said the study's principal investigator, Mikhail Pugach, an assistant professor at Skoltech Energy.\nIn the setup, a thin, transparent flow cell with a white LED on one side and an inexpensive color sensor on the other is placed in the loop that circulates the electrolyte. Vanadium ions in different oxidation states have different colors, so the sensor's readings reveal how much charge has been stored.\nIn the negative electrolyte, the solution shifts from green (V³⁺) to violet (V²⁺) as the battery charges. In the physically separate tank with positive electrolyte, V⁴⁺ ions are blue and V⁵⁺ ions are orange, but at a commercially viable concentration, that solution turns nearly black in the middle of the charge range, as the ions form dark complexes. The team therefore relied on the negative electrolyte for continuous tracking.\nTo validate the method, the researchers compared its readings with those from chemical titration, carried out together with colleagues from Lomonosov Moscow State University, and from two other conventional approaches. In a laboratory battery cell, the color-based charge estimates deviated from the titration results by only 1.2 to 1.9 percentage points, depending on the electrolyte and its concentration. This falls within the uncertainty of the titration procedure itself. By comparison, coulomb counting accumulated an error of more than 5% per cycle and, without recalibration, pushed the estimated charge above 100% within the first five cycles. The color sensor's readings also stayed consistent at diverse charging and discharging rates.\nThe same color-based signal can also reveal the battery's long-term health. As a battery ages, the range of charge levels it can swing through in each cycle narrows, and the sensor tracks that narrowing. Over 111 charge-discharge cycles, during which the battery lost about 30% of its capacity, the color-based health estimate matched the reference measurement of the capacity to within 0.8 percentage points. To put this in perspective, voltage measurements at rest captured only 4.4 of the 30.1 percentage points of capacity loss.\n\"At this stage, the assessment of the battery's health is fairly simple and indirect: If at its maximum the battery reaches a lower charge than before, it has degraded. We intend to go deeper and make this assessment more sophisticated and extend its range of applicability to higher electrolyte concentrations and operating temperatures than those considered in this study,\" Khristoforov added.\nMore information\nIlia Khristoforov et al., Operando state of charge and state of health monitoring in vanadium redox flow batteries via color sensing, Journal of Energy Storage (2027). DOI: 10.1016/j.est.2026.125317",
+    "autor_fonte": "Nicolas Posunko",
+    "site_fonte": "Tech Xplore",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/-50-shades-of-vanadium-1.jpg",
+    "imagem_arquivo": "imagens/energia_materiais-scientists-determine-vanadium-flow-batte.jpg",
+    "imagem_credito": "Tech Xplore",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "ciberseguranca",
+    "candidato": {
+      "id": "b5f96acd9d18",
+      "titulo": "Ataque hacker à Estapar compromete dados de cartões e documentos de clientes",
+      "url": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-a-estapar-compromete-dados-de-cartoes-e-documentos-de-clientes/",
+      "resumo": "Empresa confirmou o acesso não autorizado e recomendou que consumidores com cartões ainda válidos solicitem o cancelamento e a emissão de novos O post Ataque hacker à Estapar compromete dados de cartões e documentos de clientes apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T01:37:07+00:00",
+      "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+      "imagem_feed": null,
+      "score": 3.922,
+      "cobertura": []
+    },
+    "texto_fonte": "Um ataque cibernético contra a Estapar comprometeu uma base de dados que continha informações completas de cartões de pagamento de clientes, incluindo números, códigos de segurança e datas de validade. A empresa confirmou o acesso não autorizado e recomendou que consumidores com cartões ainda válidos solicitem o cancelamento e a emissão de novos.\nO incidente ocorreu em 4 de outubro e atingiu parte da base de dados legada do antigo aplicativo Vaga Inteligente. Além das informações dos cartões, os registros envolvidos continham nomes dos titulares e documentos de identidade.\nA Estapar informou que identificou, em 26 de outubro, a possibilidade de exposição de dados pessoais. As investigações técnicas, conduzidas com o apoio de especialistas externos, continuam em andamento.\nQuais informações foram expostas?\nDe acordo com o e-mail enviado pela empresa a clientes afetados, a base atingida continha:\n- Número completo do cartão de pagamento;\n- Código de segurança (CVV);\n- Data de validade;\n- Nome do titular;\n- Documento de identidade.\nEm uma das notificações individuais às quais o Olhar Digital teve acesso, a Estapar identificou um cartão cadastrado em janeiro de 2019. O comunicado, porém, não informa quantos clientes ou cartões foram atingidos pelo incidente.\nA empresa confirmou evidências de acesso não autorizado à base de dados, mas afirmou que ainda não conseguiu determinar se as informações foram copiadas ou transferidas para fora de seus sistemas. Também não foram encontradas evidências de divulgação pública dos registros.\nLeia mais:\n- Ataque hacker derruba sistemas de previdência do governo do Reino Unido\n- Alemanha investiga rumor de que IA conseguiu quebrar criptografia usada por bancos\n- O que a Anthropic realmente descobriu sobre a segurança da criptografia na era quântica\n- Ataque hacker com IA atinge governo do Canadá e expõe milhares de informações\nO que a Estapar está fazendo?\nApós identificar o incidente, a empresa adotou medidas para interromper os acessos indevidos e reforçar a segurança dos sistemas envolvidos.\nEntre as providências informadas estão o bloqueio de acessos, a revisão e substituição de credenciais, a restrição de permissões, o isolamento dos componentes afetados e a desativação do sistema comprometido.\nA Estapar também contratou especialistas externos para investigar o ocorrido, reforçou os mecanismos de monitoramento e comunicou o incidente à Agência Nacional de Proteção de Dados (ANPD) e aos bancos emissores dos cartões envolvidos.\nA empresa afirmou ainda que monitora a internet em busca de possíveis publicações dos dados. Até o momento, segundo o comunicado, não foram identificadas evidências de divulgação.\nO que os clientes devem fazer?\nMesmo sem confirmação de que as informações foram retiradas dos sistemas ou publicadas, a Estapar recomenda que clientes com cartões ainda válidos entrem em contato com os bancos emissores para solicitar o cancelamento e a emissão de um novo cartão.\nA empresa também orienta os consumidores a acompanhar as movimentações e faturas. Caso identifiquem alguma transação desconhecida, devem procurar imediatamente a instituição financeira para contestá-la. Em situações de suspeita de fraude, a recomendação é registrar um boletim de ocorrência.\nOutro cuidado envolve possíveis tentativas de golpe. Com acesso a informações, como nome e documento de identidade, criminosos podem tentar se passar pela Estapar ou por instituições financeiras em ligações, mensagens e e-mails fraudulentos.\nPor isso, a empresa recomenda desconfiar de contatos inesperados que solicitem pagamentos, senhas, códigos de autenticação ou instalação de aplicativos. Também orienta que os clientes não cliquem em links nem abram anexos suspeitos e confirmem qualquer comunicação diretamente pelos canais oficiais.\nA Estapar disponibilizou um canal de atendimento para dúvidas sobre o incidente pelo endereço [email protected]. Mais informações também estão disponíveis no comunicado oficial da empresa.",
+    "autor_fonte": "Rodrigo Mozelli",
+    "site_fonte": "Olhar Digital",
+    "imagem_url": "https://olhardigital.com.br/wp-content/uploads/2026/12/estapar.jpg",
+    "imagem_arquivo": "imagens/ciberseguranca-ataque-hacker-a-estapar-compromete-dados.jpg",
+    "imagem_credito": "Olhar Digital",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-a-estapar-compromete-dados-de-cartoes-e-documentos-de-clientes/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  }
+]

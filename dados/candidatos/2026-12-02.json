@@ -1,5 +1,37 @@
 [
  {
+  "id": "009531a027bb",
+  "titulo": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+  "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+  "resumo": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T20:16:23+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "00bbab38d6a6",
+  "titulo": "Medical records study suggests concussions may be underdiagnosed among young children",
+  "url": "https://medicalxpress.com/news/2026-12-medical-concussions-underdiagnosed-young-children.html",
+  "resumo": "A Johns Hopkins Children's Center study using medical records from pediatric emergency department visits in a national network suggests that concussions may be underdiagnosed among children ages 1 to 4 with head injuries.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T02:20:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/child-head-injury.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "00d4c339bc92",
   "titulo": "Top de linha: Galaxy S25 Ultra fica muito mais barato na Cyber Monday do AliExpress",
   "url": "https://tecnoblog.net/achados/top-de-linha-galaxy-s25-ultra-esta-mais-barato-na-cyber-monday-do-magalu/",
@@ -14,6 +46,42 @@
   "publicado": "2026-11-30T14:36:30+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
   "imagem_feed": "https://www.youtube.com/embed/fhHy42sCsoI",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "0145d1ae0d5f",
+  "titulo": "Motorola confirma 21 celulares que vão receber a nova IA Qira; o seu está na lista?",
+  "url": "https://canaltech.com.br/apps/motorola-confirma-21-celulares-que-vao-receber-a-nova-ia-qira-o-seu-esta-na-lista/",
+  "resumo": "Motorola confirma 21 celulares que vão receber a nova IA Qira; o seu está na lista? A Motorola divulgou a lista de celulares compatíveis com a assistente de inteligência artificial Qira no Android 17. A ferramenta estreou no Motorola Signature 27 e agora chega a outros 20 aparelhos da marca em atualização. O recurso pode executar diversas ações de IA no celular como resumo diário com informações personalizadas, gravação e anotação inteligente de reuniões, criação de imagens e conversa por chat ou áudio. Além disso, o modo permite integrar dispositivos de Motorola e Lenovo , então uma descoberta do celular pode ser levada rapidamente para o PC. A Qira não substitui o Gemini : ambos os assistentes podem ser usados no sistema Android dos aparelhos das linhas Signature, Edge e Razr da Motorola. Quais celulares vão receber a IA Qira? A lista de aparelhos da Motorola inclui estes modelos: Motorola Signature 27 Motorola Signature Edge 70 Edge 70 Fusion Edge 70 Fusion+ Edge 70 Pro Edge 60 Edge 60 Neo Edge 60 Fusion Edge 60 Pro Edge 50 Neo Edge 50 Fusoin Edge 50 Pro Edge 50 Ultra Razr 70 Razr 70 Ultra Razr 60 Razr 60 Ultra Razr 50 Razr 50 Ultra Razr Fold Quais são os recursos da Qira? Confi",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "software",
+   "hardware",
+   "computadores_pessoais",
+   "inteligencia_artificial",
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T20:31:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/R1MIS3n4-wm-d14_9q1TZ19iNFk=/1200x675/smart/filters:format(webp):quality(85)/4373ad2b-2fdd-4e51-9136-2ef5d8c5e7ba.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "014c31aa9562",
+  "titulo": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+  "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+  "resumo": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T18:59:25+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -115,6 +183,22 @@
   "cobertura": []
  },
  {
+  "id": "05b11dbe1117",
+  "titulo": "Proception takes hands-first approach with Pro-1 robot",
+  "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+  "resumo": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
+  "fonte": "The Robot Report",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "robotica"
+  ],
+  "publicado": "2026-12-01T17:08:29+00:00",
+  "coletado_em": "2026-12-02T06:55:51.144296+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "06579ae5b6bf",
   "titulo": "Opinion: Doctors in training have to get out of the classroom and into the living room",
   "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
@@ -147,6 +231,38 @@
   "cobertura": []
  },
  {
+  "id": "070c03b32e4a",
+  "titulo": "Suicide intervention effort fails in tribal communities",
+  "url": "https://medicalxpress.com/news/2026-12-suicide-intervention-effort-tribal-communities.html",
+  "resumo": "Suicide is a leading cause of death among American Indian and Alaska Native people. In a study published on Nov. 2 in JAMA Network Open, researchers report that a test intervention aimed at reducing these deaths failed to diminish the risk of suicide among participants who received the intervention. The investigators described the project as the largest-ever community-engaged suicide-prevention trial in American Indian and Alaska Native populations. The study was co-led by Kate Comtois, director of the Center for Suicide Prevention and Recovery at UW Medicine, and Lonnie Nelson, a professor at Washington State University.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:20:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/messages-app.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "077e9a6ba43c",
+  "titulo": "A wife got WoW: Forever players to kill her husband's character to stop his late-night gaming sessions",
+  "url": "https://www.techspot.com/news/114774-wow-forever-wife-puts-bounty-husband-character-stop.html",
+  "resumo": "According to a now-viral social media post, the wife, identified only as Chen, recruited fellow WoW players to kill her husband Li's in-game character to ensure he got some much-needed sleep. Her actions were reportedly motivated not only by frustration over Li's addiction to WoW: Forever but also by concerns... Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T17:36:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-23e.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "07871818d652",
   "titulo": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
   "url": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
@@ -159,6 +275,22 @@
   "publicado": "2026-11-30T22:00:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.307503+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/pAoB9EuGmd5ugEnbanD4cF-1920-80.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "086ac6cd27a8",
+  "titulo": "There’s a lot of open-source robotics data all of a sudden",
+  "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+  "resumo": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T20:50:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -304,12 +436,28 @@
   "fonte": "Tecnoblog",
   "peso_fonte": 0.65,
   "categorias": [
-   "software",
-   "astrofisica"
+   "astrofisica",
+   "software"
   ],
   "publicado": "2026-12-01T13:31:21+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
   "imagem_feed": "https://www.youtube.com/embed/ycsva9hvHcU",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "0ea54253a9b2",
+  "titulo": "Enceladus' icy plumes reveal secrets beneath its surface",
+  "url": "https://phys.org/news/2026-12-enceladus-icy-plumes-reveal-secrets.html",
+  "resumo": "The plumes of Saturn's moon Enceladus are among the most incredible spectacles in our solar system, as they have been observed shooting massive amounts of water, water ice and other substances from Enceladus' subsurface ocean. Discovered and studied by NASA's now-retired Cassini spacecraft, Enceladus' plumes represent significant evidence that geological, and potentially astrobiological, activity is brewing deep inside the small moon. But how complex is the journey from Enceladus' interior to its surface and the vacuum of space?",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T21:40:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/enceladus-icy-plumes-r.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -321,12 +469,28 @@
   "fonte": "New Scientist",
   "peso_fonte": 0.85,
   "categorias": [
-   "medicina",
-   "ciberseguranca"
+   "ciberseguranca",
+   "medicina"
   ],
   "publicado": "2026-12-01T06:00:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.359104+00:00",
   "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322553248.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "0fe0ec5d3e37",
+  "titulo": "Tianma Radio Telescope uncovers a pulsar 'museum' of scintillation arcs",
+  "url": "https://phys.org/news/2026-12-tianma-radio-telescope-uncovers-pulsar.html",
+  "resumo": "PSR B0355+54 resembles an unprecedented \"museum\" of scintillation arcs, exhibiting a wide range of arc morphologies previously observed across numerous pulsars, according to a new study.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T20:40:12+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/tianma-radio-telescope.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -343,6 +507,38 @@
   "publicado": "2026-12-01T16:19:54+00:00",
   "coletado_em": "2026-12-01T17:18:23.309679+00:00",
   "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/07/image_a29c97.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "1036be296e08",
+  "titulo": "Biofortified corn shows promise for improving nutrition and gut health",
+  "url": "https://phys.org/news/2026-12-biofortified-corn-nutrition-gut-health.html",
+  "resumo": "A new study co-led by Cornell in collaboration with the Institute of Nutrition of Central America and Panama suggests that breeding corn with higher zinc content could help malnourished people to better absorb the essential mineral and may also offer a model for larger trials.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T23:40:03+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2017/maize.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "10a0e6e3d6cd",
+  "titulo": "Leite materno ativa produção de calor em recém-nascidos e protege contra hipotermia",
+  "url": "https://agencia.fapesp.br/leite-materno-ativa-producao-de-calor-em-recem-nascidos-e-protege-contra-hipotermia/59730",
+  "resumo": "Pesquisadores da Unicamp descobriram que uma proteína do leite estimula o intestino do bebê a liberar um hormônio que aciona o tecido adiposo marrom; descoberta abre caminho para novas estratégias terapêuticas",
+  "fonte": "Agência FAPESP",
+  "peso_fonte": 0.9,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": null,
+  "coletado_em": "2026-12-02T06:55:51.160164+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -541,6 +737,22 @@
   "cobertura": []
  },
  {
+  "id": "14def626be98",
+  "titulo": "One-eyed birds of prey can survive in the wild",
+  "url": "https://phys.org/news/2026-12-eyed-birds-prey-survive-wild.html",
+  "resumo": "Every year, birds arrive at the Bird of Prey Clinic run by Université de Montréal's Faculty of Veterinary Medicine with serious injuries that have left them blind in one eye.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T21:20:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-rehabilitated-red-ta.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "154b778755dd",
   "titulo": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
   "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
@@ -573,6 +785,38 @@
   "cobertura": []
  },
  {
+  "id": "159d359ebbce",
+  "titulo": "Video tracks Tycho's supernova shock wave with help from Chandra",
+  "url": "https://phys.org/news/2026-12-video-tracks-tycho-supernova-chandra.html",
+  "resumo": "Four and a half centuries after light from a supernova reached Earth, astronomers have created a new video of the supernova's aftermath. They have shown that the blast wave from the supernova is rumbling outward at about 5 million miles per hour (8 million kilometers per hour) and have laid the basis for a deeper understanding of the star's demise.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T19:20:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-chandra-sets-the.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "15fccb5b1565",
+  "titulo": "Congress passed a giant infrastructure bill",
+  "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+  "resumo": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T22:59:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "16a86e269c5b",
   "titulo": "New deep-sea fish species discovered in the stomach contents of another fish",
   "url": "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html",
@@ -596,13 +840,45 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
+   "energia_materiais",
    "hardware",
-   "inteligencia_artificial",
-   "energia_materiais"
+   "inteligencia_artificial"
   ],
   "publicado": "2026-12-01T16:00:05+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/A-ldjbHI1AV4pPxKkWfkuKUFq8o=/1200x675/smart/filters:format(webp):quality(85)/88338dee-1966-4d9c-ad46-2af583fc28b7.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "175ece8ca31f",
+  "titulo": "Shades of Autumn and Winter in Japan",
+  "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+  "resumo": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+  "fonte": "NASA",
+  "peso_fonte": 1.0,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-02T05:01:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146839+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "181ebe261a02",
+  "titulo": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+  "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+  "resumo": "New algorithm is wildly impractical. Here's why it matters anyway.",
+  "fonte": "Ars Technica",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "software"
+  ],
+  "publicado": "2026-12-01T19:17:08+00:00",
+  "coletado_em": "2026-12-02T06:55:51.145152+00:00",
+  "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -640,6 +916,22 @@
   "cobertura": []
  },
  {
+  "id": "195b1d14bab4",
+  "titulo": "Endangered southern resident killer whales eat a more diverse diet than previously thought, study finds",
+  "url": "https://phys.org/news/2026-12-endangered-southern-resident-killer-whales.html",
+  "resumo": "Southern resident killer whales may be best known as big consumers of Chinook salmon, but a new study found the whales' diets include significant amounts of coho salmon, chum salmon and such groundfish species as Pacific halibut.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T22:20:09+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-southern-resident-ki.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "1ad91181e9ba",
   "titulo": "Ancient skulls challenge decades of thinking about human evolution",
   "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
@@ -668,6 +960,22 @@
   "publicado": "2026-12-01T16:20:08+00:00",
   "coletado_em": "2026-12-01T17:18:23.299378+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2017/6-inflammatory.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "1b763639a110",
+  "titulo": "Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora?",
+  "url": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
+  "resumo": "Roberto Pena Spinelli, colunista do Olhar Digital News, analisa se a IA já é capaz de quebrar a criptografia global O post Fala AI: IA da Anthropic encontra fragilidades em criptografias avançadas; e agora? apareceu primeiro em Olhar Digital .",
+  "fonte": "Olhar Digital",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-02T01:21:17+00:00",
+  "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -736,6 +1044,54 @@
   "cobertura": []
  },
  {
+  "id": "1d4e63292176",
+  "titulo": "The unfolding Jensen Huang scandal: a timeline",
+  "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+  "resumo": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T23:45:58+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "1d63545c6638",
+  "titulo": "Largest study of its kind maps type 2 diabetes risk in muscle, one cell at a time",
+  "url": "https://medicalxpress.com/news/2026-12-largest-kind-diabetes-muscle-cell.html",
+  "resumo": "Skeletal muscle, which helps the body perform a wide range of movements, makes up about 40% of body mass.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:20:05+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/largest-study-of-its-k.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "1d78d5d7a847",
+  "titulo": "New Xbox emulator for Windows uses native code to run GTA VI on PC",
+  "url": "https://www.techspot.com/news/114778-new-xbox-emulator-windows-uses-native-code-run.html",
+  "resumo": "A developer known as Zortos released XSEmu over the weekend as a free, open-source launcher for Windows 10 and 11. It comes with its own built-in runner, XSEmu Core. Players simply point it to their game folders and can choose between Series X and Series S modes for each title. Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T18:20:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-16b.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "1e12f4dfa447",
   "titulo": "Lançamento: AirPods 5 surgem com 35% OFF na Cyber Monday 2026",
   "url": "https://tecnoblog.net/achados/lancamento-airpods-5-surgem-com-35-off-na-cyber-monday-2026/",
@@ -792,13 +1148,29 @@
   "fonte": "Tecnoblog",
   "peso_fonte": 0.65,
   "categorias": [
-   "software",
    "astrofisica",
-   "energia_materiais"
+   "energia_materiais",
+   "software"
   ],
   "publicado": "2026-11-30T20:09:51+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
   "imagem_feed": "https://www.youtube.com/embed/3ymFA3INQGc",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "20bd2bc0ded6",
+  "titulo": "Vaccine uptake rises among adults with systemic lupus erythematosus",
+  "url": "https://medicalxpress.com/news/2026-12-vaccine-uptake-adults-lupus-erythematosus.html",
+  "resumo": "Patients with systemic lupus erythematosus (SLE) have an increased uptake of vaccinations but an elevated respiratory infection burden, according to a study published online Nov. 6 in Rheumatology.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:10:03+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2019/9-vaccine.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -831,6 +1203,72 @@
   "publicado": "2026-12-01T12:40:05+00:00",
   "coletado_em": "2026-12-01T17:18:23.306764+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/dark-matter-could-have.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "236248b3fecc",
+  "titulo": "Lançamento do Atlas Socioambiental de Diadema",
+  "url": "https://agencia.fapesp.br/lancamento-do-atlas-socioambiental-de-diadema/59736",
+  "resumo": "E-book, resultado de parceria entre a Unifesp e prefeitura do município, aborda flora e arborização urbana, fauna, recursos hídricos, evolução urbana e clima, saneamento e fontes poluidoras, direito ambiental e políticas públicas, desenvolvimento econômico e patrimônio cultural",
+  "fonte": "Agência FAPESP",
+  "peso_fonte": 0.9,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": null,
+  "coletado_em": "2026-12-02T06:55:51.160164+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "23bd22a2b10b",
+  "titulo": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
+  "url": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
+  "resumo": "Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis mouse model, while the other enhances cellular metabolic activity and migration but restrains osteogenic differentiation in laboratory experiments. These findings reveal distinct molecular pathways governing stem cell behavior and may inform new strategies for periodontal regeneration.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-02T02:40:03+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/micrornas-shape-period.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "242af60f2d8d",
+  "titulo": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+  "url": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
+  "resumo": "The name's Raker. Moonraker.",
+  "fonte": "Space.com",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T22:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/YSUtY2jRE36Ei6norBsKP7-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "243db9ed09a0",
+  "titulo": "Processadores Intel Nova Lake podem não ter placas-mãe no lançamento",
+  "url": "https://canaltech.com.br/hardware/processadores-intel-nova-lake-podem-nao-ter-placas-mae-no-lancamento/",
+  "resumo": "Processadores Intel Nova Lake podem não ter placas-mãe no lançamento A próxima geração de processadores desktop da Intel, Nova Lake , pode enfrentar um obstáculo incomum em seu lançamento: a dificuldade de encontrar placas-mãe compatíveis nas lojas. Segundo o conhecido leaker Jaykihn0, uma escassez severa de PCBs ameaça restringir seriamente a oferta inicial da nova plataforma LGA 1954 . O alerta está alinhado a um levantamento recente do jornal japonês Nikkei Asia , que apontou que a demanda acelerada por data centers de inteligência artificial está engolindo a demanda por PCBs. Segundo esse rumor, os prazos de entrega para produção chegaram a até 30 meses , enquanto o custo das matérias-primas disparou cerca de 12 vezes. Como a família Nova Lake abandona o atual soquete LGA-1851 em favor do novo padrão LGA-1954 , qualquer consumidor que desejar migrar para os novos chips será obrigado a adquirir uma placa-mãe nova. O leaker também destacou que as fabricantes não contam com grande volume de estoques prévios de placas prontas para amortecer o impacto. Embora protótipos de modelos Z990 já tenham sido exibidos pela Gigabyte e outros indícios já apontaram para outras marcas, o volume ",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "hardware",
+   "computadores_pessoais",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T21:13:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/tL8iJJCAcp0k49WlGIBiI4UacGk=/1200x675/smart/filters:format(webp):quality(85)/6c7c0dcd-609b-4433-81a3-21d8339bc56a.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -896,6 +1334,22 @@
   "publicado": "2026-11-30T21:40:15+00:00",
   "coletado_em": "2026-12-01T17:18:23.320280+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/precise-degree-instead.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "2625f6cde36f",
+  "titulo": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
+  "url": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
+  "resumo": "On Oct. 20, U.S. company Varda Space Industries launched a small capsule into space with a special kind of cargo: a new drug to treat cancer.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-02T02:00:03+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/companies-are-manufact.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -1079,6 +1533,24 @@
   "cobertura": []
  },
  {
+  "id": "2d2f546997fe",
+  "titulo": "Xepa da Black: Lenovo Idea Tab Pro baixa R$ 1 mil em até 12x na Amazon",
+  "url": "https://tecnoblog.net/achados/xepa-da-black-lenovo-idea-tab-pro-baixa-r-1-mil-em-ate-12x-na-amazon/",
+  "resumo": "Lenovo Idea Tab Pro Gen 2 (128 GB) recebe cupom de R$ 500 OFF exclusivo para membros Amazon Prime. Tablet Premium traz chip Snapdragon, tela de 144 Hz e bateria de 10.200 mAh Xepa da Black: Lenovo Idea Tab Pro baixa R$ 1 mil em até 12x na Amazon",
+  "fonte": "Tecnoblog",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "hardware",
+   "computadores_pessoais",
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T21:44:50+00:00",
+  "coletado_em": "2026-12-02T06:55:51.166248+00:00",
+  "imagem_feed": "https://www.youtube.com/embed/a1Wzsb7GawY",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "2db78fcc5a03",
   "titulo": "AI threat to cryptography revealed as massively impractical",
   "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -1086,8 +1558,8 @@
   "fonte": "New Scientist",
   "peso_fonte": 0.85,
   "categorias": [
-   "quantica",
-   "inteligencia_artificial"
+   "inteligencia_artificial",
+   "quantica"
   ],
   "publicado": "2026-11-30T23:55:57+00:00",
   "coletado_em": "2026-12-01T17:18:23.359104+00:00",
@@ -1112,6 +1584,23 @@
   "cobertura": []
  },
  {
+  "id": "2ee37cdf28ba",
+  "titulo": "Ataque hacker com IA atinge governo do Canadá e expõe milhares de informações",
+  "url": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-com-ia-atinge-governo-do-canada-e-expoe-milhares-de-informacoes/",
+  "resumo": "Invasão comprometeu pelo menos 125 mil arquivos com informações militares e comerciais, segundo autoridades canadenses O post Ataque hacker com IA atinge governo do Canadá e expõe milhares de informações apareceu primeiro em Olhar Digital .",
+  "fonte": "Olhar Digital",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "inteligencia_artificial",
+   "ciberseguranca"
+  ],
+  "publicado": "2026-12-02T01:19:29+00:00",
+  "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "2efa15102eb4",
   "titulo": "MSI Crosshair A16 HX gaming laptop with an RTX 5070 GPU and a Ryzen 9 CPU is $400 off",
   "url": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-gaming-laptop-with-an-rtx-5070-gpu-and-a-ryzen-9-cpu-gets-usd400-off-at-amazon-comes-with-a-free-game",
@@ -1125,6 +1614,22 @@
   "publicado": "2026-11-30T16:45:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.305714+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/QXHo5f5QDePob4VrwatXSP-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "2f5c47527ebb",
+  "titulo": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
+  "url": "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/",
+  "resumo": "Pesquisa encontrou método teoricamente mais eficiente contra criptografias ML-KEM e ML-DSA, mas ainda não seria aplicável na vida real. Anthropic encontra possível fraqueza em criptografia pós-quântica",
+  "fonte": "Tecnoblog",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "quantica"
+  ],
+  "publicado": "2026-12-01T18:49:50+00:00",
+  "coletado_em": "2026-12-02T06:55:51.166248+00:00",
+  "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/04/capa_tbr-criptografia-quantica.png",
   "score": 0.0,
   "cobertura": []
  },
@@ -1152,7 +1657,8 @@
   "fonte": "IEEE Spectrum",
   "peso_fonte": 0.95,
   "categorias": [
-   "inteligencia_artificial"
+   "inteligencia_artificial",
+   "quantica"
   ],
   "publicado": "2026-12-01T16:30:02+00:00",
   "coletado_em": "2026-12-01T17:18:23.318383+00:00",
@@ -1241,6 +1747,22 @@
   "cobertura": []
  },
  {
+  "id": "343512af732d",
+  "titulo": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+  "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+  "resumo": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+  "fonte": "Space.com",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-02T05:05:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "347957d050fc",
   "titulo": "Printable solar film technology allows deployment on walls and lightweight roofs",
   "url": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
@@ -1253,6 +1775,22 @@
   "publicado": "2026-12-01T16:00:12+00:00",
   "coletado_em": "2026-12-01T17:18:23.320280+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-british-p.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "34c5bbb61c7d",
+  "titulo": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "resumo": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T17:45:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -1273,6 +1811,22 @@
   "cobertura": []
  },
  {
+  "id": "350e42d76ed0",
+  "titulo": "DJI too pricey? This 4K drone with 84-min flights is only $90 today",
+  "url": "https://www.pcworld.com/article/3303226/dji-too-pricey-this-4k-drone-with-84-min-flights-is-only-90-today.html",
+  "resumo": "NEW LOWEST PRICE Chubory F89 Camera Drone View Deal Drones let you take photos and videos from angles and approaches that simply aren’t possible with regular smartphones and DSLRs on the ground. But that doesn’t mean they’re only for pros. A good beginner camera drone can be easy to operate and fun to use for occasional recreational use, especially if you get one that’s compact and fitted with automatic features. One such camera drone is the Chubory F89, which is now on sale at Amazon for just $89.99 . That’s a stunning 56% off its original $202.99 price, marking a brand-new historical low that’s extremely affordable compared to mainstream options like the DJI Mini 4K ($299) and DJI Neo ($139). What the Chubory F89 offers A key feature of this camera drone is a control range of up to 2,650 feet (about half a mile), providing greater flexibility for recreational flights and aerial photography. However, this is the manufacturer’s specification, so your mileage may vary depending on actual flying conditions. Brushless motors are used to power the drone, resulting in a quieter and more stable flight that can better cope with strong winds. With the three supplied batteries, Chubory prom",
+  "fonte": "PCWorld",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T17:58:59+00:00",
+  "coletado_em": "2026-12-02T06:55:51.150367+00:00",
+  "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3303226-0-30080300-1796147947-Chubory-F89-Camera-Drone.jpg?quality=50&strip=all",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "3522b9bebd13",
   "titulo": "Conservation as colonization: How power plays into who gets to fish for salmon",
   "url": "https://phys.org/news/2026-11-colonization-power-plays-fish-salmon.html",
@@ -1289,6 +1843,22 @@
   "cobertura": []
  },
  {
+  "id": "35af382a20a2",
+  "titulo": "Researchers identify two ways to combat bacteria using material obtained from crustacean waste",
+  "url": "https://phys.org/news/2026-12-ways-combat-bacteria-material-crustacean.html",
+  "resumo": "Antibiotic resistance is one of the major challenges facing global public health. To tackle it, researchers from the Institute of Materials Science of Barcelona (ICMAB-CSIC), in collaboration with the University of Almería, have studied the antimicrobial properties of chitosan, a natural material that can be obtained from food industry waste, such as crustacean shells. Their study has identified two particularly effective compounds that could contribute to the development of new antimicrobial materials.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T21:00:08+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-identify-t-14.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "35b69391322d",
   "titulo": "We're rolling out a new model training control for Search Services History.",
   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -1301,6 +1871,22 @@
   "publicado": "2026-11-30T15:00:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.318895+00:00",
   "imagem_feed": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "35f059a0b7c1",
+  "titulo": "Precisely placed signals coax stem cells to form the beginnings of a human midsection",
+  "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
+  "resumo": "Harvard scientists have discovered a way to coax stem cells to form the beginnings of the human midsection, blazing a potential path for illuminating the causes of diseases and someday growing replacement organs.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-02T00:40:05+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/harvard-scientists-unl.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -1500,6 +2086,38 @@
   "cobertura": []
  },
  {
+  "id": "3a3fc3215402",
+  "titulo": "Simulated skies and real telescope data help AI pick out distant quasars",
+  "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+  "resumo": "In many astronomical images, stars, distant galaxies and quasars (bright cores of galaxies) appear as points of light that are hard to tell apart by appearance alone. To identify them, researchers analyze how the radiation they receive is distributed across different wavelengths. This work requires specialized observations and analyses, which can take too long given the huge volume of data produced by new sky surveys.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T23:00:02+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2023/galaxy.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "3a3fd916ab6d",
+  "titulo": "Gigabyte says server with banned Nvidia chips found in Shanghai was shipped to Malaysia",
+  "url": "https://www.techspot.com/news/114769-gigabyte-server-banned-nvidia-chips-found-shanghai-shipped.html",
+  "resumo": "Vincent Liu, a Gigabyte spokesperson, made the comments at a press conference on Monday. Gigabyte buys Nvidia processors and integrates them into finished servers. Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T19:01:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2025/08/2025-08-26-ts3_thumbs-2a1.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "3afc9e642c1d",
   "titulo": "Star Wars: Starfighter debuts first teaser ahead of 2027 release",
   "url": "https://www.techspot.com/news/114759-star-wars-starfighter-debuts-first-teaser-ahead-2027.html",
@@ -1560,6 +2178,22 @@
   "publicado": "2026-12-01T00:40:04+00:00",
   "coletado_em": "2026-12-01T17:18:23.303435+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/starfish-in-space.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "3c9b735840c4",
+  "titulo": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+  "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+  "resumo": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
+  "fonte": "Space.com",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T21:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/BFhutcJCHfriKAj7f9RgEF-1920-80.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -1692,6 +2326,22 @@
   "cobertura": []
  },
  {
+  "id": "3fce7689173c",
+  "titulo": "Wireless communications technique improves quantum error correction in simulations",
+  "url": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+  "resumo": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "quantica"
+  ],
+  "publicado": "2026-12-01T19:40:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.149022+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-quantum.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "4039e0844ab8",
   "titulo": "WhatsApp e Telegram pedem atualização urgente contra falha crítica no iPhone",
   "url": "https://canaltech.com.br/apps/whatsapp-e-telegram-pedem-atualizacao-urgente-contra-falha-critica-no-iphone/",
@@ -1721,6 +2371,22 @@
   "publicado": "2026-11-30T20:20:06+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discover-h-14.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "41b88bec8165",
+  "titulo": "Venus dazzles and Mars doubles in brightness — Don't miss December's planetary show",
+  "url": "https://www.space.com/stargazing/venus-dazzles-and-mars-doubles-in-brightness-dont-miss-decembers-planetary-show",
+  "resumo": "From Saturn's rings after sunset to a brilliant Venus before dawn, December offers plenty of reasons to look up.",
+  "fonte": "Space.com",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T19:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/unNuPRynkpKzDHgFLr9ZkR-1920-80.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -1787,6 +2453,38 @@
   "publicado": "2026-11-30T12:30:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.305714+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/VzF2TuGpTnMz9y3jZ5ZkKi-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "4323bab22e1a",
+  "titulo": "The near side of the moon may be heated by a vast layer of radioactive material between its crust and mantle",
+  "url": "https://phys.org/news/2026-12-side-moon-vast-layer-radioactive.html",
+  "resumo": "The moon harbors radioactive isotopes left over from its early formation. In particular, uranium-238 and thorium-232 have long enough half-lives (4.4 billion and 14 billion years, respectively) to remain in relatively high abundance. Past studies have detected these radioactive materials but have not been able to map out their global distribution and abundance very well. Measuring heat escaping at different sites can reveal where those elements ended up and how the moon cooled.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T18:40:11+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-near-side-of-the-m.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "437fcd49e840",
+  "titulo": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+  "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "resumo": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
+  "fonte": "InfoQ",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "software"
+  ],
+  "publicado": "2026-12-01T19:50:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.144890+00:00",
+  "imagem_feed": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -1905,6 +2603,22 @@
   "cobertura": []
  },
  {
+  "id": "47666dcd5059",
+  "titulo": "Star cluster ages help reconstruct when one star engulfed its companion",
+  "url": "https://phys.org/news/2026-12-star-cluster-ages-reconstruct-engulfed.html",
+  "resumo": "Most stars in the universe are not born alone but exist in pairs called binaries. Binary stars orbit each other, sometimes across great distances. Common envelope evolution is one of the most important, but least understood, phases in the lives of binary stars. Because the common envelope phase lasts only hundreds of days—a blink when a star's lifetime can stretch billions of years—it is extremely rare to observe directly.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T23:20:09+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/artist-rendering-of-al.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "47c2846ec4c4",
   "titulo": "Google continues Belgium AI data center construction without a permit; authorities order halt",
   "url": "https://www.tomshardware.com/tech-industry/data-centers/google-continues-belgium-data-center-construction-without-permit-strike-two-from-googles-earlier-illegal-tree-cutting-in-finland",
@@ -2003,6 +2717,23 @@
   "cobertura": []
  },
  {
+  "id": "487c212217ce",
+  "titulo": "Hubble prepara terreno para futuro telescópio com registro de \"mar\" de estrelas no centro da Via Láctea",
+  "url": "https://canaltech.com.br/ciencia-e-espaco/hubble-prepara-terreno-para-futuro-telescopio-com-registro-de-mar-de-estrelas-no-centro-da-via-lactea/",
+  "resumo": "Hubble prepara terreno para futuro telescópio com registro de \"mar\" de estrelas no centro da Via Láctea A NASA publicou imagens espetaculares capturadas pelo telescópio Hubble. O observatório voltou seus “olhos” para o centro da nossa galáxia, onde flagrou incontáveis estrelas em tons de azul, amarelo e vermelho , distribuídas pela região central da Via Láctea. De acordo com a agência espacial, as imagens foram produzidas a partir das observações do chamado bojo galáctico , uma região ao redor do centro do disco galáctico onde há estrelas agrupadas de forma esférica. Além da beleza espetacular, o bojo galáctico da Via Láctea é de interesse científico porque é ali que está quase 25% da massa estelar da nossa galáxia. Assim, os astrônomos exploram esta região em busca de novos planetas e de pistas sobre a formação e evolução das galáxias. Telescópio Hubble O Hubble estuda o universo principalmente a partir da luz ultravioleta, visível (aquela que nossos olhos conseguem enxergar) e no infravermelho próximo. Desta vez, o telescópio observou o espaço em comprimentos de onda que se sobrepõem àqueles aos quais o futuro telescópio Nancy Grace Roman vai observar quando iniciar sua missão ci",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "biologia",
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T20:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/hpFsWHMWjsTZ53NuWhMx9OPUarM=/1200x675/smart/filters:format(webp):quality(85)/314a037f-0a23-4536-a58e-b5baf89d1934.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "4935acd10ad3",
   "titulo": "Sem conversa: ChatGPT passa por instabilidade nesta terça-feira (1º)",
   "url": "https://canaltech.com.br/inteligencia-artificial/sem-conversa-chatgpt-passa-por-instabilidade-nesta-terca-feira-1/",
@@ -2058,8 +2789,8 @@
   "fonte": "Tecnoblog",
   "peso_fonte": 0.65,
   "categorias": [
-   "software",
-   "astrofisica"
+   "astrofisica",
+   "software"
   ],
   "publicado": "2026-12-01T13:51:16+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
@@ -2080,6 +2811,38 @@
   "publicado": "2026-12-01T11:28:54+00:00",
   "coletado_em": "2026-12-01T17:18:23.308344+00:00",
   "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-27.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "4b8fdb81b96e",
+  "titulo": "Projeto da Fiocruz analisa trajetória do DataSUS e seu papel estratégico no SUS",
+  "url": "https://agencia.fiocruz.br/projeto-da-fiocruz-analisa-trajetoria-do-datasus-e-seu-papel-estrategico-no-sus",
+  "resumo": "Projeto da Fiocruz analisa trajetória do DataSUS e seu papel estratégico no SUS renata.moehlecke Ter, 01/12/2026 - 10:00",
+  "fonte": "Agência Fiocruz",
+  "peso_fonte": 0.9,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T13:00:46+00:00",
+  "coletado_em": "2026-12-02T06:55:51.141918+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "4bf7fccf283b",
+  "titulo": "SpaceX is planning to launch $19 billion of chips into space every year",
+  "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+  "resumo": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T21:31:12+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -2133,6 +2896,38 @@
   "cobertura": []
  },
  {
+  "id": "4da2a88a7816",
+  "titulo": "Meta is launching a new app to help you find local events",
+  "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+  "resumo": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T20:18:03+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "4dd77f9c0ba1",
+  "titulo": "Chandra uncovers dust-shrouded details in a high-mass X-ray binary",
+  "url": "https://phys.org/news/2026-12-chandra-uncovers-shrouded-high-mass.html",
+  "resumo": "We can thank visible light for showing us the beauty of distant nebulae and other objects. But astronomers are more concerned with what they call diagnostic light. This is light across the electromagnetic spectrum that reveals the physics of objects that are not encoded in visible light. X-rays are part of that.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-02T00:40:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-dust-shrouded-high-m.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "4e1f8ba91ed1",
   "titulo": "NVIDIA é acusada de distribuir livros piratas via torrent e repassá-los à Adobe",
   "url": "https://canaltech.com.br/mercado/nvidia-e-acusada-de-distribuir-livros-piratas-via-torrent-e-repassa-los-a-adobe/",
@@ -2163,6 +2958,39 @@
   "publicado": "2026-12-01T14:21:10+00:00",
   "coletado_em": "2026-12-01T17:18:23.305714+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/aeWAFazJe7NCRAH65jXmS-1920-80.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "4f8f2dcc2281",
+  "titulo": "Complex constellation of factors influences where US health systems operate",
+  "url": "https://medicalxpress.com/news/2026-12-complex-constellation-factors-health.html",
+  "resumo": "In 1970, 90% of hospitals in the U.S. were independently owned, but by 2019, 68% of hospitals had been acquired by larger companies known as \"health systems,\" according to the Bipartisan Policy Center. That number is continuing to increase, according to a team of Penn State researchers, who said that understanding why health systems own or manage hospitals in specific markets may provide insights about which people have access to technologically advanced care and how much certain demographic groups pay for health care.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T01:20:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/complex-constellation.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "50f38ef34bab",
+  "titulo": "YouTube e YouTube Music liberam retrospectiva de 2026; veja como acessar",
+  "url": "https://canaltech.com.br/apps/youtube-e-youtube-music-liberam-retrospectiva-de-2026-veja-como-acessar/",
+  "resumo": "YouTube e YouTube Music liberam retrospectiva de 2026; veja como acessar O YouTube e o YouTube Music começaram a disponibilizar suas retrospectivas de 2026 nesta terça-feira (1º). Entre as novidades deste ano estão um quiz personalizado sobre os vídeos assistidos, uma retrospectiva dos últimos seis anos e uma inteligência artificial (IA) capaz de responder perguntas sobre os hábitos musicais dos usuários. Batizadas de Recap , as retrospectivas das duas plataformas já estão disponíveis no Brasil, conforme constatou o Canaltech em testes. Não é necessário assinar o YouTube Premium para acessar os resumos anuais. As informações são apresentadas em cards interativos, em um formato semelhante aos Stories do Instagram. Cada imagem pode ser baixada individualmente ou compartilhada diretamente em outras redes sociais. Neste texto você encontra: O que mostra a retrospectiva do YouTube 2026? O que mostra a retrospectiva do YouTube Music 2026? Como acessar a retrospectiva do YouTube? Como acessar a retrospectiva do YouTube Music? O que mostra a retrospectiva do YouTube 2026? Nos testes do Canaltech, o YouTube Recap exibiu a quantidade de canais assistidos durante o ano, um ranking dos cinco c",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "hardware",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T17:50:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/T3ZoV2nSU5X0h5k_iOcwLCb01TI=/1200x675/smart/filters:format(webp):quality(85)/db899aa5-6afe-4d6b-9c0c-f2fda21a60b1.png",
   "score": 0.0,
   "cobertura": []
  },
@@ -2212,6 +3040,39 @@
   "publicado": "2026-12-01T12:10:40+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/b2xsgPo1OkKLHgIz3UIs-7Ez5iA=/1200x675/smart/filters:format(webp):quality(85)/e8b62fbf-e8b7-4658-8e07-28ff34e9e806.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "55111cdf2654",
+  "titulo": "Deezer libera retrospectiva de 2026 com estatísticas detalhadas; veja como acessar",
+  "url": "https://canaltech.com.br/apps/deezer-libera-retrospectiva-de-2026-com-estatisticas-detalhadas-veja-como-acessar/",
+  "resumo": "Deezer libera retrospectiva de 2026 com estatísticas detalhadas; veja como acessar A Deezer liberou sua retrospectiva musical de 2026 na segunda-feira (30). A edição deste ano traz um calendário personalizado com os dias em que o usuário ouviu música e, pela primeira vez, identifica álbuns entre os mais ouvidos que contêm faixas geradas por inteligência artificial (IA). A retrospectiva My Deezer Year já está disponível no Brasil, conforme constatou o Canaltech em testes. Além dos tradicionais rankings de artistas e músicas, a plataforma apresenta a quantidade de horas dedicadas aos artistas e álbuns favoritos do usuário e o número de reproduções de cada uma das suas faixas preferidas. A Deezer também disponibiliza uma playlist personalizada com as músicas mais ouvidas pelo usuário em 2026. O que mostra a retrospectiva da Deezer 2026? Nos testes do Canaltech, o My Deezer Year apresentou rankings dos cinco álbuns e músicas mais ouvidos, acompanhados do tempo de reprodução de cada disco e da quantidade de vezes que cada faixa foi executada. A retrospectiva também dedica um card ao artista favorito do usuário. Na conta utilizada pelo Canaltech, por exemplo, a banda Black Sabbath ocupou",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "hardware",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T18:58:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/G4LbZWTH2k6W8XLBnCRw7QItZXE=/1200x675/smart/filters:format(webp):quality(85)/448681b5-ecbf-47d1-867b-e233a9fce91e.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "55787590f558",
+  "titulo": "Project to explore in-space manufacturing, assembly of large antennas",
+  "url": "https://phys.org/news/2026-12-explore-space-large-antennas.html",
+  "resumo": "Cornell researchers will investigate a new approach for manufacturing and assembling large antennas in space, including radar systems capable of monitoring broad areas between the moon and low Earth orbit.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T19:00:14+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/project-to-explore-in.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -2319,12 +3180,28 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "software",
-   "astrofisica"
+   "astrofisica",
+   "software"
   ],
   "publicado": "2026-12-01T14:01:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/JvwvLPBDXTsZyQMxmSGdxtCtJao=/1200x675/smart/filters:format(webp):quality(85)/5c3bd249-bc35-4926-bbe4-9b60f69e03ec.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "56f965be15bd",
+  "titulo": "Colorectal cancer in young adults: Expert shares risk factors, prevention tips",
+  "url": "https://medicalxpress.com/news/2026-12-colorectal-cancer-young-adults-expert.html",
+  "resumo": "You may think that colorectal cancer only strikes older adults. Unfortunately, a growing number of people under 50 are being diagnosed with colorectal cancer. Many younger adults don't consider themselves at risk, since screening for colorectal cancer typically doesn't start until age 45. Dr. Derek Ebner, a gastroenterologist at Mayo Clinic, shares risk factors and tips for prevention.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T01:40:02+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/vegetables-on-plate.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -2389,6 +3266,72 @@
   "publicado": "2026-11-30T20:00:03+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/shaping-the-future-of.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "57e2c86606a5",
+  "titulo": "Jensen Huang’s congressional gauntlet is just getting started",
+  "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+  "resumo": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T22:53:54+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "57f182451808",
+  "titulo": "Samsung derruba preço da Galaxy Fit3 com cupom exclusivo no Magalu",
+  "url": "https://canaltech.com.br/produtos/samsung-derruba-preco-da-galaxy-fit3-com-cupom-exclusivo-no-magalu/",
+  "resumo": "Samsung derruba preço da Galaxy Fit3 com cupom exclusivo no Magalu A Galaxy Fit3 está saindo por R$ 149,10 no Pix , com a aplicação do cupom NATAL30 pelo aplicativo do Magazine Luiza. A oferta é interessante para quem procura uma pulseira inteligente acessível, com tela AMOLED e recursos para acompanhar exercícios e atividades do dia a dia. Para aproveitar o desconto, é necessário acessar a oferta pelo app da loja, aplicar o código no carrinho e selecionar o Pix como forma de pagamento. A condição também está associada às vantagens do Magalu para clientes elegíveis, então vale conferir se o desconto aparece antes de concluir o pedido. 🥇 Melhor custo-benefício: Samsung Galaxy Fit3 — R$ 147,15 ; 🥈 Alternativa para economizar e usar iPhone: Huawei Band 10 — R$ 208,55 ; 🥉 Melhor tela e autonomia: Xiaomi Smart Band 10 — R$ 319,90 . 🚨 Atenção: os valores das alternativas também são referências de ofertas anteriores e podem mudar conforme a loja, o estoque e a forma de pagamento. O que a Galaxy Fit3 oferece? A Galaxy Fit3 tem uma tela AMOLED de 1,6 polegada, corpo de alumínio e visual mais próximo ao de um smartwatch compacto. Ela permite acompanhar atividades físicas, monitorar o sono e ",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "software",
+   "hardware",
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T19:11:16+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/V0Y8tSyf0CSZ97IVcdL0QNK2PuA=/1200x675/smart/filters:format(webp):quality(85)/34c24565-1edc-44d2-b3a2-91252860ad7e.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "589b2dbfba8b",
+  "titulo": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+  "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+  "resumo": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T19:39:34+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "58ae115bcd69",
+  "titulo": "You can now use Claude by talking to your Apple Watch",
+  "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "resumo": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T23:25:16+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -2505,6 +3448,22 @@
   "cobertura": []
  },
  {
+  "id": "5b94962fc52e",
+  "titulo": "Europa inaugura mega fábrica de satélites para destronar Starlink",
+  "url": "https://canaltech.com.br/telecom/europa-inaugura-mega-fabrica-de-satelites-para-destronar-starlink/",
+  "resumo": "Europa inaugura mega fábrica de satélites para destronar Starlink A Europa deu um passo importante para desenvolver sua própria infraestrutura de internet via satélite. A empresa belga ECTRO, antiga Aerospacelab, inaugurou em 24 de novembro uma megafábrica em Charleroi , na Bélgica, projetada para produzir até 500 satélites por ano . A instalação será uma das principais responsáveis pela fabricação dos equipamentos da IRIS² , constelação da União Europeia que pretende competir com a Starlink da SpaceX. A inauguração contou com a presença do rei Filipe da Bélgica. Com 20 mil metros quadrados , a fábrica é considerada a maior unidade de produção de satélites da Europa e a terceira maior do mundo. O espaço foi projetado para fabricar equipamentos com pesos entre 150 kg e uma tonelada, reunindo salas limpas, áreas técnicas e escritórios. A capacidade máxima ainda será alcançada gradualmente. A empresa prevê iniciar a produção de satélites em 2026 e chegar ao ritmo planejado até 2027, conforme o cronograma divulgado pela União Europeia. Fábrica terá contrato de € 2,4 bilhões para a IRIS² O principal compromisso da ECTRO é um contrato de € 2,4 bilhões com a Eutelsat , assinado em setembr",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T17:50:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/zJ_RkGyhYYHbbwKqpncBd0vLRMc=/1200x675/smart/filters:format(webp):quality(85)/07ed2e48-6a68-4f1f-8352-ec52a31c1dd4.webp",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "5ba599eb0073",
   "titulo": "Magalu dá Galaxy Fit 3 \"de graça\" para quem comprar Galaxy A57; veja como",
   "url": "https://canaltech.com.br/smartphone/magalu-da-galaxy-fit-3-de-graca-para-quem-comprar-galaxy-a57-veja-como/",
@@ -2512,9 +3471,9 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "hardware",
    "astrofisica",
-   "energia_materiais"
+   "energia_materiais",
+   "hardware"
   ],
   "publicado": "2026-12-01T15:00:34+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
@@ -2535,6 +3494,22 @@
   "publicado": "2026-12-01T15:40:11+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2024/bird-migration.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "5bd1a7a8d92f",
+  "titulo": "Jogadores de GTA 6 criam fugas dignas de cinema que nem a Rockstar previu",
+  "url": "https://canaltech.com.br/games/jogadores-de-gta-6-criam-fugas-dignas-de-cinema-que-nem-a-rockstar-previu/",
+  "resumo": "Jogadores de GTA 6 criam fugas dignas de cinema que nem a Rockstar previu Jogadores têm compartilhado diversos clipes de assaltos e fugas cinematográficas de GTA 6 em menos de duas semanas. O destaque vai para o uso criativo das mecânicas e do posicionamento de Jason e Lucia pelo cenário . Em um dos clipes, o usuário do subreddit r/GTA6, AuthenticWeeb, compartilhou uma técnica de extração mais elaborada. O jogador posicionou Jason com um caminhão-baú longe do local do crime. Com Lucia, ele roubou o estabelecimento e fugiu de bicicleta o mais rápido possível. Ao chegar ao encontro de Jason, Lucia se escondeu dentro do caminhão enquanto o usuário alternava para o protagonista, o que ajudou a camuflar a personagem e despistar os policiais. Em outro roubo bem-sucedido, o streamer NickEh30 assalta um banco e foge de carro com Lucia. O jogador, então, alterna para Jason, que dirige um caminhão-guincho, e reboca o carro em que a personagem está. Logo depois, ele estaciona em um local seguro e troca as roupas dos protagonistas para despistar a polícia. A criatividade para completar os roubos acompanha uma decisão da Rockstar. Em GTA 6, fugir da polícia ficou muito mais difícil e realista d",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T22:19:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/-Jbwaeubjne1UWRxg-OmgBDe0jI=/1200x675/smart/filters:format(webp):quality(85)/969f6b21-8c57-488b-b9a8-576053c44e36.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -2638,6 +3613,22 @@
   "cobertura": []
  },
  {
+  "id": "5e53e110c596",
+  "titulo": "Anthropic seemed poised to end privacy — then its research dropped",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+  "resumo": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T21:07:43+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "5ef5a78ad390",
   "titulo": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
@@ -2715,6 +3706,22 @@
   "publicado": "2026-11-30T19:40:06+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/northern-wetlands-rele.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "60236127fd63",
+  "titulo": "Sleep apnea linked to cardiovascular aging",
+  "url": "https://medicalxpress.com/news/2026-12-apnea-linked-cardiovascular-aging.html",
+  "resumo": "A study involving Marshall University researchers is shedding new light on how obstructive sleep apnea may contribute to cardiovascular disease and accelerated biological aging.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T00:40:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/sleep-apnea-linked-to.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -2815,6 +3822,22 @@
   "cobertura": []
  },
  {
+  "id": "62058374f359",
+  "titulo": "Quantum light technique reveals how a molecule's surroundings affect its behavior",
+  "url": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html",
+  "resumo": "Whether they're part of a material, a chemical reaction or a biological system, molecules are constantly interacting with their surroundings. Those interactions can change how molecules behave, sometimes on timescales so short that scientists measure them in femtoseconds, or quadrillionths of a second.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "quantica"
+  ],
+  "publicado": "2026-12-01T22:00:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.149022+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-graphic-illustration.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "620a21301f08",
   "titulo": "Integrated health service delivery through medical mobile units helped to reduce deaths among individuals at risk for HIV who also inject drugs",
   "url": "https://www.nih.gov/news-events/news-releases/integrated-health-service-delivery-through-medical-mobile-units-helped-reduce-deaths-among-individuals-risk-hiv-who-also-inject-drugs",
@@ -2863,6 +3886,22 @@
   "cobertura": []
  },
  {
+  "id": "62c68ea735ff",
+  "titulo": "Winhanced 1.0 brings a console-like gaming experience to Windows handhelds",
+  "url": "https://www.techspot.com/downloads/7875-winhanced.html",
+  "resumo": "Winhanced is officially out of beta, offering a free, controller-friendly interface that makes Windows 11 gaming handhelds feel more like dedicated consoles. It brings games from Steam, Xbox, Epic, GOG, and other platforms into one library, with an in-game overlay for performance monitoring, recording, Discord, and quick settings. Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T22:06:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-f07.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "6340c88a2283",
   "titulo": "Intel was told the government's 10% stake wasn't up for negotiation, filings suggest",
   "url": "https://www.techspot.com/news/114741-intel-told-government-10-stake-wasnt-up-negotiation.html",
@@ -2895,6 +3934,22 @@
   "cobertura": []
  },
  {
+  "id": "656744165f76",
+  "titulo": "As lideranças negras e indígenas que participaram da Revolução Constitucionalista de 1932",
+  "url": "https://jornal.usp.br/artigos/as-liderancas-negras-e-indigenas-que-participaram-da-revolucao-constitucionalista-de-1932/",
+  "resumo": "Por Paulo Fernandes Silveira, professor da Faculdade de Educação da USP",
+  "fonte": "Jornal da USP",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T18:48:51+00:00",
+  "coletado_em": "2026-12-02T06:55:51.161609+00:00",
+  "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/12/20240318_prof-300x300-1-1024x538.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "65952df3f8b0",
   "titulo": "Large NIH-supported study identifies key underlying pathways in endometriosis",
   "url": "https://www.nih.gov/news-events/news-releases/large-nih-supported-study-identifies-key-underlying-pathways-endometriosis",
@@ -2923,6 +3978,23 @@
   "publicado": "2026-11-30T15:17:07+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
   "imagem_feed": "https://www.youtube.com/embed/IKjCntEm8Ws",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "679dedda4fbc",
+  "titulo": "Massacrado pela crítica, filme de ação com John Cena vira fenômeno na Apple TV",
+  "url": "https://canaltech.com.br/entretenimento/massacrado-pela-critica-filme-de-acao-com-john-cena-vira-fenomeno-na-apple-tv/",
+  "resumo": "Massacrado pela crítica, filme de ação com John Cena vira fenômeno na Apple TV Na tentativa de encontrar o sucessor de Barbie (2023), a Mattel lançou recentemente Matchbox: O Filme na Apple TV, uma adaptação em live-action do brinquedo automobilístico que foi massacrada pela crítica especializada. Porém, isso não impediu que o filme virasse um fenômeno na plataforma. Disponível no streaming da Maçã desde o começo de outubro, Matchbox: O Filme conquistou o feito de permanecer mais de 50 dias no top 10 de filmes mais assistidos na plataforma. No Brasil, o longa está na sétima posição do ranking, ficando na frente de outros sucessos do serviço, como Entre Montanhas (2025) e Argylle: O Superespião (2024). Estrelado por John Cena, o live-action de Matchbox é uma mistura de ação e comédia que não caiu no gosto dos especialistas, mas o elenco estelar, que conta ainda com Jessica Biel, Danai Gurira e Teyonah Parris, fez com que muita gente decidisse dar play na produção. Qual é a história de Matchbox: O Filme? Dirigido por Sam Hargrave, o live-action de Matchbox conta a história de Sean Walker (Cena), um ex-soldado e agente secreto da CIA que reencontra seus amigos de infância, com quem te",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "astrofisica",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T21:32:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/djSaHkw7qD5-X6YhzyXmc81GRRI=/1200x675/smart/filters:format(webp):quality(85)/4209065c-788b-411a-ac32-8e42da4b66ec.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -2960,6 +4032,41 @@
   "cobertura": []
  },
  {
+  "id": "6926165325a9",
+  "titulo": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB",
+  "url": "https://canaltech.com.br/hardware/placas-de-video-da-gigabyte-estao-travando-por-causa-das-luzes-rgb/",
+  "resumo": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB Quando pensamos em stuttering em jogos de PC, logo culpamos o hardware: falta memória RAM ou de vídeo, ou a CPU não dá conta. Acontece que, às vezes, aplicativos podem ser os culpados. Criadores de conteúdo chineses descobriram que o software de controle de LED RGB da Gigabyte causa quedas de desempenho quando envia um comando para a iluminação da placa de vídeo . A investigação começou quando um espectador do canal chinês 51972, na plataforma Bilibili, relatou engasgos recorrentes em uma máquina equipada com o processador AMD Ryzen 7 9800X3D e uma placa de vídeo GeForce da Gigabyte. A suspeita inicial recaiu sobre uma falha ligada à arquitetura 3D V-Cache da AMD , fenômeno apelidado pela comunidade local de \"AMDip\". No entanto, ao clonar o armazenamento do usuário e testar um hardware idêntico, os pesquisadores notaram que os picos de latência no tempo de quadro ocorriam em sincronia exata com as mudanças de animação dos LEDs e da tela integrada da GPU . A raiz do gargalo estava em um conflito entre o aplicativo Gigabyte Control Center (GCC) e o driver NVIDIA GeForce Game Ready 595.71. Essa atualização da NVIDIA al",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "software",
+   "hardware",
+   "astrofisica",
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T18:08:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/cFAy03FDPnWCS7BJyscHIWtNjwU=/1200x675/smart/filters:format(webp):quality(85)/594964b2-021a-407c-934c-a3652bf37619.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "69d6b7f3eec9",
+  "titulo": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento",
+  "url": "https://canaltech.com.br/games/mais-da-metade-dos-donos-de-ps5-e-xbox-jogou-gta-6-na-semana-de-lancamento/",
+  "resumo": "Mais da metade dos donos de PS5 e Xbox jogou GTA 6 na semana de lançamento Mais da metade da base instalada do PlayStation 5 nos EUA e do XBOX no mundo todo jogou GTA 6 na semana de lançamento . Os dados partem de Mat Piscatella, diretor sênior de Liderança de Pensamento, Mercadorias em Geral e Games da Circana. Segundo o analista, o título representou mais de 40% de todo o tempo de jogo no PlayStation 5 nos EUA e no XBOX globalmente durante a semana de lançamento, encerrada em 21 de novembro. A Rockstar revelou que, até o primeiro dia de lançamento de GTA 6, em 19 de novembro, o jogo já havia vendido 32,5 milhões de unidades e arrecadado US$ 3,79 bilhões. Nessa mesma semana analisada, GTA 6 detinha uma fatia de 40% das horas jogadas. Piscatella destaca que nenhum outro jogo havia passado de 7% de retenção no mesmo período. O título foi jogado por 58% da base instalada do PS5 nos EUA , com média de 21,1 horas por jogador. Já no XBOX, GTA 6 alcançou 53% da base instalada globalmente , com média de 23,5 horas por jogador. O hype também ajudou a catapultar as vendas do jogo anterior da série, GTA 5 . O título saltou da 41ª posição na semana anterior para a 15ª entre os mais jogados. P",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T23:20:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/2d8wOEwlZJP-UMYq4RROsLXKiZA=/1200x675/smart/filters:format(webp):quality(85)/5e835625-734d-4554-81fa-3d2c7f874bab.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "6b4cf552eaf4",
   "titulo": "Final 5.x stable kernels",
   "url": "https://lwn.net/Articles/1110634/",
@@ -2972,6 +4079,38 @@
   "publicado": "2026-12-01T13:25:49+00:00",
   "coletado_em": "2026-12-01T17:18:23.304678+00:00",
   "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "6c68edb83f2a",
+  "titulo": "A new form of memory helps robots learn complex skills",
+  "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+  "resumo": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+  "fonte": "MIT News",
+  "peso_fonte": 1.0,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T21:35:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157397+00:00",
+  "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "6d07b3438b6b",
+  "titulo": "Study examines how the brain plans escape from danger",
+  "url": "https://medicalxpress.com/news/2026-12-brain-danger.html",
+  "resumo": "University of Mississippi researchers have identified a neural pathway that helps coordinate the body's response to danger, research that could have implications for mental and physical health.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T01:00:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/diagram-of-a-simple-ma.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3041,6 +4180,39 @@
   "cobertura": []
  },
  {
+  "id": "70e294d2ba76",
+  "titulo": "Nova geladeira da Consul quer acabar com o degelo manual sem pesar no bolso",
+  "url": "https://canaltech.com.br/eletro/nova-geladeira-da-consul-quer-acabar-com-o-degelo-manual-sem-pesar-no-bolso/",
+  "resumo": "Nova geladeira da Consul quer acabar com o degelo manual sem pesar no bolso A Consul anunciou a geladeira Frost Free CRM33 , novo modelo que busca tornar a tecnologia de degelo automático mais acessível aos consumidores brasileiros. Com capacidade de 333 litros e classificação energética Classe A , o refrigerador chega ao mercado com a proposta de substituir modelos que ainda exigem o descongelamento manual, sem deixar o custo-benefício de lado. Segundo dados da Worldpanel by Numerator citados pela fabricante, cerca de 36% dos lares brasileiros ainda possuem geladeiras com degelo manual . A CRM33 pretende atender justamente quem deseja fazer essa atualização, oferecendo também uma promessa de economia de energia superior a 25% . 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas De acordo com a Consul, a redução foi comprovada em comparação com aparelhos de classificação energética Classe C, seguindo o padrão do Inmetro e a norma IEC 62552-3:2020. Geladeira tem prateleiras ajustáveis e função Turbo Além da tecnologia Frost Free, que elimina a necessidade de realizar o degelo manual, a CRM33 aposta em recursos para facilitar a organização interna. Um deles é o sistema Al",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "software",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T18:59:16+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/feNxWVtaFrYan5GKX3HKTPmooHE=/1200x675/smart/filters:format(webp):quality(85)/f5657b0e-8424-4251-bdc7-01dbf0978e60.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "7187bb40a18f",
+  "titulo": "Série de Harry Potter terá 25 dias de novidades até a estreia no Natal",
+  "url": "https://canaltech.com.br/entretenimento/serie-de-harry-potter-tera-25-dias-de-novidades-ate-a-estreia-no-natal/",
+  "resumo": "Série de Harry Potter terá 25 dias de novidades até a estreia no Natal Falta pouco para Harry Potter e a Pedra Filosofal chegar ao streaming e, para preparar os fãs para a estreia, a HBO anunciou uma espécie de calendário do advento com novidades sobre o programa que serão divulgadas até a data do lançamento, marcada para o Natal deste ano. Intitulada 25 Dias de Hogwarts , a campanha começa nesta terça-feira (1) com surpresas diárias acerca da produção. A primeira delas já foi divulgada e consiste na confirmação do horário do lançamento mundial do programa, que vai receber a liberação dos dois primeiros episódios simultaneamente em todo o globo no mesmo dia. No Brasil, a estreia ocorre às 5h (horário de Brasília) do dia 25 de dezembro, data em que os fãs vão finalmente ter a oportunidade de ver o resultado final dos episódios iniciais da nova adaptação. Já nos próximos dias, resta esperar para ver o que a HBO preparou para animar os entusiastas da franquia até o Natal. Lembrando que o universo de Harry Potter será contemplado na CCXP26, no dia 6 de dezembro, com um painel que contará com a presença dos atores Nick Frost (Rúbeo Hagrid) e Daniel Rigby (Válter Dursley), e da showrunne",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T19:01:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/gP9HoS44CNSW6h73yx9XILzLlCw=/1200x675/smart/filters:format(webp):quality(85)/d580b396-45b1-4b53-a3e6-cdd5363f4a93.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "71e6c93d0c26",
   "titulo": "Multidomain lifestyle intervention program can improve brain and heart health and save costs",
   "url": "https://medicalxpress.com/news/2026-12-multidomain-lifestyle-intervention-brain-heart.html",
@@ -3053,6 +4225,22 @@
   "publicado": "2026-12-01T17:00:07+00:00",
   "coletado_em": "2026-12-01T17:18:23.299378+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/multidomain-lifestyle.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "71eeafa0f022",
+  "titulo": "Timing determines which RNA messages escape the nucleus in stressed cells",
+  "url": "https://phys.org/news/2026-12-rna-messages-nucleus-stressed-cells.html",
+  "resumo": "Cells put the brakes on their usual activities when faced with stress. That includes turning mRNA into proteins. Recent research from the lab of Stephanie Moon, Ph.D., reveals that one of the key factors determining which RNA can be read to make proteins is time.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T20:50:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/timing-determines-whic.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3073,6 +4261,38 @@
   "cobertura": []
  },
  {
+  "id": "72a9233b574d",
+  "titulo": "Human airway cells make antibodies against the COVID-19 virus in lab tests",
+  "url": "https://phys.org/news/2026-12-human-airway-cells-antibodies-covid.html",
+  "resumo": "A team of researchers from TWINCORE, the Center for Experimental and Clinical Infection Research in Hannover, and Hannover Medical School has explored a new approach to combating COVID-19 in the lab. Instead of administering antibodies against SARS-CoV-2, they delivered genetic instructions to human cells so the cells could produce the antibodies themselves. In their experiments, this worked in both immune cells and lung models, although the efficiency varied between the models. They have published their findings in Molecular Therapy.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-02T01:40:05+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/airway-cells-as-local.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "738434ad3a0c",
+  "titulo": "Childhood food allergy rates declining",
+  "url": "https://medicalxpress.com/news/2026-12-childhood-food-allergy-declining.html",
+  "resumo": "Childhood food allergy rates have decreased by almost a third in Australia following changes to infant feeding guidelines a decade ago, according to a new study.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T00:00:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/egg.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "73e87528c1dc",
   "titulo": "Livro 'A turma do SUS' aproxima crianças de temas de saúde e cidadania",
   "url": "https://agencia.fiocruz.br/livro-turma-do-sus-aproxima-criancas-de-temas-de-saude-e-cidadania",
@@ -3085,6 +4305,22 @@
   "publicado": "2026-11-30T12:33:44+00:00",
   "coletado_em": "2026-12-01T17:18:23.300645+00:00",
   "imagem_feed": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/inline-images/ATurmadoSUS_m.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "73ef093b052b",
+  "titulo": "Review finds long-term impact of elephant early-warning system remains unclear",
+  "url": "https://phys.org/news/2026-12-term-impact-elephant-early-unclear.html",
+  "resumo": "Yunnan's Monitoring and Early-Warning System (MEWS) has grown into one of the world's most detailed examples of how elephant detection can lead to timely, coordinated action. However, a new review finds that it has not been formally tested to determine whether it actually reduces harm to people and elephants.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T22:00:02+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2020/africanfores.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3133,6 +4369,38 @@
   "publicado": "2026-11-30T20:30:26+00:00",
   "coletado_em": "2026-12-01T17:18:23.322135+00:00",
   "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/11/20261130_artigo-1024x538.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "75ed6c321c18",
+  "titulo": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
+  "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+  "resumo": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
+  "fonte": "STAT News",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:31:54+00:00",
+  "coletado_em": "2026-12-02T06:55:51.141578+00:00",
+  "imagem_feed": "https://www.statnews.com/wp-content/uploads/2019/11/AP_19203644950677-1024x576.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "77002548ddf5",
+  "titulo": "A criação da FAPESP na memória de um de seus protagonistas",
+  "url": "https://centrodememoria.fapesp.br/item-acervo/?id=241f7cdb-e23f-11f0-a6a1-826906f4f4ba",
+  "resumo": "Em artigo publicado em 2002, Alberto Carvalho da Silva, cofundador e ex-diretor da FAPESP, recupera a articulação de pesquisadores, docentes e políticos que resultou na criação da Fundação e na institucionalização do apoio à pesquisa em São Paulo.",
+  "fonte": "Agência FAPESP",
+  "peso_fonte": 0.9,
+  "categorias": [
+   "hardware"
+  ],
+  "publicado": null,
+  "coletado_em": "2026-12-02T06:55:51.160164+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -3193,12 +4461,28 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "software",
-   "hardware"
+   "hardware",
+   "software"
   ],
   "publicado": "2026-12-01T17:01:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/X-8R7ZuaNwWGPSy8fOfcnR2bhSc=/1200x675/smart/filters:format(webp):quality(85)/55847739-cc30-4097-865c-5accb77391c4.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "7834fd4522d4",
+  "titulo": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
+  "url": "https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html",
+  "resumo": "Nutrition advice, especially online, can feel like a battleground. Advocates of ketogenic, carnivore, Mediterranean and vegan diets all sound equally convinced, despite recommending very different foods. But could the microbes living in our gut help us decide what to eat?",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T00:20:08+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2022/healthy-meal-1.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3215,6 +4499,38 @@
   "publicado": "2026-12-01T03:20:04+00:00",
   "coletado_em": "2026-12-01T17:18:23.306764+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/nuclear-pathfinder-mis.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "78696a9e4438",
+  "titulo": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+  "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
+  "resumo": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
+  "fonte": "STAT News",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T19:44:05+00:00",
+  "coletado_em": "2026-12-02T06:55:51.141578+00:00",
+  "imagem_feed": "https://www.statnews.com/wp-content/uploads/2026/12/AP20088770009533-1024x576.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "78add1e324d4",
+  "titulo": "Children, AI, and chatbots",
+  "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+  "resumo": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+  "fonte": "MIT News",
+  "peso_fonte": 1.0,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T22:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157397+00:00",
+  "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
   "score": 0.0,
   "cobertura": []
  },
@@ -3284,6 +4600,40 @@
   "cobertura": []
  },
  {
+  "id": "7ce84b3dcd29",
+  "titulo": "HIV trial finds signs that antibody infusions delayed some diagnoses",
+  "url": "https://medicalxpress.com/news/2026-12-hiv-trial-antibody-infusions-delayed.html",
+  "resumo": "Researchers from the HIV Vaccine Trials Network (HVTN) at Fred Hutch Cancer Center and coauthors have published a new analysis from the AMP Study in Science Translational Medicine.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T03:20:02+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2021/hiv.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "7d21af12a8da",
+  "titulo": "O que a Anthropic realmente descobriu sobre a segurança da criptografia na era quântica",
+  "url": "https://olhardigital.com.br/2026/12/01/seguranca/o-que-a-anthropic-realmente-descobriu-sobre-a-seguranca-da-criptografia-na-era-quantica/",
+  "resumo": "Modelos de inteligência artificial encontraram novos caminhos teóricos para atacar sistemas de proteção de dados, mas os métodos ainda não podem ser aplicados na prática O post O que a Anthropic realmente descobriu sobre a segurança da criptografia na era quântica apareceu primeiro em Olhar Digital .",
+  "fonte": "Olhar Digital",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "hardware",
+   "quantica",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T22:01:21+00:00",
+  "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "7d483d859266",
   "titulo": "Vazamento revela novo visual do iPhone 18e com mudanças na traseira",
   "url": "https://canaltech.com.br/smartphone/vazamento-revela-novo-visual-do-iphone-18e-com-mudancas-na-traseira/",
@@ -3345,6 +4695,22 @@
   "publicado": "2026-12-01T14:23:54+00:00",
   "coletado_em": "2026-12-01T17:18:23.300243+00:00",
   "imagem_feed": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "7f16d4a5aa3e",
+  "titulo": "This glossy car paint could make fading color a thing of the past",
+  "url": "https://www.techspot.com/news/114779-glossy-car-paint-could-make-fading-color-thing.html",
+  "resumo": "Peacock feathers and butterfly wings have been pulling off a similar trick for ages, producing their vivid blues and greens through microscopic structures rather than pigments. Scientists have spent years trying to replicate this phenomenon, known as \"structural color.\" A University of Central Florida team even used it to create... Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T19:48:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-f42.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3576,6 +4942,22 @@
   "cobertura": []
  },
  {
+  "id": "85c26562f3b7",
+  "titulo": "Modelo matemático pode tornar mais justa a distribuição de alimentos a famílias vulneráveis",
+  "url": "https://agencia.fapesp.br/modelo-matematico-pode-tornar-mais-justa-a-distribuicao-de-alimentos-a-familias-vulneraveis/59732",
+  "resumo": "Testada com dados reais do Banco de Alimentos de São Paulo, ferramenta cruza indicadores de pobreza, demanda de entidades e validade dos produtos para priorizar regiões mais carentes e reduzir desperdícios",
+  "fonte": "Agência FAPESP",
+  "peso_fonte": 0.9,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": null,
+  "coletado_em": "2026-12-02T06:55:51.160164+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "8624cf84429d",
   "titulo": "Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?",
   "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -3599,13 +4981,29 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "software",
    "hardware",
-   "inteligencia_artificial"
+   "inteligencia_artificial",
+   "software"
   ],
   "publicado": "2026-12-01T14:00:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/XAOrgsji2e7AefNCBBeIUjBzpms=/1200x675/smart/filters:format(webp):quality(85)/1846c6a3-4788-41d5-9a18-a48a3f18c13d.jpeg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "870e3fe130d0",
+  "titulo": "Na COP31, Fiocruz apresenta estratégias para antecipar riscos climáticos e proteger a saúde",
+  "url": "https://agencia.fiocruz.br/na-cop31-fiocruz-apresenta-estrategias-para-antecipar-riscos-climaticos-e-proteger-saude",
+  "resumo": "Na COP31, Fiocruz apresenta estratégias para antecipar riscos climáticos e proteger a saúde renata.moehlecke Ter, 01/12/2026 - 14:18",
+  "fonte": "Agência Fiocruz",
+  "peso_fonte": 0.9,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T17:18:27+00:00",
+  "coletado_em": "2026-12-02T06:55:51.141918+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -3639,6 +5037,57 @@
   "publicado": "2026-12-01T15:42:36+00:00",
   "coletado_em": "2026-12-01T17:18:23.305714+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/yeQApvF5ddenRmjujsuP8L-1920-80.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "8a0e6103070b",
+  "titulo": "New genome analysis tool helps track how pathogens evolve and spread",
+  "url": "https://phys.org/news/2026-12-genome-analysis-tool-track-pathogens.html",
+  "resumo": "Researchers from the Shanghai Institute of Nutrition and Health (SINH) of the Chinese Academy of Sciences and collaborators have developed VENAS2, a tool that can analyze millions of genomes and identify possible links between infections. The paper, titled \"VENAS2: bidirectional mutation modeling for genomic surveillance reveals reversions and hidden transmission links in pathogens,\" was published in Molecular Biology and Evolution on Nov. 3. The study was led by professor Zhang Guoqing from the Bio-med Big Data Center at SINH, in collaboration with professor Li Yixue's group at Guangzhou Laboratory.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T19:20:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-genome-analysis-to-1.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "8a5843981c7b",
+  "titulo": "Review proposes hydrogen peroxide 'signaling continuum' linking cellular redox to crop resilience",
+  "url": "https://phys.org/news/2026-12-hydrogen-peroxide-continuum-linking-cellular.html",
+  "resumo": "A research team led by professor Chen Yaning from the Xinjiang Institute of Ecology and Geography (XIEG) of the Chinese Academy of Sciences has proposed an integrated framework—the hydrogen peroxide (H₂O₂) signaling continuum—to explain how H₂O₂ connects redox events inside cellular compartments with plant-wide responses and with rhizosphere interactions under environmental stress. The review was published in Plant, Cell & Environment on Nov. 19.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T20:20:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/diagram-linking-cellul.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "8aa79507f72c",
+  "titulo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas",
+  "url": "https://canaltech.com.br/produtos/meta-lanca-tamagotchi-de-ia-com-5g-gratis-e-bateria-de-24-horas/",
+  "resumo": "Meta lança \"Tamagotchi de IA\" com 5G grátis e bateria de 24 horas A Meta abriu as encomendas do Muse Charm , um pequeno dispositivo que funciona como uma espécie de “Tamagotchi de inteligência artificial”. O aparelho foi desenvolvido para dar acesso rápido ao agente pessoal Muse, com um personagem digital personalizável em uma pequena tela OLED sensível ao toque. A interação com o gadget acontece principalmente por voz. Ao pressionar o botão lateral, o usuário pode fazer perguntas ou solicitar tarefas ao Muse. Também é possível personalizar o nome, a aparência e a voz do mascote exibido na tela, reforçando a proposta de transformar o assistente em um companheiro digital. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Um dos principais diferenciais do Muse Charm é a conectividade independente. O aparelho conta com 5G da Verizon , Wi-Fi e Bluetooth, permitindo acessar o agente de IA mesmo sem um celular por perto. A Meta oferece 12 meses de serviço móvel gratuito na compra do dispositivo. Depois desse período, será necessário contratar um plano pago, cujo preço ainda não foi divulgado. A bateria promete até 24 horas de autonomia , enquanto o conjunto de hardware inclu",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "biologia",
+   "hardware",
+   "inteligencia_artificial",
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T20:18:40+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/EqPf-THbo5C6ixv4HX8KIOgP1AY=/1200x675/smart/filters:format(webp):quality(85)/02576464-6d37-4f64-aa9f-a382d75f59fd.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3780,8 +5229,8 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "inteligencia_artificial",
-   "energia_materiais"
+   "energia_materiais",
+   "inteligencia_artificial"
   ],
   "publicado": "2026-12-01T13:02:38+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
@@ -3804,6 +5253,38 @@
   "publicado": "2026-12-01T15:16:16+00:00",
   "coletado_em": "2026-12-01T17:18:23.324906+00:00",
   "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "8e2ae16a310f",
+  "titulo": "Cells on the move: Scientists discover what drives cell state transitions",
+  "url": "https://phys.org/news/2026-12-cells-scientists-cell-state-transitions.html",
+  "resumo": "Collective cell migration occurs when groups of cells move together. It shapes embryos, helps repair damaged tissue and drives the spread of cancer. Understanding the physical and molecular factors behind this movement is essential. A team at the Cluster of Excellence Physics of Life at TUD Dresden University of Technology found that a modification called histone serotonylation is necessary for cells to migrate together. Histones are the proteins that package DNA.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T20:20:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/cells-on-the-move-phys.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "8efca9bd3f37",
+  "titulo": "Depression during the menopausal transition linked to increased mortality",
+  "url": "https://medicalxpress.com/news/2026-12-depression-menopausal-transition-linked-mortality.html",
+  "resumo": "Women with depression between the ages of 45 and 55 had a higher risk of dying in the following years compared with women of the same age without such a diagnosis. The association was particularly pronounced for suicide, with the risk almost five times higher, according to a study from Karolinska Institutet published in BMC Medicine.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T00:20:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/depression-during-the.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3836,6 +5317,22 @@
   "publicado": "2026-11-30T21:04:50+00:00",
   "coletado_em": "2026-12-01T17:18:23.309679+00:00",
   "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/2971789-0-95552800-1794929209-Beelink-EQR6-mini-PC-promo-on-background.jpg?quality=50&strip=all",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "9043d737b567",
+  "titulo": "Declining well-being raises red flag for women approaching menopause",
+  "url": "https://medicalxpress.com/news/2026-12-declining-red-flag-women-approaching.html",
+  "resumo": "New Monash University research has found that premenopausal women aged 40 and over have significantly poorer psychological well-being than women of the same age a decade ago, raising concerns about their vulnerability as they approach menopause.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T00:00:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/depressed-woman-1.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -3954,6 +5451,54 @@
   "cobertura": []
  },
  {
+  "id": "91ffe277c629",
+  "titulo": "Best Buy is selling physical movies in stores again",
+  "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+  "resumo": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T21:33:49+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "92738b0332db",
+  "titulo": "Wild monkeys adjust their body clocks to changes in weather and food supply",
+  "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html",
+  "resumo": "Wild monkeys adjust the timing of their daily body temperature rhythms in response to changing weather, daylight and seasonal food supplies, according to new research that reveals how biological clocks operate in the unpredictable conditions of the natural world.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-02T00:10:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/wild-monkeys-adjust-th.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "92da1811cd65",
+  "titulo": "New model helps detect sources on degraded historical astronomical plates",
+  "url": "https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html",
+  "resumo": "Researchers have recently developed Plate-YOLO (\"星鉴\" in Chinese), an object detection model designed to calibrate historical astronomical plates. They also developed a method that uses the Gaia reference catalog to fine-tune the model for new archives.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T19:40:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-model-helps-detect.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "92f5c5934749",
   "titulo": "Google backtracks on controversial AI training policy",
   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
@@ -4016,6 +5561,22 @@
   "publicado": "2026-11-30T19:00:03+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/nightingales-autumn-mi.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "9504de5d2f51",
+  "titulo": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+  "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+  "resumo": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T20:45:10+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -4101,6 +5662,22 @@
   "cobertura": []
  },
  {
+  "id": "98126a1d45fe",
+  "titulo": "Wrapped 2026: the annual app recaps are back again",
+  "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+  "resumo": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T19:17:51+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "9915684ee804",
   "titulo": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
   "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
@@ -4133,6 +5710,23 @@
   "cobertura": []
  },
  {
+  "id": "99f59f515656",
+  "titulo": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
+  "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+  "resumo": "AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.",
+  "fonte": "Tom's Hardware",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "computadores_pessoais",
+   "hardware"
+  ],
+  "publicado": "2026-12-01T21:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146317+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/NbGrC7nZRvpnKVZESCJkEW-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "9a4b42c7fe83",
   "titulo": "Amazon is taking on Microsoft Office with AWS Quick Docs, Sheets, and Slides",
   "url": "https://www.techspot.com/news/114754-amazon-bets-ai-agents-challenge-microsoft-office-google.html",
@@ -4145,6 +5739,41 @@
   "publicado": "2026-11-30T18:17:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.316137+00:00",
   "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/11/2026-11-30-ts3_thumbs-c8e.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "9aaba95baba0",
+  "titulo": "Steam cancela festival indie após enxurrada de jogos com IA",
+  "url": "https://canaltech.com.br/games/steam-cancela-festival-indie-apos-enxurrada-de-jogos-com-ia/",
+  "resumo": "Steam cancela festival indie após enxurrada de jogos com IA A Valve cancelou a edição do Steam Next Fest que aconteceria em fevereiro de 2027 devido a um \"aumento substancial de jogos e conteúdos relacionados\" enviados à plataforma. Embora a empresa não tenha comentado diretamente sobre o assunto, muitos acreditam que a alta demanda está relacionada à explosão de jogos \"vibe-coded\" , produzidos com o uso de Inteligência Artificial Generativa. O foco da companhia agora será realizar o Steam Next Fest de junho do próximo ano. O cancelamento segue reclamações de desenvolvedores indie sobre atrasos nas datas de lançamento de seus jogos por conta da demora no processo de revisão de builds no Steam. Em outubro, o Steam Next Fest recebeu mais de 8 mil demonstrações, o dobro de junho de 2026, sendo muitas delas clones ou conteúdo de baixa qualidade gerado por IA . Essa enxurrada de jogos criados por Inteligência Artificial é uma pedra no sapato do principal objetivo do evento, que é a descoberta de novos jogos indie. \"Queremos que o Steam continue sendo um lugar onde os desenvolvedores possam prosperar e encontrar seu público, e onde os jogadores possam encontrar facilmente jogos que vão a",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "biologia",
+   "software",
+   "hardware",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T20:17:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/cGI13UoBM8sXtqDHB0nFUodXr2A=/1200x675/smart/filters:format(webp):quality(85)/410533f2-4ec6-4515-8477-4daefa99b825.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "9acf5693e987",
+  "titulo": "Google expands SMS verification after developer gets wrongfully banned",
+  "url": "https://www.techspot.com/news/114777-google-expands-sms-verification-after-developer-gets-wrongfully.html",
+  "resumo": "After an AI developer had his account disabled, Google quickly moved to restore access and explain what had actually happened behind the scenes. The company is now expanding SMS verification to prevent similar incidents from happening again. False positives are already extremely rare, Google said. However, users on X are... Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T20:33:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-ae0.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -4246,6 +5875,38 @@
   "cobertura": []
  },
  {
+  "id": "9c9d5571ad39",
+  "titulo": "Galaxy S25 pode ter vendas suspensas nos EUA",
+  "url": "https://tecnoblog.net/noticias/galaxy-s25-pode-ter-vendas-suspensas-nos-eua/",
+  "resumo": "Comissão comercial dos Estados Unidos emitiu ordens contra aparelhos da Samsung. Disputa envolve patente de câmera da Maxell. Galaxy S25 pode ter vendas suspensas nos EUA",
+  "fonte": "Tecnoblog",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T17:29:48+00:00",
+  "coletado_em": "2026-12-02T06:55:51.166248+00:00",
+  "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2025/06/galaxy-s25-foto-thassius-veloso-tecnoblog-3.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "9cdc4edc93d3",
+  "titulo": "Soil microbial treatment shows promise in forest restoration",
+  "url": "https://phys.org/news/2026-12-soil-microbial-treatment-forest.html",
+  "resumo": "The recent wildfire season left thousands of acres of Pacific Northwest forests charred and blackened. Researchers from across Washington State University are working to reestablish tracts of healthy forests by turning to soil microbial communities that support plant growth.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T17:20:08+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-wsu-researchers.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "9cddee72eb07",
   "titulo": "Dr. John H. Powers III to serve as director of NIH’s National Institute of Allergy and Infectious Diseases",
   "url": "https://www.nih.gov/news-events/news-releases/dr-john-h-powers-iii-serve-director-nihs-national-institute-allergy-infectious-diseases",
@@ -4290,6 +5951,22 @@
   "publicado": "2026-11-30T13:00:54+00:00",
   "coletado_em": "2026-12-01T17:18:23.307503+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/xAbK3Aj2MDW3k9AH66ez2W-1920-80.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "9d7385d649f8",
+  "titulo": "Did Agatha Christie have a fugue state? A neuropsychiatrist examines her 11 missing days in 1926",
+  "url": "https://medicalxpress.com/news/2026-12-agatha-christie-fugue-state-neuropsychiatrist.html",
+  "resumo": "One hundred years ago, on Dec. 3, 1926, Agatha Christie disappeared. Her car was found at the bottom of a steep slope in Surrey, poised on the edge of a chalk pit, her fur coat and driver's license on the back seat. For 11 days the novelist's whereabouts were unknown until she was discovered in a Harrogate hotel, registered as Teresa Neele.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T02:40:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/-agatha-christie.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -4559,10 +6236,10 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "hardware",
+   "ciberseguranca",
    "computadores_pessoais",
-   "inteligencia_artificial",
-   "ciberseguranca"
+   "hardware",
+   "inteligencia_artificial"
   ],
   "publicado": "2026-12-01T13:03:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
@@ -4620,6 +6297,23 @@
   "cobertura": []
  },
  {
+  "id": "a53a9646683f",
+  "titulo": "SUV de luxo da BYD que encara até enchente acaba de ser registrado no Brasil",
+  "url": "https://canaltech.com.br/carros/suv-de-luxo-da-byd-que-encara-ate-enchente-acaba-de-ser-registrado-no-brasil/",
+  "resumo": "SUV de luxo da BYD que encara até enchente acaba de ser registrado no Brasil Parece que há mais um modelo da BYD a caminho do mercado brasileiro. A gigante chinesa registrou oficialmente o Yangwang U8, seu SUV de alto luxo , conforme demonstrado por imagens publicadas na edição mais recente do Instituto Nacional da Propriedade Industrial (INPI). O registro é um “spoiler” da chegada da divisão de superluxo da fabricante ao mercado brasileiro, prevista para ocorrer em 2027 com rede própria de concessionárias. Posicionada acima da Denza para disputar clientes de marcas como Rolls-Royce e Bentley, a Yangwang estreará no país com dois veículos. Como mencionamos, um deles é o utilitário U8, enquanto o outro é o superesportivo elétrico U9, de mais de 1.300 cv. Com 5,32 metros de comprimento e cerca de 3.500 kg, o U8 destaca-se por recursos extremos de engenharia e luxo. Como é o BYD Yangwang U8 O conjunto mecânico do Yangwang U8 combina quatro motores elétricos — um em cada roda — a um propulsor 2.0 turbo a gasolina que funciona como gerador, entregando 1.197 cv e 130 kgfm de torque. Com essa configuração, o modelo acelera de 0 a 100 km/h em 3,6 segundos, com autonomia superior a 1.000 km",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "medicina",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T18:27:50+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/CRwVDn83UhtK116zKpkA-Gq4dZM=/1200x675/smart/filters:format(webp):quality(85)/fc507b1d-9349-483f-816c-d1b5d7da8f62.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "a5a830e87337",
   "titulo": "Dos criadores de Dark: série de suspense Sonnental ganha teaser macabro na HBO",
   "url": "https://canaltech.com.br/entretenimento/dos-criadores-de-dark-serie-de-suspense-sonnental-ganha-teaser-macabro-na-hbo/",
@@ -4636,6 +6330,22 @@
   "cobertura": []
  },
  {
+  "id": "a5f58c414f4a",
+  "titulo": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+  "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+  "resumo": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T21:21:29+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "a628224de142",
   "titulo": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
   "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
@@ -4648,6 +6358,55 @@
   "publicado": "2026-12-01T14:55:32+00:00",
   "coletado_em": "2026-12-01T17:18:23.317751+00:00",
   "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "a65f89d4475c",
+  "titulo": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
+  "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+  "resumo": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\"",
+  "fonte": "Tom's Hardware",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "computadores_pessoais",
+   "hardware"
+  ],
+  "publicado": "2026-12-01T18:38:18+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146317+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/wAeeAwvMatDXEYWHPqobid-1920-80.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "a696f2e590d9",
+  "titulo": "A hockey player's collapse shows how sports culture teaches athletes to play through pain",
+  "url": "https://medicalxpress.com/news/2026-12-hockey-player-collapse-sports-culture.html",
+  "resumo": "Matthew Mayich, a 21-year-old Canadian hockey player and a 2023 St. Louis Blues NHL draft pick, has been on life support since he collapsed during an outdoor team workout at Arizona State University (ASU) on a hot August day. It was the Sun Devils' first official preseason activity and Mayich's first workout with the Arizona State men's varsity college sports team.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T03:40:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/hockey-player.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "a7bf8f9a72bc",
+  "titulo": "Michael Caine, da trilogia do Batman, morre aos 93 anos; relembre trabalhos",
+  "url": "https://canaltech.com.br/entretenimento/morre-michael-caine-da-trilogia-do-batman-aos-93-anos-relembre-trabalhos/",
+  "resumo": "Michael Caine, da trilogia do Batman, morre aos 93 anos; relembre trabalhos Michael Caine, vencedor de dois prêmios do Oscar, faleceu na manhã deste terça-feira (1) em Londres, Reino Unido, aos 93 anos de idade. O ator deixa um legado imbatível na indústria cinematográfica, sendo reconhecido especialmente por ter interpretado o mordomo Alfred Pennyworth na trilogia do Batman de Christopher Nolan. De acordo com informações do Deadline, o falecimento do britânico foi confirmado por sua família, que disse ao veículo que o ator morreu “pacificamente” em casa ao lado da esposa, dos filhos e dos netos. “É com grande tristeza que compartilhamos a notícia de que Sir Michael Caine faleceu pacificamente nesta manhã, como ele gostaria; em casa e cercado por sua família - sua amada esposa, Shakira, seus filhos e netos, a quem ele amava muito”, diz o comunicado. Relembre carreira de Michael Caine Com uma carreira recheada de prêmios e mais de 160 filmes no currículo, Michael Caine deixou sua marca no cinema britânico e em Hollywood com trabalhos diversificados e relevantes. Na cultura pop, Caine se tornou mais conhecido por ter vivido Alfred, o icônico mordomo de Bruce Wayne, na trilogia do Bat",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T17:43:38+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/PlHRyXKbhbQJmMPjqVh2WFT4kEI=/1200x675/smart/filters:format(webp):quality(85)/9e433aa7-122d-4053-824c-6d3310f2b056.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -4696,6 +6455,22 @@
   "publicado": "2026-12-01T16:40:08+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/why-the-us-ranks-17th.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "a8dc8c09795f",
+  "titulo": "Making cement in seconds just needs a really big microwave",
+  "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+  "resumo": "Approach can also recycle material from ground-up concrete.",
+  "fonte": "Ars Technica",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T21:01:18+00:00",
+  "coletado_em": "2026-12-02T06:55:51.196242+00:00",
+  "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -4797,6 +6572,22 @@
   "cobertura": []
  },
  {
+  "id": "ab566958e900",
+  "titulo": "How life recovered from Earth's worst one-day disaster",
+  "url": "https://phys.org/news/2026-12-life-recovered-earth-worst-day.html",
+  "resumo": "Sixty-six million years ago, an asteroid 6 miles (10 kilometers) wide slammed into the shallow seas off Mexico's Yucatán Peninsula. The cataclysmic impact caused a global mass extinction, marking the end of the reign of the dinosaurs.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T22:50:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-life-recovered-fro-1.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "acae2e827463",
   "titulo": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks",
   "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
@@ -4857,6 +6648,38 @@
   "publicado": "2026-11-30T15:14:15+00:00",
   "coletado_em": "2026-12-01T17:18:23.302210+00:00",
   "imagem_feed": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "ade5615e01bf",
+  "titulo": "Computer simulations of cellular membranes offer a step toward the virtual cell",
+  "url": "https://phys.org/news/2026-12-simulations-cellular-membranes-virtual-cell.html",
+  "resumo": "A living cell, recreated on a computer, in which every molecule and process behaves just as it would in reality. EMBL scientists and collaborators have brought this dream a step closer: They developed a method that makes it possible to simulate the dynamics of cell membranes based on static electron microscopy images.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T22:20:04+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/computer-simulations-o.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "ae23f7b62d4a",
+  "titulo": "Would you join a clinical trial? Many Americans say 'yes,' but never do",
+  "url": "https://medicalxpress.com/news/2026-12-clinical-trial-americans.html",
+  "resumo": "Millions of Americans say they'd be willing to help test new treatments through clinical trials. Yet very few ever do, and experts say medical distrust is a big reason why.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:10:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2025/clinical-trial.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -4994,6 +6817,22 @@
   "cobertura": []
  },
  {
+  "id": "b0b7b8567cd3",
+  "titulo": "Rat study shows that the effect of caloric restriction on memory preservation varies by sex",
+  "url": "https://medicalxpress.com/news/2026-12-rat-effect-caloric-restriction-memory.html",
+  "resumo": "Learning new information, remembering it or changing strategies when a situation requires it can become more difficult as we age. These changes are partly associated with alterations in the functioning of the hippocampus, a brain region essential for learning and memory. Certain dietary interventions may help preserve these abilities, and understanding how they work may help determine the conditions under which they are most effective.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:40:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/rat-study-shows-that-t.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "b0c806ec6266",
   "titulo": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
   "url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
@@ -5091,6 +6930,22 @@
   "cobertura": []
  },
  {
+  "id": "b24860511f52",
+  "titulo": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
+  "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
+  "resumo": "On Dec. 1, 2013 Eastern Time, China launched its first-ever mission to land a rover on the moon. Here's why the Chang'e-3 lander and Yutu rover mattered.",
+  "fonte": "Space.com",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T19:29:31+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/gZUZ4fEr4Waci5tFgBmgWV-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "b2cb48ebd37c",
   "titulo": "Best Cyber Monday gaming chair deals 2026",
   "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale",
@@ -5104,6 +6959,22 @@
   "publicado": "2026-11-30T15:56:26+00:00",
   "coletado_em": "2026-12-01T17:18:23.305714+00:00",
   "imagem_feed": "https://cdn.mos.cms.futurecdn.net/wqo4B6UtTANbF7aTFujB2U-1920-80.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "b3767672a46b",
+  "titulo": "AI across borders: International study uses causal AI to collaborate across organizations without sharing raw data",
+  "url": "https://medicalxpress.com/news/2026-12-ai-borders-international-causal-collaborate.html",
+  "resumo": "Imagine multiple hospitals working together to investigate a disease without ever sharing raw, confidential patient data. A new international study from Constructor University and the University of Genoa, published in the journal Expert Systems with Applications, explores this possibility using an approach called \"federated causal discovery.\" The research, led by Ph.D. researcher Widyasmoro Priatmojo, demonstrates how causal AI can be used to uncover cause-and-effect relationships across organizations without ever sharing the original datasets. The framework offers a potential path toward unlocking collaborative research in fields like health care, manufacturing and supply chains.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:50:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/patient-data.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5140,6 +7011,54 @@
   "cobertura": []
  },
  {
+  "id": "b5215e9655b0",
+  "titulo": "Opinion: Our new research shows there is a path out of distrust in public health",
+  "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+  "resumo": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
+  "fonte": "STAT News",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T20:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.141578+00:00",
+  "imagem_feed": "https://www.statnews.com/wp-content/uploads/2026/11/AdobeStock_2228095549-1024x576.jpeg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "b5f96acd9d18",
+  "titulo": "Ataque hacker à Estapar compromete dados de cartões e documentos de clientes",
+  "url": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-a-estapar-compromete-dados-de-cartoes-e-documentos-de-clientes/",
+  "resumo": "Empresa confirmou o acesso não autorizado e recomendou que consumidores com cartões ainda válidos solicitem o cancelamento e a emissão de novos O post Ataque hacker à Estapar compromete dados de cartões e documentos de clientes apareceu primeiro em Olhar Digital .",
+  "fonte": "Olhar Digital",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "ciberseguranca"
+  ],
+  "publicado": "2026-12-02T01:37:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "b65bade5e089",
+  "titulo": "Top 10 robotics stories of November 2026",
+  "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+  "resumo": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+  "fonte": "The Robot Report",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "robotica"
+  ],
+  "publicado": "2026-12-01T19:59:21+00:00",
+  "coletado_em": "2026-12-02T06:55:51.144296+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "b6a704b59627",
   "titulo": "Cátedra Eunice Durham é lançada na USP para debater desafios e futuro da universidade brasileira",
   "url": "https://jornal.usp.br/institucional/catedra-eunice-durham-e-lancada-na-usp-para-debater-desafios-e-futuro-da-universidade-brasileira/",
@@ -5153,6 +7072,22 @@
   "publicado": "2026-12-01T11:30:30+00:00",
   "coletado_em": "2026-12-01T17:18:23.322135+00:00",
   "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/11/20261130_Lancamento-Eunice-Durham_Foto-Marcos-Santos_MG_0837-38-1024x538.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "b70753f6c007",
+  "titulo": "Can AI help the dodo have a comeback? Scientists are working on it",
+  "url": "https://phys.org/news/2026-12-ai-dodo-comeback-scientists.html",
+  "resumo": "Going the way of the dodo has long been a one-way road, but some scientists believe extinction might not be a done deal after all.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T18:00:09+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/can-ai-help-the-dodo-h.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5239,6 +7174,22 @@
   "cobertura": []
  },
  {
+  "id": "b9796845cb87",
+  "titulo": "One reef coral species showed signs of rapid adaptation to warming, but another did not",
+  "url": "https://phys.org/news/2026-12-reef-coral-species-rapid.html",
+  "resumo": "Coral reefs are the rainforests of the sea. Reefs house an astonishing array of marine species and attract scores of nature-loving tourists each year. Australia's Great Barrier Reef and Ningaloo Reef together contribute roughly A$100 billion to the national economy.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-01T18:20:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2018/coralreef.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "ba6cb078866a",
   "titulo": "Scientists discover how Viagra may help stop cancer from spreading",
   "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
@@ -5267,6 +7218,22 @@
   "publicado": "2026-11-30T19:03:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.316137+00:00",
   "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/03/2026-03-30-ts3_thumbs-1d4.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "bad41b47cb45",
+  "titulo": "With more rain, caterpillars may face a fungal onslaught",
+  "url": "https://phys.org/news/2026-12-caterpillars-fungal-onslaught.html",
+  "resumo": "A Dartmouth-led team working in a remote New Hampshire forest discovered that populations of caterpillars—a critical part of the natural food chain—plummeted over the past 50 years as annual rainfall increased, according to a new study.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "biologia"
+  ],
+  "publicado": "2026-12-02T00:00:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/with-more-rain-caterpi.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5465,6 +7432,22 @@
   "cobertura": []
  },
  {
+  "id": "bf2ab80619ba",
+  "titulo": "NASA Launches Foundation Model to Support Medical Research",
+  "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+  "resumo": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+  "fonte": "NASA",
+  "peso_fonte": 1.0,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T20:00:48+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146839+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "bf6d3f77d012",
   "titulo": "A split in one protein reveals how an inherited ataxia alters nerve cell signaling",
   "url": "https://medicalxpress.com/news/2026-12-protein-reveals-inherited-ataxia-nerve.html",
@@ -5525,6 +7508,22 @@
   "publicado": "2026-12-01T13:40:01+00:00",
   "coletado_em": "2026-12-01T17:18:23.299378+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-harness-ce.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "c1bc7249d76a",
+  "titulo": "Dengue infections surge more than 12-fold as world falls behind on 2030 health targets",
+  "url": "https://medicalxpress.com/news/2026-12-dengue-infections-surge-world-falls.html",
+  "resumo": "Dengue infections have surged worldwide over the past three decades, with an estimated 37.5 million symptomatic infections and 52,700 deaths in 2023, according to a new Global Burden of Disease (GBD) study published in The Lancet Infectious Diseases. Researchers found dengue was the only major communicable disease whose age-standardized health burden increased on average globally between 2000 and 2023, setting it apart from broader progress against infectious diseases.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:30:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2017/dengue.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5594,6 +7593,56 @@
   "cobertura": []
  },
  {
+  "id": "c4fa13b89046",
+  "titulo": "Jaecoo 5 fica com preços no chão e sai mais barato que Yaris Cross",
+  "url": "https://canaltech.com.br/carros/jaecoo-5-fica-com-precos-no-chao-e-sai-mais-barato-que-yaris-cross/",
+  "resumo": "Jaecoo 5 fica com preços no chão e sai mais barato que Yaris Cross O Jaecoo 5 está com preços no chão em uma campanha que promete mexer com a disputa entre os SUVs híbridos. A versão Prestige ficou mais barata que uma das configurações mais completas do Toyota Yaris Cross , justamente em um segmento que ganhou novos concorrentes nos últimos meses. O modelo chinês tenta conquistar espaço com uma receita que combina motorização eletrificada, bom pacote de equipamentos e porte de SUV familiar . E a oferta fica ainda mais interessante para quem pretende financiar ou tem um usado para entregar na negociação. Sob o capô, o Jaecoo 5 Prestige reúne motor 1.5 turbo a gasolina e propulsor elétrico , com potência combinada de 224 cv e transmissão DHT. Por ser um híbrido pleno, não precisa ser conectado à tomada para recarregar a bateria. Quanto custa o Jaecoo 5 Prestige na promoção? O Jaecoo 5 Prestige custa R$ 179.990 na oferta, enquanto o Toyota Yaris Cross XRX Hybrid tem preço público sugerido de R$ 189.990 . Na comparação entre as duas versões, o modelo chinês sai R$ 10 mil mais barato, antes mesmo de considerar eventuais bônus na negociação. A campanha também prevê taxa nominal de juros ",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "astrofisica",
+   "inteligencia_artificial",
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T20:02:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/R2I3ibbIzE02Saa2_LBkXOmqQJg=/1200x675/smart/filters:format(webp):quality(85)/793e0578-b48f-4287-8a24-f96275e2ab59.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "c6ebd0368fa9",
+  "titulo": "AI reveals hidden brain injuries linked to behavioral symptoms in young athletes, even without CTE",
+  "url": "https://medicalxpress.com/news/2026-12-ai-reveals-hidden-brain-injuries.html",
+  "resumo": "Leading scientists studying chronic traumatic encephalopathy (CTE) have used artificial intelligence (AI) to identify evidence of a new, earlier sign of brain injury that correlates with neuropsychiatric and behavioral symptoms in individuals who died before age 30, according to a new study published in Acta Neuropathologica.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:00:09+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/head-injury.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "c7086ff2bcc2",
+  "titulo": "Itch.io announces indie game festival after Steam cancellation",
+  "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+  "resumo": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T22:30:58+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "c72cb33199d7",
   "titulo": "Best Cyber Monday Gaming PC Deals 2026",
   "url": "https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts",
@@ -5643,6 +7692,41 @@
   "cobertura": []
  },
  {
+  "id": "c893a0ae52d8",
+  "titulo": "Dengue fever infections have jumped since 2000, new report shows",
+  "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+  "resumo": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+  "fonte": "STAT News",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:30:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.141578+00:00",
+  "imagem_feed": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_462546617-1024x576.jpeg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "c9d4da57ef28",
+  "titulo": "Cyber Week: Galaxy Watch 9 despenca em promoção com super desconto de 61%",
+  "url": "https://tecnoblog.net/achados/cyber-week-galaxy-watch-9-despenca-em-promocao-com-super-desconto-de-61/",
+  "resumo": "Galaxy Watch 9 com maior autonomia de bateria e processador Snapdragon Wear Elite está muito barato com cupom e Pix no Mercado Livre Cyber Week: Galaxy Watch 9 despenca em promoção com super desconto de 61%",
+  "fonte": "Tecnoblog",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "hardware",
+   "astrofisica",
+   "computadores_pessoais",
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T20:37:52+00:00",
+  "coletado_em": "2026-12-02T06:55:51.166248+00:00",
+  "imagem_feed": "https://tecnoblog.net/tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/ml.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "ca39de7fdb83",
   "titulo": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
   "url": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
@@ -5659,6 +7743,23 @@
   "cobertura": []
  },
  {
+  "id": "ca3dfdebf4ec",
+  "titulo": "Ciência antirracista entra em debate na Escola de Enfermagem de Ribeirão Preto",
+  "url": "https://jornal.usp.br/diversidade/ciencia-antirracista-entra-em-debate-na-escola-de-enfermagem-de-ribeirao-preto/",
+  "resumo": "Encontro contará com lançamento de livro que registra a memória da Liga Acadêmica de Saúde da População Negra (Lasnegra)",
+  "fonte": "Jornal da USP",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "medicina",
+   "hardware"
+  ],
+  "publicado": "2026-12-01T19:27:38+00:00",
+  "coletado_em": "2026-12-02T06:55:51.161609+00:00",
+  "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/11/20261201_equipe-1024x538.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "cad51ee3cdb7",
   "titulo": "Samsung pode lançar seu primeiro robô humanoide em janeiro",
   "url": "https://tecnoblog.net/noticias/samsung-pode-lancar-seu-primeiro-robo-humanoide-em-janeiro/",
@@ -5671,6 +7772,22 @@
   "publicado": "2026-11-30T17:49:13+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
   "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2023/01/samsung-capa-5.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "cb20aa3d67a9",
+  "titulo": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+  "url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+  "resumo": "The German company Isar Aerospace announced on Nov. 30 that it's developing a partially reusable heavy-lift rocket called Spectrum Super Heavy, which it expects to start flying within five years.",
+  "fonte": "Space.com",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T20:00:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/fgdph8ThRRa39EuwQaezM3-1920-80.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5703,6 +7820,38 @@
   "publicado": "2026-11-30T16:52:42+00:00",
   "coletado_em": "2026-12-01T17:18:23.300645+00:00",
   "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "cbb40729f08b",
+  "titulo": "AWS Quick brings local AI processing and Office alternatives to HP PCs",
+  "url": "https://www.techspot.com/news/114783-aws-quick-brings-local-ai-processing-office-alternatives.html",
+  "resumo": "One of the most impactful yet little-known effects of the high costs of AI usage on the business computing world has been the explosion of new tools designed to let people generate tokens on their PCs. As I discussed in a previous column (see \"How Tokenomics Might Save AI PCs\"),... Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T22:15:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-cee.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "cbc1a00bddfc",
+  "titulo": "When sunspots collide: Simulation captures massive solar explosions",
+  "url": "https://phys.org/news/2026-12-sunspots-collide-simulation-captures-massive.html",
+  "resumo": "Colliding sunspots create vast amounts of energy that can fuel some of the strongest explosions produced by the sun, according to a comprehensive new simulation of a series of solar flares that includes an incredibly powerful X-class flare.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-02T00:00:08+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/when-sunspots-collide.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5767,6 +7916,22 @@
   "publicado": "2026-11-30T14:06:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.316137+00:00",
   "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/11/2026-11-29-ts3_thumbs-3c0.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "cca5fbe0636d",
+  "titulo": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+  "resumo": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious […]",
+  "fonte": "NASA",
+  "peso_fonte": 1.0,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-02T05:05:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146839+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -5851,6 +8016,22 @@
   "cobertura": []
  },
  {
+  "id": "d0238fd51745",
+  "titulo": "Batteries of the future are one step closer thanks to polymer electrodes",
+  "url": "https://techxplore.com/news/2026-12-batteries-future-closer-polymer-electrodes.html",
+  "resumo": "For decades, alkaline batteries ruled the world of portable electronics before they were eventually replaced by the far more powerful, longer-lasting and rechargeable lithium-ion batteries that power our phones and laptops, power tools, vehicles, homes and much more. But knowing the days of the fire-prone and toxic lithium-ion battery are numbered, a team of University of Massachusetts Amherst chemists has just invented a polymer electrode that overcomes one of the highest hurdles in the new class of halide batteries—self-degradation.",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "energia_materiais"
+  ],
+  "publicado": "2026-12-01T17:20:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.159625+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/batteries-of-the-futur-1.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "d09505167cc9",
   "titulo": "Nvidia announces expanded National Security and Export Controls Compliance programs",
   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo",
@@ -5901,6 +8082,22 @@
   "cobertura": []
  },
  {
+  "id": "d296314b0a3e",
+  "titulo": "Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's",
+  "url": "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html",
+  "resumo": "Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T00:40:10+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/mapping-the-hidden-org-1.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "d2b9161a7ce5",
   "titulo": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
   "url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
@@ -5913,6 +8110,38 @@
   "publicado": "2026-12-01T13:10:13+00:00",
   "coletado_em": "2026-12-01T17:18:23.308344+00:00",
   "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_18-09.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "d3354fe05a4b",
+  "titulo": "Novo app da Caixa revela dinheiro esquecido por clientes",
+  "url": "https://tecnoblog.net/noticias/novo-app-da-caixa-revela-dinheiro-esquecido-por-clientes/",
+  "resumo": "\"Novo App Caixa\" reúne contas e benefícios em um único ambiente. Unificação faz usuários encontrem saldos desconhecidos em contas antigas. Novo app da Caixa revela dinheiro esquecido por clientes",
+  "fonte": "Tecnoblog",
+  "peso_fonte": 0.65,
+  "categorias": [
+   "software"
+  ],
+  "publicado": "2026-12-01T19:00:38+00:00",
+  "coletado_em": "2026-12-02T06:55:51.166248+00:00",
+  "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/12/novo-app-caixa.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "d37c05d699af",
+  "titulo": "Prep2Win Basketball: Evidence-based warm-up program",
+  "url": "https://medicalxpress.com/news/2026-12-prep2win-basketball-evidence-based.html",
+  "resumo": "A free online training program developed by Flinders University and collaborators is helping coaches and sporting organizations implement an evidence-based basketball warm-up designed to improve performance and reduce injury risk in young athletes.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:00:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/youth-girls-basketball.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -5961,6 +8190,23 @@
   "publicado": "2026-12-01T14:35:04+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/bXh5S8bb6UCFRYvvOeesp_G75Rs=/1200x675/smart/filters:format(webp):quality(85)/36e7d4b7-a61e-4ead-a240-62b7c88b9753.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "d400853b9e0f",
+  "titulo": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
+  "url": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
+  "resumo": "MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white.",
+  "fonte": "Tom's Hardware",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "computadores_pessoais",
+   "hardware"
+  ],
+  "publicado": "2026-12-01T21:30:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146317+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/size33Bmz4PFXWqKJLMotZ-1920-80.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -6094,6 +8340,38 @@
   "cobertura": []
  },
  {
+  "id": "d71fe4d74b93",
+  "titulo": "Exercises that challenge your balance could help keep your brain healthy as you age",
+  "url": "https://medicalxpress.com/news/2026-12-brain-healthy-age.html",
+  "resumo": "Could challenging your balance while strengthening your muscles help keep your brain healthy as you age?",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T03:00:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/senior-strength-traini-1.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "d8016f08beb8",
+  "titulo": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+  "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
+  "resumo": "Insider Brief PRESS RELEASE — Quantized Technologies Inc. (QTi), a company building networking infrastructure for quantum technologies, announced the closing of a US$5.5 million Seed financing led by the Business Development Bank of Canada’s (BDC) Seed Venture Fund. The round also includes participation from BOSS Group, SaaS Ventures, Accelerate Fund IV (managed by Yaletown Partners), […]",
+  "fonte": "The Quantum Insider",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "quantica"
+  ],
+  "publicado": "2026-12-01T17:09:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.148672+00:00",
+  "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_22-07.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "d8431ceae639",
   "titulo": "Get a powerful gaming laptop, as MSI Stealth 16 AI+ drops 15%",
   "url": "https://www.tomshardware.com/laptops/gaming-laptops/get-a-powerful-gaming-laptop-as-msi-stealth-16-ai-drops-15-percent-sleek-system-has-an-intel-core-ultra-9-and-nvidia-rtx-5070-ti",
@@ -6118,13 +8396,29 @@
   "fonte": "Canaltech",
   "peso_fonte": 0.6,
   "categorias": [
-   "software",
+   "astrofisica",
    "hardware",
-   "astrofisica"
+   "software"
   ],
   "publicado": "2026-12-01T13:01:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.332678+00:00",
   "imagem_feed": "https://tl.ctcdn.com.br/rPVoOjV4S8c_KkUvQ3NgPL8Jg30=/1200x675/smart/filters:format(webp):quality(85)/a203a60e-b71d-42c1-9bed-2c249dba84e8.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "d912b8182384",
+  "titulo": "Rates of six major ocular comorbidities elevated for patients with Sjögren disease",
+  "url": "https://medicalxpress.com/news/2026-12-major-ocular-comorbidities-elevated-patients.html",
+  "resumo": "Patients with Sjögren disease (SjD) have significantly higher rates of six major ocular comorbidities, according to a study published online Nov. 12 in RMD Open.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:30:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2019/eye.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -6207,6 +8501,22 @@
   "publicado": "2026-12-01T13:00:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.309679+00:00",
   "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/3278069-0-74105200-1794232834-image_639c52.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "dc741a686155",
+  "titulo": "Teens with autism may be more vulnerable to obsessive gaming",
+  "url": "https://medicalxpress.com/news/2026-12-teens-autism-vulnerable-obsessive-gaming.html",
+  "resumo": "Teenagers with autism might have a harder time putting down the video game controller and turning off \"Grand Theft Auto 6\" than their peers, a new study says.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:20:02+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2022/gaming.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -6389,6 +8699,38 @@
   "cobertura": []
  },
  {
+  "id": "e3619de33bed",
+  "titulo": "YouTube muda de visual e adota botões de vidro no celular; veja como ficou",
+  "url": "https://canaltech.com.br/apps/youtube-muda-de-visual-e-adota-botoes-de-vidro-no-celular-veja-como-ficou/",
+  "resumo": "YouTube muda de visual e adota botões de vidro no celular; veja como ficou O YouTube tem novos ajustes visuais no aplicativo para celulares. A tela inicial ganhou botões em estilo de vidro e as miniaturas de cada vídeo receberam novos atalhos para curtir, salvar ou ver os comentários. A mudança começou a aparecer nesta semana no aplicativo da plataforma para Android. Os botões na tela inicial, por sua vez, lembram os detalhes transparentes da interface Liquid Glass, da Apple , combinados com um tom gradiente do YouTube. Navegar pela tela inicial também permite ver mais botões em cada miniatura de vídeo , incluindo um comando para curtir uma publicação antes mesmo de reproduzi-la. O comando pode ser útil para demonstrar apoio aos canais inscritos, por exemplo, e a miniatura ainda tem atalhos para ver os comentários ou salvar um conteúdo. A plataforma já passou por diversas mudanças visuais neste ano. A versão para PC levou a aba de descrições e comentários para o lado da tela de reprodução , o que rendeu uma recepção mista da comunidade. Retrospectiva do YouTube já está no ar O YouTube decidiu voltar com o Recap, retrospectiva anual com vídeos, canais, podcasts e temas mais acompanh",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T21:16:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/7vSIU8237snXw666odtb9Jx_U_w=/1200x675/smart/filters:format(webp):quality(85)/2025a86c-7bc1-44d1-823d-70116ff8d76a.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "e3e113598669",
+  "titulo": "20-second snapshots reveal how the brain wakes up after a nap",
+  "url": "https://medicalxpress.com/news/2026-12-snapshots-reveal-brain-nap.html",
+  "resumo": "Researchers at Kochi University of Technology tracked how the brain recovers after waking from deep sleep during an afternoon nap. They analyzed brain activity in consecutive 20-second windows to study sleep inertia, the grogginess people can experience just after waking. The recovery timing varied across brain regions and brainwave frequencies. The team recorded brainwaves using electroencephalography (EEG) while measuring pupil responses and performance on a working memory task.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:40:06+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/tracking-brain-activit.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "e3e80b0cd617",
   "titulo": "Creatine metabolism may trigger manic-like behaviors, experiments in mice suggest",
   "url": "https://medicalxpress.com/news/2026-11-creatine-metabolism-trigger-manic-behaviors.html",
@@ -6469,6 +8811,22 @@
   "cobertura": []
  },
  {
+  "id": "e73d994aa410",
+  "titulo": "Hans Reichenbach e Rudolf Carnap em tempos de IA",
+  "url": "https://jornal.usp.br/articulistas/jose-roberto-castilho-piqueira/hans-reichenbach-e-rudolf-carnap-em-tempos-de-ia/",
+  "resumo": "Por José Roberto Castilho Piqueira , professor da Escola Politécnica da USP",
+  "fonte": "Jornal da USP",
+  "peso_fonte": 0.85,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T19:32:13+00:00",
+  "coletado_em": "2026-12-02T06:55:51.161609+00:00",
+  "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2024/02/perfil_-articulistas_joserobertocastilho.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "e7cdda23d134",
   "titulo": "What makes a parasite? Tiny worms offer new evolutionary clues",
   "url": "https://phys.org/news/2026-12-parasite-tiny-worms-evolutionary-clues.html",
@@ -6524,8 +8882,8 @@
   "fonte": "Tecnoblog",
   "peso_fonte": 0.65,
   "categorias": [
-   "software",
-   "inteligencia_artificial"
+   "inteligencia_artificial",
+   "software"
   ],
   "publicado": "2026-11-30T19:41:29+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
@@ -6546,6 +8904,22 @@
   "publicado": "2026-11-30T22:00:08+00:00",
   "coletado_em": "2026-12-01T17:18:23.301120+00:00",
   "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/archaeologists-cast-de.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "ebcb8e59f4b8",
+  "titulo": "Exoplanet hazes may fuel prebiotic chemistry",
+  "url": "https://phys.org/news/2026-12-exoplanet-hazes-fuel-prebiotic-chemistry.html",
+  "resumo": "Insights into exoplanet habitability have grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was that habitable exoplanets are Earth-sized and orbit in the habitable zones of their stars, as Earth does, planets and moons in our solar system, along with thousands of confirmed exoplanets, have challenged that notion. An exoplanet's atmosphere is one factor in its habitability, and observational advances have enabled scientists to learn about atmospheric composition and what it might mean for habitability. But how can an exoplanet's atmospheric haze influence its habitability?",
+  "fonte": "Phys.org",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T23:40:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/exoplanet-hazes-may-fu.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -6582,6 +8956,55 @@
   "cobertura": []
  },
  {
+  "id": "ec929b597656",
+  "titulo": "Google will allow you to opt out of AI training without losing your search history",
+  "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "resumo": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+  "fonte": "The Verge",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T22:15:33+00:00",
+  "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+  "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "ece18df780d1",
+  "titulo": "Zooming in on virtual brains to identify the roots of epilepsy",
+  "url": "https://medicalxpress.com/news/2026-12-virtual-brains-roots-epilepsy.html",
+  "resumo": "Epilepsy covers a wide range of complex neurological disorders that share one characteristic: recurring and unpredictable seizures. But in most patients, the brain mechanisms that cause these seizures remain unknown. This makes finding effective treatments or cures for individuals both urgent and extremely challenging.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:50:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/zooming-in-on-virtual.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "ed219f94faf5",
+  "titulo": "This sub-$900 Asus V16 gaming laptop packs an RTX 5050 GPU along with a vibrant 16-inch 144Hz display",
+  "url": "https://www.tomshardware.com/laptops/gaming-laptops/this-sub-usd900-asus-v16-gaming-laptop-packs-an-rtx-5050-gpu-along-with-a-vibrant-16-inch-144hz-display-still-usd750-off-at-best-buy",
+  "resumo": "Grab a budget gaming laptop with an Nvidia RTX 5050 GPU for less than $900.",
+  "fonte": "Tom's Hardware",
+  "peso_fonte": 0.8,
+  "categorias": [
+   "computadores_pessoais",
+   "hardware"
+  ],
+  "publicado": "2026-12-01T17:50:07+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146317+00:00",
+  "imagem_feed": "https://cdn.mos.cms.futurecdn.net/qX53QShMH4DRnqvJsPd3DK-1920-80.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "ed6288a7d5e5",
   "titulo": "New study improves error correction in quantum systems",
   "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
@@ -6610,6 +9033,22 @@
   "publicado": "2026-12-01T08:30:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.319285+00:00",
   "imagem_feed": null,
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "ed799c080788",
+  "titulo": "Ukrainian engineers say they built drone batteries that keep about 90% of their capacity at -20°C",
+  "url": "https://www.techspot.com/news/114780-ukrainian-engineers-they-built-drone-batteries-keep-about.html",
+  "resumo": "Behind them is a Lviv company called PAWELL Battery that already builds drone packs for Ukraine's front lines. Together with chemists at Kyiv's Vernadsky Institute of General and Inorganic Chemistry, the company adapted a semi-solid-state battery design developed in Japan, RBC-Ukraine first reported. That means part of the usual liquid... Read Entire Article",
+  "fonte": "TechSpot",
+  "peso_fonte": 0.7,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T23:06:00+00:00",
+  "coletado_em": "2026-12-02T06:55:51.155607+00:00",
+  "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-01-ts3_thumbs-921.jpg",
   "score": 0.0,
   "cobertura": []
  },
@@ -6760,6 +9199,22 @@
   "cobertura": []
  },
  {
+  "id": "f025b006733f",
+  "titulo": "Here's what TikTok tells us about e-bikes, e-scooters and teenagers",
+  "url": "https://medicalxpress.com/news/2026-12-tiktok-bikes-scooters-teenagers.html",
+  "resumo": "In most cities around the world, the boom in e-bikes and e-scooters is impossible to miss.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T23:20:02+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/heres-what-tiktok-tell.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "f067b846de0c",
   "titulo": "Best Cyber Monday Chromebook deals: Real bargains are rare, but we found them",
   "url": "https://www.pcworld.com/article/1377179/best-cyber-monday-chromebook-deals-2026.html",
@@ -6772,6 +9227,22 @@
   "publicado": "2026-11-30T18:11:25+00:00",
   "coletado_em": "2026-12-01T17:18:23.309679+00:00",
   "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/1377179-0-71975700-1794921596-Chromebook-deals-pcworld.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "f0c3d3563f4b",
+  "titulo": "Saldão da Nuuvem derruba preços de The Last of Us, Hogwarts Legacy e mais jogos de PC",
+  "url": "https://canaltech.com.br/games/saldao-da-nuuvem-derruba-precos-de-the-last-of-us-hogwarts-legacy-e-mais-jogos-de-pc/",
+  "resumo": "Saldão da Nuuvem derruba preços de The Last of Us, Hogwarts Legacy e mais jogos de PC A Nuuvem está promovendo um verdadeiro saldão de jogos para PC com até 92% de desconto, e os títulos ficam ainda mais baratos ao aplicar o cupom KALLIBRE15 . Na seleção, há jogos de PlayStation, Warner Bros. Games e Capcom. O maior destaque vai para Batman: Arkham Collection para PC , que passou de R$ 279,99 para R$ 20,82 com o desconto e a aplicação do cupom. A coletânea acompanha as remasterizações de Arkham Asylum e Arkham City, além de Batman: Arkham Knight com o Season Pass incluso. Entre outros destaques da promoção da Nuuvem estão jogos que anteriormente eram exclusivos do PlayStation, mas que acabaram chegando ao PC nos últimos anos. Esse é o caso de The Last of Us - Part I , que sai com um desconto camarada de 66%. Por apenas R$ 45,82, você leva dois jogos com Uncharted: Coleção Legado dos Ladrões , outra pechincha. Veja abaixo uma seleção de jogos para PC em promoção na Nuuvem que saem ainda mais baratos com o cupom de desconto KALLIBRE15: Batman: Arkham Collection (de R$ 279,99 por R$ 20,82 - 92% de desconto) Black Myth: Wukong (de R$ 229,99 por R$ 136,00 - 41% de desconto) Death Strand",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "computadores_pessoais"
+  ],
+  "publicado": "2026-12-01T19:24:40+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/nlHOlBEUzP1274dmQ9F-c4fFRVY=/1200x675/smart/filters:format(webp):quality(85)/ef18cc9f-5f21-462a-984c-dccc7abb8e7c.png",
   "score": 0.0,
   "cobertura": []
  },
@@ -7007,14 +9478,30 @@
   "fonte": "Tecnoblog",
   "peso_fonte": 0.65,
   "categorias": [
-   "hardware",
    "astrofisica",
-   "inteligencia_artificial",
-   "energia_materiais"
+   "energia_materiais",
+   "hardware",
+   "inteligencia_artificial"
   ],
   "publicado": "2026-12-01T16:27:29+00:00",
   "coletado_em": "2026-12-01T17:18:23.327667+00:00",
   "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/12/nvidia-space-computing.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "fa3a24daeba3",
+  "titulo": "What’s Up: December 2026 Skywatching Tips from NASA",
+  "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+  "resumo": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+  "fonte": "NASA",
+  "peso_fonte": 1.0,
+  "categorias": [
+   "astrofisica"
+  ],
+  "publicado": "2026-12-01T17:00:05+00:00",
+  "coletado_em": "2026-12-02T06:55:51.146839+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -7031,6 +9518,22 @@
   "publicado": "2026-12-01T11:13:08+00:00",
   "coletado_em": "2026-12-01T17:18:23.308344+00:00",
   "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-11.png",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "fb6e47976a17",
+  "titulo": "Meta’s Muse Charm is officially on sale",
+  "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+  "resumo": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+  "fonte": "TechCrunch",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T20:11:18+00:00",
+  "coletado_em": "2026-12-02T06:55:51.158614+00:00",
+  "imagem_feed": null,
   "score": 0.0,
   "cobertura": []
  },
@@ -7068,6 +9571,22 @@
   "cobertura": []
  },
  {
+  "id": "fced8e7166fd",
+  "titulo": "Heat waves may raise the risk of falls, especially in adults 75 and older",
+  "url": "https://medicalxpress.com/news/2026-12-falls-adults-older.html",
+  "resumo": "There is a strong link between heat waves and falls, particularly among older adults, women and children—according to new James Cook University research. The study is the first of its kind to review existing international evidence on falls and heat. It is published in the Australian and New Zealand Journal of Public Health.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-02T02:00:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/heatwaves-linked-to-ri.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "fd09ca3ea634",
   "titulo": "Microbiota–taurine pathway links seaweed-derived fiber to intestinal healing",
   "url": "https://medicalxpress.com/news/2026-12-microbiotataurine-pathway-links-seaweed-derived.html",
@@ -7084,6 +9603,22 @@
   "cobertura": []
  },
  {
+  "id": "fdc430e785f2",
+  "titulo": "A doctor's take on making the most of your annual wellness visit",
+  "url": "https://medicalxpress.com/news/2026-12-doctor-annual-wellness.html",
+  "resumo": "Your yearly well visit is a chance to catch health problems early and stay on top of your long-term health, even if you feel fine.",
+  "fonte": "Medical Xpress",
+  "peso_fonte": 0.75,
+  "categorias": [
+   "medicina"
+  ],
+  "publicado": "2026-12-01T22:50:01+00:00",
+  "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+  "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/doctors-appointment.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
   "id": "fdda6d6cd886",
   "titulo": "PC gamers unable to play GTA 6 are flocking to Red Dead Redemption 2",
   "url": "https://www.techspot.com/news/114756-red-dead-redemption-2-reaches-all-time-peak.html",
@@ -7096,6 +9631,24 @@
   "publicado": "2026-11-30T21:29:00+00:00",
   "coletado_em": "2026-12-01T17:18:23.316137+00:00",
   "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2024/10/2024-10-08-ts3_thumbs-b3c.jpg",
+  "score": 0.0,
+  "cobertura": []
+ },
+ {
+  "id": "fef8235f6c39",
+  "titulo": "Xiaomi lança 2 novas luminárias; veja o que elas têm de diferente",
+  "url": "https://canaltech.com.br/eletro/xiaomi-lanca-2-novas-luminarias-veja-o-que-elas-tem-de-diferente/",
+  "resumo": "Xiaomi lança 2 novas luminárias; veja o que elas têm de diferente A Xiaomi começou a vender duas novas luminárias inteligentes da linha Mijia na China. Os produtos são a Mijia Floor Lamp , uma luminária de piso com iluminação colorida, e a Mijia Diffuse Reflection Pendant Light , um modelo pendente que aposta em luz difusa para reduzir sombras e melhorar o conforto visual. A Mijia Floor Lamp aposta em um visual minimalista e oferece duas fontes de luz que podem ser controladas de forma independente . O modelo permite escolher entre 16 milhões de cores e diferentes efeitos de iluminação, servindo tanto para iluminar o ambiente quanto para criar cenários decorativos . 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas O controle pode ser feito por uma faixa sensível ao toque na base. Um toque liga ou desliga o aparelho, enquanto deslizar o dedo ajusta o brilho. Também é possível pressionar e segurar para alternar os efeitos de iluminação. Pelo aplicativo Mi Home, o usuário consegue regular o brilho entre 1% e 100% e ajustar a temperatura de cor de 1.800 K a 6.500 K . A luminária também é compatível com o sistema HyperConnect da Xiaomi, que permite integrá-la a outros disp",
+  "fonte": "Canaltech",
+  "peso_fonte": 0.6,
+  "categorias": [
+   "hardware",
+   "astrofisica",
+   "inteligencia_artificial"
+  ],
+  "publicado": "2026-12-01T18:29:56+00:00",
+  "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+  "imagem_feed": "https://tl.ctcdn.com.br/7ruGNUH-bayyyJOH_-a1H4Yh0fY=/1200x675/smart/filters:format(webp):quality(85)/5dd7de95-dff0-4d55-86f3-0661a675da5f.jpg",
   "score": 0.0,
   "cobertura": []
  },

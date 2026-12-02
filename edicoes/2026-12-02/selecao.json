@@ -1,0 +1,762 @@
+{
+  "medicina": [
+    {
+      "id": "7ce84b3dcd29",
+      "titulo": "HIV trial finds signs that antibody infusions delayed some diagnoses",
+      "url": "https://medicalxpress.com/news/2026-12-hiv-trial-antibody-infusions-delayed.html",
+      "resumo": "Researchers from the HIV Vaccine Trials Network (HVTN) at Fred Hutch Cancer Center and coauthors have published a new analysis from the AMP Study in Science Translational Medicine.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-02T03:20:02+00:00",
+      "coletado_em": "2026-12-02T06:55:51.140792+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2021/hiv.jpg",
+      "score": 6.175,
+      "cobertura": []
+    },
+    {
+      "id": "3d1238c18443",
+      "titulo": "A precision T-cell therapy stalls treatment-resistant cancers in clinical trial",
+      "url": "https://www.nih.gov/news-events/news-releases/precision-t-cell-therapy-stalls-treatment-resistant-cancers-clinical-trial",
+      "resumo": "Experimental drug invika halts progression of refractory tumors by selectively stimulating tumor-fighting T cells.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-01T17:18:23.297913+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    },
+    {
+      "id": "620a21301f08",
+      "titulo": "Integrated health service delivery through medical mobile units helped to reduce deaths among individuals at risk for HIV who also inject drugs",
+      "url": "https://www.nih.gov/news-events/news-releases/integrated-health-service-delivery-through-medical-mobile-units-helped-reduce-deaths-among-individuals-risk-hiv-who-also-inject-drugs",
+      "resumo": "NIH-funded clinical trial shows mobile units may help overcome significant barriers to accessing HIV and addiction treatment, but replication is needed.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-01T17:18:23.297913+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    },
+    {
+      "id": "bda829318f66",
+      "titulo": "Drug combination shows promise against aggressive form of breast cancer",
+      "url": "https://medicalxpress.com/news/2026-12-drug-combination-aggressive-breast-cancer.html",
+      "resumo": "A combination of targeted drugs could offer a future treatment strategy for patients with triple-negative breast cancer (TNBC). Using mouse models in a new preclinical study published in the Journal of Clinical Investigation, a team of biomedical researchers led by Dr. Paloma Garcia from the University of Birmingham found that breast cancer tumors with high levels of a particular protein were especially sensitive to a combination of drugs called inhibitors that block two important DNA repair pathways.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-01T17:00:11+00:00",
+      "coletado_em": "2026-12-01T17:18:23.299378+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/drug-combination-shows.jpg",
+      "score": 5.445,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "d5e983ae93a0",
+      "titulo": "One stretch of DNA, two molecular jobs: Fruit fly study reveals overlooked layer of gene control",
+      "url": "https://phys.org/news/2026-12-dna-molecular-jobs-fruit-fly.html",
+      "resumo": "Researchers at MDI Biological Laboratory and Hannover Medical School have found that a single stretch of DNA in the fruit fly genome produces two entirely different RNA molecules with two entirely different jobs.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-01T17:00:02+00:00",
+      "coletado_em": "2026-12-01T17:18:23.301120+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/one-stretch-of-dna-two.jpg",
+      "score": 5.444,
+      "cobertura": []
+    },
+    {
+      "id": "71eeafa0f022",
+      "titulo": "Timing determines which RNA messages escape the nucleus in stressed cells",
+      "url": "https://phys.org/news/2026-12-rna-messages-nucleus-stressed-cells.html",
+      "resumo": "Cells put the brakes on their usual activities when faced with stress. That includes turning mRNA into proteins. Recent research from the lab of Stephanie Moon, Ph.D., reveals that one of the key factors determining which RNA can be read to make proteins is time.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-01T20:50:01+00:00",
+      "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/timing-determines-whic.jpg",
+      "score": 5.166,
+      "cobertura": []
+    },
+    {
+      "id": "8e2ae16a310f",
+      "titulo": "Cells on the move: Scientists discover what drives cell state transitions",
+      "url": "https://phys.org/news/2026-12-cells-scientists-cell-state-transitions.html",
+      "resumo": "Collective cell migration occurs when groups of cells move together. It shapes embryos, helps repair damaged tissue and drives the spread of cancer. Understanding the physical and molecular factors behind this movement is essential. A team at the Cluster of Excellence Physics of Life at TUD Dresden University of Technology found that a modification called histone serotonylation is necessary for cells to migrate together. Histones are the proteins that package DNA.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-01T20:20:06+00:00",
+      "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/cells-on-the-move-phys.jpg",
+      "score": 5.134,
+      "cobertura": []
+    },
+    {
+      "id": "23bd22a2b10b",
+      "titulo": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
+      "url": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
+      "resumo": "Institute of Science Tokyo researchers have identified two microRNAs that regulate periodontal ligament stem cell fate and function, offering new insights into biological processes underlying tissue repair. One promotes osteogenic differentiation and moderates alveolar bone loss in a periodontitis mouse model, while the other enhances cellular metabolic activity and migration but restrains osteogenic differentiation in laboratory experiments. These findings reveal distinct molecular pathways governing stem cell behavior and may inform new strategies for periodontal regeneration.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-02T02:40:03+00:00",
+      "coletado_em": "2026-12-02T06:55:51.142043+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/micrornas-shape-period.jpg",
+      "score": 5.113,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "b65bade5e089",
+      "titulo": "Top 10 robotics stories of November 2026",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "resumo": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-01T19:59:21+00:00",
+      "coletado_em": "2026-12-02T06:55:51.144296+00:00",
+      "imagem_feed": null,
+      "score": 4.963,
+      "cobertura": []
+    },
+    {
+      "id": "cad51ee3cdb7",
+      "titulo": "Samsung pode lançar seu primeiro robô humanoide em janeiro",
+      "url": "https://tecnoblog.net/noticias/samsung-pode-lancar-seu-primeiro-robo-humanoide-em-janeiro/",
+      "resumo": "Protótipo já teria sido demonstrado ao conselho da empresa. Apresentação pública deve acontecer na CES 2027, em Las Vegas. Samsung pode lançar seu primeiro robô humanoide em janeiro",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-11-30T17:49:13+00:00",
+      "coletado_em": "2026-12-01T17:18:23.327667+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2023/01/samsung-capa-5.png",
+      "score": 3.984,
+      "cobertura": []
+    },
+    {
+      "id": "59bea34602a2",
+      "titulo": "Exoskeletons lighten the load on muscles during standing and sitting, review finds",
+      "url": "https://techxplore.com/news/2026-12-exoskeletons-muscles.html",
+      "resumo": "Wearable exoskeletons are helping older people and people with physical challenges stand and sit with less muscular effort, but there is room for improvement, according to a systematic review published in the Journal of Bionic Engineering. Dr. Rong Situ, senior lecturer in mechanical engineering at James Cook University, and Ph.D. student Mimi Li co-authored the paper in collaboration with Dr. Shou-Han Zhou at Cardiff University and professor Xupeng Wang at Xi'an University of Technology in China.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-01T15:40:01+00:00",
+      "coletado_em": "2026-12-01T17:18:23.303435+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/exoskeletons-make-a-st.jpg",
+      "score": 3.878,
+      "cobertura": []
+    },
+    {
+      "id": "3d101f12225c",
+      "titulo": "How Generative Bionics built a humanoid robot in six months",
+      "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+      "resumo": "Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed. The post How Generative Bionics built a humanoid robot in six months appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-01T05:34:29+00:00",
+      "coletado_em": "2026-12-01T17:18:23.303231+00:00",
+      "imagem_feed": null,
+      "score": 3.862,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "437fcd49e840",
+      "titulo": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene. By Robert Krzaczyński",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-01T19:50:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.144890+00:00",
+      "imagem_feed": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+      "score": 4.754,
+      "cobertura": []
+    },
+    {
+      "id": "5b2b9a6b79d5",
+      "titulo": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+      "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizational, team, and individual layers - automating painful bottlenecks like oversized RFEs while using custom eval harnesses, sandboxing, and human-in/on-the-loop controls to ensure speed never compromises software quality. By Catherine Weeks",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-01T11:00:00+00:00",
+      "coletado_em": "2026-12-01T17:18:23.303898+00:00",
+      "imagem_feed": "https://res.infoq.com/presentations/red-hat-agentic-ai-sdlc/en/mediumimage/catherine-weeks-medium-1793801383702.jpg",
+      "score": 4.332,
+      "cobertura": []
+    },
+    {
+      "id": "8f656c8dcf82",
+      "titulo": "Security updates for Tuesday",
+      "url": "https://lwn.net/Articles/1110805/",
+      "resumo": "Security updates have been issued by AlmaLinux (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), Debian (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), Fedora (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), Mageia (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), Oracle (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), Red Hat (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), SUSE (bson-devel, bubblewrap, flatpak, eog, java-11-openj9, java-17-openj9, java-21-openj9, java-25-openj9, krb5, krb5-mini, libevent, libinih-devel-63, libQt6HttpServer6, libtirpc, libyang, podman, proftpd, python3-libmount, util-linux, util-linux-systemd, python313-autobahn, python313-tornado6, spice, unbound, util-linux, and xwayland), and Ubuntu (activemq, aom, apache-log4j2, awstats, ca-certificates, cadd",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-01T13:29:04+00:00",
+      "coletado_em": "2026-12-01T17:18:23.304678+00:00",
+      "imagem_feed": null,
+      "score": 4.28,
+      "cobertura": []
+    },
+    {
+      "id": "9c935575e338",
+      "titulo": "[$] DNF4 and modularity slated to go away in Fedora 46",
+      "url": "https://lwn.net/Articles/1108358/",
+      "resumo": "The Fedora Project switched to DNF5 , a C++ rewrite of the DNF package manager , with the Fedora 41 release in October 2024. However, remnants of the legacy DNF4 stack remain in the distribution as well as throughout the tooling used to build and release Fedora Linux. This will require more planning and porting work before the DNF4 components are removed for good. After a few weeks of deliberation and discussion, the Fedora Engineering Steering Committee (FESCo) has given the green light to move forward with a change proposal to finally remove the legacy DNF4 software stack as well as the support for the modularity initiative that allowed multiple components with different lifecycles.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-11-30T16:25:11+00:00",
+      "coletado_em": "2026-12-01T17:18:23.304678+00:00",
+      "imagem_feed": null,
+      "score": 4.266,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "6926165325a9",
+      "titulo": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB",
+      "url": "https://canaltech.com.br/hardware/placas-de-video-da-gigabyte-estao-travando-por-causa-das-luzes-rgb/",
+      "resumo": "Placas de vídeo da Gigabyte estão travando por causa das luzes RGB Quando pensamos em stuttering em jogos de PC, logo culpamos o hardware: falta memória RAM ou de vídeo, ou a CPU não dá conta. Acontece que, às vezes, aplicativos podem ser os culpados. Criadores de conteúdo chineses descobriram que o software de controle de LED RGB da Gigabyte causa quedas de desempenho quando envia um comando para a iluminação da placa de vídeo . A investigação começou quando um espectador do canal chinês 51972, na plataforma Bilibili, relatou engasgos recorrentes em uma máquina equipada com o processador AMD Ryzen 7 9800X3D e uma placa de vídeo GeForce da Gigabyte. A suspeita inicial recaiu sobre uma falha ligada à arquitetura 3D V-Cache da AMD , fenômeno apelidado pela comunidade local de \"AMDip\". No entanto, ao clonar o armazenamento do usuário e testar um hardware idêntico, os pesquisadores notaram que os picos de latência no tempo de quadro ocorriam em sincronia exata com as mudanças de animação dos LEDs e da tela integrada da GPU . A raiz do gargalo estava em um conflito entre o aplicativo Gigabyte Control Center (GCC) e o driver NVIDIA GeForce Game Ready 595.71. Essa atualização da NVIDIA al",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "astrofisica",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-01T18:08:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/cFAy03FDPnWCS7BJyscHIWtNjwU=/1200x675/smart/filters:format(webp):quality(85)/594964b2-021a-407c-934c-a3652bf37619.jpg",
+      "score": 5.055,
+      "cobertura": []
+    },
+    {
+      "id": "4e81222a6f43",
+      "titulo": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
+      "resumo": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-01T14:21:10+00:00",
+      "coletado_em": "2026-12-01T17:18:23.305714+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/aeWAFazJe7NCRAH65jXmS-1920-80.png",
+      "score": 4.968,
+      "cobertura": []
+    },
+    {
+      "id": "d400853b9e0f",
+      "titulo": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
+      "resumo": "MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-01T21:30:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.146317+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/size33Bmz4PFXWqKJLMotZ-1920-80.jpg",
+      "score": 4.86,
+      "cobertura": []
+    },
+    {
+      "id": "99f59f515656",
+      "titulo": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+      "resumo": "AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-01T21:00:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.146317+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/NbGrC7nZRvpnKVZESCJkEW-1920-80.jpg",
+      "score": 4.827,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "e538e338de57",
+      "titulo": "Hubble Spots Sea of Stars",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "resumo": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+      "fonte": "NASA",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-01T16:13:32+00:00",
+      "coletado_em": "2026-12-01T17:18:23.306492+00:00",
+      "imagem_feed": null,
+      "score": 5.355,
+      "cobertura": []
+    },
+    {
+      "id": "343512af732d",
+      "titulo": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+      "resumo": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-02T05:05:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.148117+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
+      "score": 5.198,
+      "cobertura": []
+    },
+    {
+      "id": "ebcb8e59f4b8",
+      "titulo": "Exoplanet hazes may fuel prebiotic chemistry",
+      "url": "https://phys.org/news/2026-12-exoplanet-hazes-fuel-prebiotic-chemistry.html",
+      "resumo": "Insights into exoplanet habitability have grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was that habitable exoplanets are Earth-sized and orbit in the habitable zones of their stars, as Earth does, planets and moons in our solar system, along with thousands of confirmed exoplanets, have challenged that notion. An exoplanet's atmosphere is one factor in its habitability, and observational advances have enabled scientists to learn about atmospheric composition and what it might mean for habitability. But how can an exoplanet's atmospheric haze influence its habitability?",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-01T23:40:01+00:00",
+      "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/exoplanet-hazes-may-fu.jpg",
+      "score": 4.865,
+      "cobertura": []
+    },
+    {
+      "id": "3a3fc3215402",
+      "titulo": "Simulated skies and real telescope data help AI pick out distant quasars",
+      "url": "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html",
+      "resumo": "In many astronomical images, stars, distant galaxies and quasars (bright cores of galaxies) appear as points of light that are hard to tell apart by appearance alone. To identify them, researchers analyze how the radiation they receive is distributed across different wavelengths. This work requires specialized observations and analyses, which can take too long given the huge volume of data produced by new sky surveys.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-01T23:00:02+00:00",
+      "coletado_em": "2026-12-02T06:55:51.147167+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2023/galaxy.jpg",
+      "score": 4.815,
+      "cobertura": []
+    }
+  ],
+  "quantica": [
+    {
+      "id": "3fce7689173c",
+      "titulo": "Wireless communications technique improves quantum error correction in simulations",
+      "url": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+      "resumo": "The qubits that process information in a quantum computer are so fragile and sensitive to noise that scientists must rapidly correct errors before they accumulate and derail a calculation.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-01T19:40:07+00:00",
+      "coletado_em": "2026-12-02T06:55:51.149022+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-quantum.jpg",
+      "score": 6.594,
+      "cobertura": [
+        "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
+      ]
+    },
+    {
+      "id": "ed6288a7d5e5",
+      "titulo": "New study improves error correction in quantum systems",
+      "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+      "resumo": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-01T05:00:00+00:00",
+      "coletado_em": "2026-12-01T17:18:23.309214+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-QuantumCodes-01-press.jpg?itok=GI-A7wLW",
+      "score": 5.747,
+      "cobertura": [
+        "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html"
+      ]
+    },
+    {
+      "id": "21800b75f3a4",
+      "titulo": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
+      "url": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
+      "resumo": "Insider Brief PRESS RELEASE — Infleqtion (NYSE: INFQ), a global leader in quantum computing powered by neutral atom technology, today announced it will install the first neutral atom quantum computer at the NVIDIA Accelerated Quantum Research Center (NVAQC). The companies will pair Infleqtion’s Sqale system with NVIDIA GPUs to advance quantum error correction (QEC) and […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-01T11:19:45+00:00",
+      "coletado_em": "2026-12-01T17:18:23.308344+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-19.png",
+      "score": 4.845,
+      "cobertura": []
+    },
+    {
+      "id": "2f5c47527ebb",
+      "titulo": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
+      "url": "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/",
+      "resumo": "Pesquisa encontrou método teoricamente mais eficiente contra criptografias ML-KEM e ML-DSA, mas ainda não seria aplicável na vida real. Anthropic encontra possível fraqueza em criptografia pós-quântica",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-01T18:49:50+00:00",
+      "coletado_em": "2026-12-02T06:55:51.166248+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/04/capa_tbr-criptografia-quantica.png",
+      "score": 4.744,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/01/seguranca/o-que-a-anthropic-realmente-descobriu-sobre-a-seguranca-da-criptografia-na-era-quantica/"
+      ]
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "102bed0b29ff",
+      "titulo": "Valve cancels Next Fest: AI just ruined one of the best things about Steam",
+      "url": "https://www.pcworld.com/article/3303150/valve-cancels-next-fest-ai-just-ruined-one-of-the-best-things-about-steam.html",
+      "resumo": "Generative AI is coming for one of the best things about PC gaming: discovering hidden gems. On Monday, Valve announced that it’s canceling February’s Steam Next Fest, the wonderful weeklong celebration of upcoming PC games that lets you play oodles of free demos. Valve’s game approval process simply can’t keep up with the volume of new games. You get three guesses why. A whopping 3,765 games launched on Steam this October, per SteamDB , nearly double the number released a year earlier. As Ars Technica reports , an unofficial analysis suggests nearly half of those games included AI-generated content of some sort. Valve didn’t explicitly point to AI in its announcement, but October’s Steam Next Fest featured over 7,000 demos. Good luck finding the next Balatro in there. Game discovery was already such a problem that former Steam Labs co-founder Ichiro Lambe launched an entire company dedicated to unearthing hidden Steam gems , as PCWorld’s Michael Crider explored in an interview with him. One of the genuinely exciting promises of generative AI is that it can help people who have brilliant ideas but limited technical skills create something wonderful. But making games easier to creat",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-01T16:19:54+00:00",
+      "coletado_em": "2026-12-01T17:18:23.309679+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/07/image_a29c97.png",
+      "score": 5.061,
+      "cobertura": [
+        "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format"
+      ]
+    },
+    {
+      "id": "3319f7886c1c",
+      "titulo": "Hackers spread malware through two free Windows programs",
+      "url": "https://www.pcworld.com/article/3303224/malware-is-being-spread-via-two-free-programmes-for-windows.html",
+      "resumo": "Security firm Ahnlab warned via Bleeping Computer that malware was distributed through tampered installers for two free Windows utilities: Q-Dir (an alternative to Windows Explorer) and DesktopOK (a desktop icon layout tool). The installers were distributed through the developer’s official website, SoftwareOK. Even users who updated a previously installed version of either program may have been affected. The programs appear to function normally, but in the background, a Trojan is installed that, among other things, lets hackers remotely control the computer, transfer files, take screenshots, and gather information about which security programs are installed. Malicious installation files have been detected for the following versions: Q-Dir: 12.83, 12.84, and 12.85 DesktopOK: 12.82 and 12.85 However, not all installers for these versions are affected. If you have recently installed or updated either program, scan your computer for malware. Uninstalling the programs is not enough to remove the Trojan. It remains unclear how long the tampered installation files have been in circulation.",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-01T17:17:22+00:00",
+      "coletado_em": "2026-12-01T17:18:23.309679+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3303224-0-28514900-1796145452-4_361b09.png",
+      "score": 4.61,
+      "cobertura": []
+    },
+    {
+      "id": "4e81222a6f43",
+      "titulo": "Grab an RTX 5070 gaming PC with 32GB DDR5 for $1,899.99 right now, saving $400",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-an-rtx-5070-gaming-pc-with-32gb-ddr5-for-usd1-899-99-right-now-saving-usd400-abs-pre-built-from-newegg-ships-with-a-20-core-intel-cpu-and-a-1tb-ssd",
+      "resumo": "Secure this 1440p and 4K capable gaming PC from Newegg's ABS brand for just $1,899.99. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5070, a 1TB SSD, and 32GB of DDR5 RAM.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-01T14:21:10+00:00",
+      "coletado_em": "2026-12-01T17:18:23.305714+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/aeWAFazJe7NCRAH65jXmS-1920-80.png",
+      "score": 4.468,
+      "cobertura": []
+    },
+    {
+      "id": "ec929b597656",
+      "titulo": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "resumo": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+      "fonte": "The Verge",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-01T22:15:33+00:00",
+      "coletado_em": "2026-12-02T06:55:51.157011+00:00",
+      "imagem_feed": null,
+      "score": 4.462,
+      "cobertura": [
+        "https://www.techspot.com/news/114771-google-finally-you-keep-search-history-without-using.html"
+      ]
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "2fddd2f17929",
+      "titulo": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "resumo": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break. Unlike traditional software whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while developers have built deterministic scaffolding around the models to keep agents on the straight and narrow, it remains far from fool-proof. To mitigate this, companies typically severely constrain agents’ actions or require a human to approve critical steps. This adds friction that can limit their usefulness and introduce “allow fatigue” in human overseers, says Cami Novelli-Killeen , director of product management for neurosymbolic AI at AWS. “Formal methods” offer a promising alternative. These techniques define mathematically what software should do and prove it complies. The challenge is that ",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-12-01T16:30:02+00:00",
+      "coletado_em": "2026-12-01T17:18:23.318383+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=980",
+      "score": 5.519,
+      "cobertura": []
+    },
+    {
+      "id": "0145d1ae0d5f",
+      "titulo": "Motorola confirma 21 celulares que vão receber a nova IA Qira; o seu está na lista?",
+      "url": "https://canaltech.com.br/apps/motorola-confirma-21-celulares-que-vao-receber-a-nova-ia-qira-o-seu-esta-na-lista/",
+      "resumo": "Motorola confirma 21 celulares que vão receber a nova IA Qira; o seu está na lista? A Motorola divulgou a lista de celulares compatíveis com a assistente de inteligência artificial Qira no Android 17. A ferramenta estreou no Motorola Signature 27 e agora chega a outros 20 aparelhos da marca em atualização. O recurso pode executar diversas ações de IA no celular como resumo diário com informações personalizadas, gravação e anotação inteligente de reuniões, criação de imagens e conversa por chat ou áudio. Além disso, o modo permite integrar dispositivos de Motorola e Lenovo , então uma descoberta do celular pode ser levada rapidamente para o PC. A Qira não substitui o Gemini : ambos os assistentes podem ser usados no sistema Android dos aparelhos das linhas Signature, Edge e Razr da Motorola. Quais celulares vão receber a IA Qira? A lista de aparelhos da Motorola inclui estes modelos: Motorola Signature 27 Motorola Signature Edge 70 Edge 70 Fusion Edge 70 Fusion+ Edge 70 Pro Edge 60 Edge 60 Neo Edge 60 Fusion Edge 60 Pro Edge 50 Neo Edge 50 Fusoin Edge 50 Pro Edge 50 Ultra Razr 70 Razr 70 Ultra Razr 60 Razr 60 Ultra Razr 50 Razr 50 Ultra Razr Fold Quais são os recursos da Qira? Confi",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-01T20:31:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.170358+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/R1MIS3n4-wm-d14_9q1TZ19iNFk=/1200x675/smart/filters:format(webp):quality(85)/4373ad2b-2fdd-4e51-9136-2ef5d8c5e7ba.jpg",
+      "score": 5.196,
+      "cobertura": []
+    },
+    {
+      "id": "7d21af12a8da",
+      "titulo": "O que a Anthropic realmente descobriu sobre a segurança da criptografia na era quântica",
+      "url": "https://olhardigital.com.br/2026/12/01/seguranca/o-que-a-anthropic-realmente-descobriu-sobre-a-seguranca-da-criptografia-na-era-quantica/",
+      "resumo": "Modelos de inteligência artificial encontraram novos caminhos teóricos para atacar sistemas de proteção de dados, mas os métodos ainda não podem ser aplicados na prática O post O que a Anthropic realmente descobriu sobre a segurança da criptografia na era quântica apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "hardware",
+        "quantica",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-01T22:01:21+00:00",
+      "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+      "imagem_feed": null,
+      "score": 5.146,
+      "cobertura": [
+        "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/"
+      ]
+    },
+    {
+      "id": "78add1e324d4",
+      "titulo": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "resumo": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-01T22:00:00+00:00",
+      "coletado_em": "2026-12-02T06:55:51.157397+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
+      "score": 4.994,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "b93b895dcd1f",
+      "titulo": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
+      "url": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
+      "resumo": "A team of researchers from Skoltech—a VEB.RF Group institution—and their colleagues from Lomonosov Moscow State University have proposed a way to keep track of the charge level of an operating vanadium flow battery, as well as its long-term health, by monitoring the changing color of the electrolyte solution. Vanadium flow batteries are massive energy storage devices used to supply backup power to data centers and other critical facilities in the event of a blackout, as well as to balance the energy grid by smoothing out the variable generation from solar and wind farms and the daily peaks in electricity consumption. The study is published in the Journal of Energy Storage.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-01T16:40:10+00:00",
+      "coletado_em": "2026-12-01T17:18:23.320280+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/-50-shades-of-vanadium-1.jpg",
+      "score": 4.928,
+      "cobertura": []
+    },
+    {
+      "id": "a8dc8c09795f",
+      "titulo": "Making cement in seconds just needs a really big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "resumo": "Approach can also recycle material from ground-up concrete.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-01T21:01:18+00:00",
+      "coletado_em": "2026-12-02T06:55:51.196242+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg",
+      "score": 4.478,
+      "cobertura": []
+    },
+    {
+      "id": "347957d050fc",
+      "titulo": "Printable solar film technology allows deployment on walls and lightweight roofs",
+      "url": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
+      "resumo": "Power Roll's lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets an efficiency record for its manufacturing method in research with the National Physical Laboratory (NPL), the University of Sheffield, Diamond Light Source and Durham University.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-01T16:00:12+00:00",
+      "coletado_em": "2026-12-01T17:18:23.320280+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-british-p.jpg",
+      "score": 4.394,
+      "cobertura": []
+    },
+    {
+      "id": "fa12b44388ee",
+      "titulo": "Nvidia apresenta servidor de IA para satélites da SpaceX",
+      "url": "https://tecnoblog.net/noticias/nvidia-apresenta-servidor-de-ia-para-satelites-da-spacex/",
+      "resumo": "O Kyber Galaxy foi projetado para operar em órbita baixa, com energia solar e radiadores retráteis. O primeiro lançamento está previsto para 2027. Nvidia apresenta servidor de IA para satélites da SpaceX",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "astrofisica",
+        "energia_materiais",
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-01T16:27:29+00:00",
+      "coletado_em": "2026-12-01T17:18:23.327667+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/12/nvidia-space-computing.jpg",
+      "score": 4.117,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "b5f96acd9d18",
+      "titulo": "Ataque hacker à Estapar compromete dados de cartões e documentos de clientes",
+      "url": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-a-estapar-compromete-dados-de-cartoes-e-documentos-de-clientes/",
+      "resumo": "Empresa confirmou o acesso não autorizado e recomendou que consumidores com cartões ainda válidos solicitem o cancelamento e a emissão de novos O post Ataque hacker à Estapar compromete dados de cartões e documentos de clientes apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T01:37:07+00:00",
+      "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+      "imagem_feed": null,
+      "score": 3.922,
+      "cobertura": []
+    },
+    {
+      "id": "2ee37cdf28ba",
+      "titulo": "Ataque hacker com IA atinge governo do Canadá e expõe milhares de informações",
+      "url": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-com-ia-atinge-governo-do-canada-e-expoe-milhares-de-informacoes/",
+      "resumo": "Invasão comprometeu pelo menos 125 mil arquivos com informações militares e comerciais, segundo autoridades canadenses O post Ataque hacker com IA atinge governo do Canadá e expõe milhares de informações apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T01:19:29+00:00",
+      "coletado_em": "2026-12-02T06:55:51.164385+00:00",
+      "imagem_feed": null,
+      "score": 3.897,
+      "cobertura": []
+    },
+    {
+      "id": "0f2007fe101e",
+      "titulo": "November was the first-ever month to breach 2°C warming benchmark",
+      "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "The global average surface temperature for November has smashed records thanks to the combined effects of greenhouse gases and El Niño, reaching 2°C above pre-industrial levels for the first time",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "ciberseguranca",
+        "medicina"
+      ],
+      "publicado": "2026-12-01T06:00:00+00:00",
+      "coletado_em": "2026-12-01T17:18:23.359104+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322553248.jpg",
+      "score": 3.824,
+      "cobertura": []
+    },
+    {
+      "id": "a4138886700b",
+      "titulo": "Vazamento revela nomes dos futuros chips AMD Ryzen para notebooks",
+      "url": "https://canaltech.com.br/hardware/vazamento-revela-nomes-dos-futuros-chips-amd-ryzen-para-notebooks/",
+      "resumo": "Vazamento revela nomes dos futuros chips AMD Ryzen para notebooks A AMD já lançou a nova arquitetura Zen 6 de processadores, mas somente para modelos EPYC para data centers até o momento. Nada sobre os Ryzen de desktop foi dito até agora, mas novos rumores apontam para a nova geração de CPUs mobile com essa nova tecnologia. Os Ryzen AI 500 podem ganhar uma variante chamada de Ryzen AIR, baseada em Medusa Point . Segundo o leaker HXL, a nova geração receberá os Ryzen AIR 9 575 e Ryzen AIR 7 555 , mas eles devem focar em baixo consumo e ser voltados para ultrabooks e modelos finos e leves em geral. A série Medusa Point deve ter as variantes comuns Ryzen AI 500 , entregando mais desempenho, mas nenhum detalhe foi revelado até agora. Inicialmente, a grafia \"AIR\" chegou a levantar suspeitas na comunidade de que pudesse se tratar apenas de um erro de digitação envolvendo o símbolo de marca registrada (®) ao lado do nome Ryzen AI. No entanto, o próprio leaker esclareceu a questão: enquanto a linha Ryzen AI convencional corresponde aos projetos padrão MDS (Medusa Point), a nova família Ryzen AIR identifica diretamente as variantes MDS1 LP e MDS2 LP, sendo a sigla LP uma provável referência",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "ciberseguranca",
+        "computadores_pessoais",
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-01T13:03:00+00:00",
+      "coletado_em": "2026-12-01T17:18:23.332678+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/x7018MBoARu9HR62va5bWbBTIZY=/1200x675/smart/filters:format(webp):quality(85)/efe303cb-157d-4e13-a910-918e0eff3881.jpg",
+      "score": 3.312,
+      "cobertura": []
+    }
+  ]
+}
