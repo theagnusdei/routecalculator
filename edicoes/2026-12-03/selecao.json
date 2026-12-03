@@ -1,0 +1,776 @@
+{
+  "medicina": [
+    {
+      "id": "9ccfea0d16b1",
+      "titulo": "Q&A: What losing measles elimination status means",
+      "url": "https://medicalxpress.com/news/2026-12-qa-measles-status.html",
+      "resumo": "In Nov. 2026, the United States lost its measles elimination status, which it had held since 2000, meaning the country is once again experiencing sustained local transmission of a disease that public health officials had largely kept contained for decades. Erin Carlson, a clinical professor and infectious disease expert at The University of Texas at Arlington's College of Nursing and Health Innovation, explains what the loss of that status means and how the country can regain it.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-03T03:40:04+00:00",
+      "coletado_em": "2026-12-03T11:36:45.414312+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2021/child-vaccination.jpg",
+      "score": 6.314,
+      "cobertura": [
+        "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss"
+      ]
+    },
+    {
+      "id": "246190795d17",
+      "titulo": "Heart stents may not prevent heart attacks or help patients live longer",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+      "resumo": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benefits of stents for patients with stable coronary artery disease.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-03T03:57:17+00:00",
+      "coletado_em": "2026-12-03T11:36:45.413783+00:00",
+      "imagem_feed": null,
+      "score": 5.685,
+      "cobertura": []
+    },
+    {
+      "id": "ce42c97b83b1",
+      "titulo": "Opinion: Medical schools must build climate change into the curriculum",
+      "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+      "resumo": "“Medical education needs standardized competencies on climate and health, backed by accrediting bodies,” write a medical student and a professor.",
+      "fonte": "STAT News",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-03T09:30:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.415053+00:00",
+      "imagem_feed": "https://www.statnews.com/wp-content/uploads/2026/12/AP26301487577013-1024x576.jpg",
+      "score": 5.62,
+      "cobertura": []
+    },
+    {
+      "id": "3d1238c18443",
+      "titulo": "A precision T-cell therapy stalls treatment-resistant cancers in clinical trial",
+      "url": "https://www.nih.gov/news-events/news-releases/precision-t-cell-therapy-stalls-treatment-resistant-cancers-clinical-trial",
+      "resumo": "Experimental drug invika halts progression of refractory tumors by selectively stimulating tumor-fighting T cells.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-02T22:39:38.727148+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "3ff2c09b7360",
+      "titulo": "What makes human skin 'human': An epigenetic brake may explain species differences",
+      "url": "https://phys.org/news/2026-12-human-skin-epigenetic-species-differences.html",
+      "resumo": "Researchers at the University of California San Diego School of Medicine have found a molecular \"brake\" that sets limits on skin growth and keeps inflammation in check. The protein, called KDM1A/LSD1, is an epigenetic regulator, a type of protein that controls how genes are activated without changing the underlying DNA sequence.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-02T20:40:01+00:00",
+      "coletado_em": "2026-12-02T22:39:38.730211+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/research-alert-what-ma.jpg",
+      "score": 5.394,
+      "cobertura": []
+    },
+    {
+      "id": "db5ff6428da7",
+      "titulo": "Towards large-scale genome editing",
+      "url": "https://www.nature.com/articles/s41586-026-11306-9",
+      "resumo": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11306-9 Advances in genome editing are enabling kilobase-scale DNA insertion, deletion, replacement and reconstruction without double-strand breaks, expanding mutation-agnostic therapies, structural gene restoration and virus-independent cell engineering.",
+      "fonte": "Nature",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-02T00:00:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.731316+00:00",
+      "imagem_feed": null,
+      "score": 5.256,
+      "cobertura": []
+    },
+    {
+      "id": "354b68a2f47a",
+      "titulo": "An Asian bat has reached Austria: Could DNA reveal whether it's already in Germany?",
+      "url": "https://phys.org/news/2026-12-asian-austria-dna-reveal-germany.html",
+      "resumo": "Eurasia's biodiversity is characterized by a long history of evolution across geographically separate regions. Many animal and plant species have evolved independently of one another in Europe and East Asia. If their ranges change—for example, due to climate change or human interference with nature—species that were previously separated may come into contact with one another again. The consequences of such encounters are varied: Species may compete with one another, displace one another or interbreed. This can also alter evolutionary trends and the composition of local communities.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-03T00:20:06+00:00",
+      "coletado_em": "2026-12-03T11:36:45.415753+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/already-in-germany-or.jpg",
+      "score": 5.093,
+      "cobertura": []
+    },
+    {
+      "id": "614a8d687572",
+      "titulo": "We’ve long sought a way to control genes. We may have finally found it",
+      "url": "https://www.newscientist.com/article/2601671-weve-long-sought-a-way-to-control-genes-we-may-have-finally-found-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "A new way of using CRISPR could allow us to turn genes on and off, rather than simply deleting them – with big implications for treating diseases and understanding biology",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "medicina",
+        "biologia"
+      ],
+      "publicado": "2026-12-02T18:00:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.787212+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322532080.jpg",
+      "score": 5.073,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "6f00b8af082f",
+      "titulo": "Chemical cocktail grows stronger living muscles for robots",
+      "url": "https://techxplore.com/news/2026-12-chemical-cocktail-stronger-muscles-robots.html",
+      "resumo": "A neat new muscle-building cocktail gives biohybrid robots a boost, making them stronger than before. Researchers at the University of Tokyo mixed up a variety of chemical concoctions based on ingredients known to improve cell growth in the lab. The result is a cocktail they've called NODA (Neural-medium Optimized Differentiation Additives), which creates more mature and stronger muscle tissues from immortal muscle cells (a type of lab-made cell that can reproduce indefinitely). By stacking these strands of muscle tissue in an actuator, they created a biohybrid robot capable of lifting a coin weighing 5 grams (0.18 ounces).",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-02T21:00:08+00:00",
+      "coletado_em": "2026-12-02T22:39:38.733133+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/muscle-boosting-mixolo.jpg",
+      "score": 4.41,
+      "cobertura": []
+    },
+    {
+      "id": "95d1a8ba2f5e",
+      "titulo": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+      "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+      "resumo": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-02T22:37:42+00:00",
+      "coletado_em": "2026-12-03T11:36:45.417353+00:00",
+      "imagem_feed": null,
+      "score": 4.345,
+      "cobertura": []
+    },
+    {
+      "id": "63705e993542",
+      "titulo": "Trained on a million virtual robots, an AI can control real arms it has never seen",
+      "url": "https://techxplore.com/news/2026-12-million-virtual-robots-ai-real.html",
+      "resumo": "Many robots developed over the past decades have manipulators that allow them to pick up objects, open containers or move items between different locations. A robot's movements are planned by controllers, systems that essentially act as a brain, processing data collected by sensors, calculating possible paths and sending commands that allow the robot to execute desired actions.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-02T14:47:55+00:00",
+      "coletado_em": "2026-12-02T22:39:38.733133+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/trained-on-a-million-v.jpg",
+      "score": 4.151,
+      "cobertura": []
+    },
+    {
+      "id": "b65bade5e089",
+      "titulo": "Top 10 robotics stories of November 2026",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "resumo": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-01T19:59:21+00:00",
+      "coletado_em": "2026-12-02T22:39:38.732939+00:00",
+      "imagem_feed": null,
+      "score": 4.103,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "37a0e720fff7",
+      "titulo": "[$] LWN.net Weekly Edition for December 3, 2026",
+      "url": "https://lwn.net/Articles/1108400/",
+      "resumo": "Inside this week's LWN.net Weekly Edition: Front : Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed. Briefs : PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-03T00:07:35+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418191+00:00",
+      "imagem_feed": null,
+      "score": 5.58,
+      "cobertura": [
+        "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+      ]
+    },
+    {
+      "id": "c44015d6dbe0",
+      "titulo": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+      "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor preflight command, and MCP test execution. It includes several breaking changes. By Daniel Curtis",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-02T15:59:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.733593+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg",
+      "score": 4.844,
+      "cobertura": []
+    },
+    {
+      "id": "ccf2a140cba9",
+      "titulo": "Tiny Hat puts old PCs back in the game",
+      "url": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940",
+      "resumo": "Lightweight Arch-based distro bundles retro emulators alongside tools for making your own diversions",
+      "fonte": "The Register",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-03T11:07:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418023+00:00",
+      "imagem_feed": "https://image.theregister.com/?imageId=5313947&width=800",
+      "score": 4.494,
+      "cobertura": []
+    },
+    {
+      "id": "ee102d346c55",
+      "titulo": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
+      "url": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matching outcome) - not a single pass rate. In Q4 2026, all six AI systems met or beat Playwright on reliability, but none achieved perfect perception, and intent was weakest for every tool. False Heals need separate reporting. By Amanul Chowdhury",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-03T09:00:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.417733+00:00",
+      "imagem_feed": "https://res.infoq.com/articles/scoring-ai-test-automation/en/headerimage/scoring-ai-test-automation-header-1796049719828.jpg",
+      "score": 4.42,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "93ff39ac6bf4",
+      "titulo": "Intel confirma CPUs Core Ultra Series 4 e prepara estreia dos chips Nova Lake",
+      "url": "https://canaltech.com.br/hardware/intel-confirma-cpus-core-ultra-series-4-e-prepara-estreia-dos-chips-nova-lake/",
+      "resumo": "Intel confirma CPUs Core Ultra Series 4 e prepara estreia dos chips Nova Lake A atual geração de processadores da Intel para desktop, os Core Ultra 200, será substituída em breve. Existem inúmeros rumores detalhando a próxima geração Nova Lake e agora o Time Azul confirmou que os \"Core Ultra Series 4 chegam em breve\" em uma postagem no X . As novas CPUs serão lançadas na CES 2027, que falta cerca de um mês para acontecer. O anúncio coincidiu com a divulgação de uma prévia da placa-mãe MSI MAG Z990 TOMAHAWK WIFI7, que oficializou o nome da nova família ao lado do inédito socket LGA-1954 , já confirmado como compatível com os coolers atuais da plataforma LGA-1700 e 1851 . Como a geração Panther Lake (Core Ultra Series 3) ficou restrita aos notebooks, os novos chips Nova Lake assumem diretamente a sucessão dos modelos Arrow Lake nos PCs de mesa. A Intel já agendou sua conferência principal na CES 2027 para 5 de janeiro , quando a arquitetura deve ser oficialmente apresentada ao público. Além disso, a indústria de rumores aponta ainda que a empresa prepara um evento dedicado exclusivamente aos desktops em Berlim entre os dias 22 e 25 de fevereiro de 2027, indicando quando os processado",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-02T14:16:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.762313+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/KPz-C7VpvuLhwfXM04A1CtG9Hoc=/1200x675/smart/filters:format(webp):quality(85)/4b8a087d-abb6-4d0b-894b-9a91710350e0.jpg",
+      "score": 6.183,
+      "cobertura": [
+        "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+        "https://www.techspot.com/news/114789-intel-confirms-core-ultra-series-4-nova-lake.html"
+      ]
+    },
+    {
+      "id": "f1f35b28a9c0",
+      "titulo": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "resumo": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T11:30:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418482+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/TuUrJ7mPPTzDMN7HfGCwiA-1920-80.jpg",
+      "score": 5.687,
+      "cobertura": [
+        "https://www.techspot.com/news/114801-epic-brings-fortnite-linux-revamped-anti-cheat-but.html"
+      ]
+    },
+    {
+      "id": "62d19472651c",
+      "titulo": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+      "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+      "resumo": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T10:30:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418482+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/tNgh3rQY7TUdYQ5NUrYEHk-1920-80.jpg",
+      "score": 5.576,
+      "cobertura": []
+    },
+    {
+      "id": "a65f89d4475c",
+      "titulo": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+      "resumo": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\"",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-01T18:38:18+00:00",
+      "coletado_em": "2026-12-02T22:39:38.735295+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/wAeeAwvMatDXEYWHPqobid-1920-80.png",
+      "score": 5.388,
+      "cobertura": [
+        "https://canaltech.com.br/hardware/intel-confirma-cpus-core-ultra-series-4-e-prepara-estreia-dos-chips-nova-lake/",
+        "https://www.techspot.com/news/114789-intel-confirms-core-ultra-series-4-nova-lake.html"
+      ]
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "a2222a2215f7",
+      "titulo": "Gaia catalog adds stars, exoplanets and black holes",
+      "url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
+      "resumo": "Launched in 2013 by the European Space Agency (ESA), the Gaia space telescope has observed more than 2 billion sources of light to create a three-dimensional map of the Milky Way. The data collected are processed, analyzed and classified by the mission's six research centers, including the University of Geneva (UNIGE). The consortium is publishing its fourth data release today, providing an unprecedented wealth of information about our galaxy. Available online, this vast dataset will pave the way for numerous scientific discoveries.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-02T16:20:01+00:00",
+      "coletado_em": "2026-12-02T22:39:38.736301+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-catalogue-adds-st.jpg",
+      "score": 6.207,
+      "cobertura": [
+        "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star"
+      ]
+    },
+    {
+      "id": "41fd2f62c72c",
+      "titulo": "Gaia has now spotted 26 hidden black holes by tracking stars",
+      "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+      "resumo": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts, adding to earlier finds.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-02T09:00:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.788556+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120126_MB_GAIA_main.jpg?w=800",
+      "score": 5.43,
+      "cobertura": [
+        "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
+      ]
+    },
+    {
+      "id": "5f65ed99c2c1",
+      "titulo": "APOD: 2026 December 3 – The Dragon’s Egg",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+      "resumo": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]",
+      "fonte": "NASA",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-03T05:05:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418780+00:00",
+      "imagem_feed": null,
+      "score": 5.372,
+      "cobertura": [
+        "https://lwn.net/Articles/1108400/"
+      ]
+    },
+    {
+      "id": "fc025bb5857b",
+      "titulo": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "resumo": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-03T09:34:08+00:00",
+      "coletado_em": "2026-12-03T11:36:45.419294+00:00",
+      "imagem_feed": null,
+      "score": 5.177,
+      "cobertura": []
+    }
+  ],
+  "quantica": [
+    {
+      "id": "c60cffde7482",
+      "titulo": "What is post-quantum cryptography and why does it matter?",
+      "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software",
+        "quantica",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-03T11:06:56+00:00",
+      "coletado_em": "2026-12-03T11:36:45.446579+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322903218.jpg",
+      "score": 6.293,
+      "cobertura": [
+        "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      ]
+    },
+    {
+      "id": "c2da2e307dfe",
+      "titulo": "Equal1 Appoints Kelyn Brannon as Chief Financial Officer",
+      "url": "https://thequantuminsider.com/2026/12/03/equal1-appoints-kelyn-brannon-chief-financial-officer/",
+      "resumo": "Insider Brief PRESS RELEASE — Equal1 has announced the appointment of Silicon Valley finance veteran Kelyn Brannon as Chief Financial Officer, bringing on board an executive who has helped take three technology companies public. Her appointment comes as Equal1 strengthens its leadership team to support the global commercialisation of RacQ, its rack-mounted quantum computer. Kelyn […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-03T11:02:27+00:00",
+      "coletado_em": "2026-12-03T11:36:45.419933+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_15-59.png",
+      "score": 5.635,
+      "cobertura": []
+    },
+    {
+      "id": "10be86cc9c52",
+      "titulo": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
+      "url": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
+      "resumo": "Insider Brief PRESS RELEASE — Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing and commercializing quantum technologies, has signed a Memorandum of Understanding (MoU) with Merqury Cybersecurity Limited, a Malta-based technology company specialising in quantum cybersecurity, cryptographic key management, and network control and monitoring. The partnership will focus on integrating Creotech Quantum’s quantum key […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-03T11:13:38+00:00",
+      "coletado_em": "2026-12-03T11:36:45.419933+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_16-12.png",
+      "score": 5.156,
+      "cobertura": []
+    },
+    {
+      "id": "697b2671264d",
+      "titulo": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+      "url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+      "resumo": "Insider Brief PRESS RELEASE — DevCo Partners (“DevCo”) has successfully raised €1.1 billion in a new fund structured as a single-asset continuation vehicle to support the next phase of growth for Bluefors, the global leader in ultra-low temperature cooling systems for quantum computing and advanced scientific research. Through the new fund, DevCo further strengthens its […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-03T10:51:51+00:00",
+      "coletado_em": "2026-12-03T11:36:45.419933+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/DevCo-and-Bluefors-Cryogenic-Partnership-1.png",
+      "score": 5.115,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "f1f35b28a9c0",
+      "titulo": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "resumo": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T11:30:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418482+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/TuUrJ7mPPTzDMN7HfGCwiA-1920-80.jpg",
+      "score": 5.687,
+      "cobertura": [
+        "https://www.techspot.com/news/114801-epic-brings-fortnite-linux-revamped-anti-cheat-but.html"
+      ]
+    },
+    {
+      "id": "70997f25c2fc",
+      "titulo": "DirectStorage 1.4 brings Zstd compression and up to 50% smaller textures to PC games",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+      "resumo": "Microsoft’s DirectStorage 1.4 and GACL 1.2 bring Zstd compression and texture conditioning for smaller Windows game assets.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T10:00:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418482+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/2BFzeyA9q4pv4v9D4xPFmZ-1920-80.jpg",
+      "score": 5.522,
+      "cobertura": []
+    },
+    {
+      "id": "48c2ea5886d5",
+      "titulo": "After Iran threatens to attack US data centers abroad, Americans suggest targeting their local facilities instead",
+      "url": "https://www.techspot.com/news/114806-after-iran-threatens-attack-us-data-centers-abroad.html",
+      "resumo": "The head of Iran's Supreme National Security Council, Mohsen Rezaei, told CNN that Iran has identified a list of American economic targets in the region that it would attack if conflict with the United States erupts again. He specifically mentioned AI data centers as a possible target. Rezaei claims this... Read Entire Article",
+      "fonte": "TechSpot",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-03T10:16:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.423359+00:00",
+      "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-03-ts3_thumbs-5e0.jpg",
+      "score": 5.25,
+      "cobertura": [
+        "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+      ]
+    },
+    {
+      "id": "9be3be924254",
+      "titulo": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+      "resumo": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T10:54:09+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418482+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/9B3425Eqf34eo34UkHiRsH-1920-80.png",
+      "score": 5.12,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "240c95a2e90f",
+      "titulo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+      "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+      "resumo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil . O agente de inteligência artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar planilhas e elaborar relatórios, mesmo quando o aplicativo está fechado. O recurso chegou ao Brasil em julho deste ano, ainda com o nome Gemini Spark, e estava restrito aos assinantes dos planos Google AI Pro e Ultra. Em 17 de novembro, o Google começou a disponibilizar o agente gratuitamente em seis países, incluindo os Estados Unidos e o Japão. A expansão anunciada nesta quarta-feira contempla os usuários brasileiros. Como funciona o Tasks do Gemini? O Tasks utiliza uma máquina virtual na nuvem do Google para executar atividades que envolvem diversas etapas e a utilização de diferentes aplicativos. A ferramenta possui integração com Gmail, Google Agenda, Docs, Sheets e Drive , o que permite ao agente consultar informações e modificar arquivos mediante as permissões concedidas pelo usuário. É possível atribuir tarefas pontuais ou configurar atividades recorrentes. O usuário também pode env",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-02T21:01:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.762313+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/K7MGesuTuho3vxUmAk3Q31s9fsM=/1200x675/smart/filters:format(webp):quality(85)/bdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg",
+      "score": 5.961,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/google-libera-funcao-tarefas-do-gemini-de-graca-no-brasil/"
+      ]
+    },
+    {
+      "id": "689567ea43ad",
+      "titulo": "The 10 best science documentaries of the year – including a mind-bending take on reality",
+      "url": "https://www.newscientist.com/article/2601618-the-10-best-science-documentaries-of-the-year-including-a-mind-bending-take-on-reality/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "From Hannah Fry on AI to David Attenborough on our Blue Planet, Bethan Ackerley rounds up her favourite science documentaries of 2026. But which one made the top slot?",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-03T10:00:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.446579+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI304357371-1.jpg",
+      "score": 5.172,
+      "cobertura": []
+    },
+    {
+      "id": "2fddd2f17929",
+      "titulo": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "resumo": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break. Unlike traditional software, whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while developers have built deterministic scaffolding around the models to keep agents on the straight and narrow, it remains far from foolproof. To mitigate this, companies typically severely constrain agents’ actions or require a human to approve critical steps. This adds friction that can limit their usefulness and introduce “allow fatigue” in human overseers, says Cami Novelli-Killeen , director of product management for neurosymbolic AI at AWS. “Formal methods” offer a promising alternative. These techniques define mathematically what software should do and prove it complies. The challenge is ",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-12-01T16:30:02+00:00",
+      "coletado_em": "2026-12-02T22:39:38.739124+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=980",
+      "score": 4.816,
+      "cobertura": []
+    },
+    {
+      "id": "2ad3ebcebe87",
+      "titulo": "The Proof That Shook Mathematics",
+      "url": "https://spectrum.ieee.org/riemann-ai-proof",
+      "resumo": "On 20 November, Anthropic mathematician Levent Alpöge announced that he and Anthropic AI Claude had proven the Riemann hypothesis: one of the most important open problems in mathematics. What followed was a mad rush to post a competing entirely human-written proof, and a coffee- and compute-fueled effort from the community to verify or not the mathematics of both. Those 48 hours will go down as “one of the most dramatic events in the history of mathematics,” says Carnegie Mellon University’s Jeremy Avigad . The Riemann hypothesis is one of seven $1 million Millennium Prize Problems posed by the Clay Mathematics Institute at the beginning of the century that mathematicians had been stumped by for decades and even centuries. Only one is officially solved up to now, according to the institute, though OpenAI’s claim to have solved another—the Navier-Stokes existence and smoothness problem —this summer is still hotly debated. The Riemann hypothesis centers on prime numbers and whether there is any structure to where they turn up along the number line. A special function, known as the zeta function, can be written using only prime numbers. In 1859, German mathematician Bernhard Riemann s",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-02T16:00:01+00:00",
+      "coletado_em": "2026-12-02T22:39:38.747488+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/crystallized-abstract-spirals-depicting-the-polar-graph-of-the-riemann-zeta-function.jpg?id=68753538&width=980",
+      "score": 4.794,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "ca9487481671",
+      "titulo": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "resumo": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-03T03:23:42+00:00",
+      "coletado_em": "2026-12-03T11:36:45.425336+00:00",
+      "imagem_feed": null,
+      "score": 5.144,
+      "cobertura": []
+    },
+    {
+      "id": "5766a0e2ed99",
+      "titulo": "Vacuum treatment and high-speed grinding boost usable energy in an experimental lithium-sulfur battery",
+      "url": "https://techxplore.com/news/2026-12-vacuum-treatment-high-boost-usable.html",
+      "resumo": "Imagine an affordable electric car that can travel 600 miles (970 kilometers) on a single charge of its batteries, which charge quickly and do not rely on shaky supplies of critical minerals. That's the promise of solid-state lithium-sulfur batteries.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-03T10:10:01+00:00",
+      "coletado_em": "2026-12-03T11:36:45.425524+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-step-toward-cheaper.jpg",
+      "score": 4.89,
+      "cobertura": []
+    },
+    {
+      "id": "17faade84d4e",
+      "titulo": "Less nickel, more capacity: The surprising upside of a cheaper battery material",
+      "url": "https://techxplore.com/news/2026-12-nickel-capacity-upside-cheaper-battery.html",
+      "resumo": "The battery is the single biggest reason electric vehicles (EVs) are expensive. Now, researchers have found a way to store more energy in a battery while using less nickel, a costly metal. The trick is to push the material to just short of its limit. Just as people last longer when they don't overexert themselves, a cheaper material matched the performance of a pricier one once it was kept within the range where it does not break down.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-02T21:40:08+00:00",
+      "coletado_em": "2026-12-02T22:39:38.749811+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/less-nickel-more-capac.jpg",
+      "score": 4.444,
+      "cobertura": []
+    },
+    {
+      "id": "6129c5d01954",
+      "titulo": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "resumo": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-03T10:12:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.425336+00:00",
+      "imagem_feed": null,
+      "score": 4.243,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "a25d6de66725",
+      "titulo": "Malware para Android transmite a tela do celular sem que a vítima perceba",
+      "url": "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
+      "resumo": "Chamado TZRat, programa imita o Chrome e pode roubar senhas e dados financeiros. Malware para Android transmite a tela do celular sem que a vítima perceba",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T18:22:42+00:00",
+      "coletado_em": "2026-12-02T22:39:38.756374+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2025/06/tbr-trojan.png",
+      "score": 5.489,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/02/seguranca/malware-para-android-transmite-a-tela-do-celular-sem-a-vitima-saber/",
+        "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/"
+      ]
+    },
+    {
+      "id": "798ad0c205d0",
+      "titulo": "Malware para Android transmite a tela do celular sem a vítima saber",
+      "url": "https://olhardigital.com.br/2026/12/02/seguranca/malware-para-android-transmite-a-tela-do-celular-sem-a-vitima-saber/",
+      "resumo": "Batizada de TZRat, a ameaça também permite controlar o dispositivo remotamente, registrar teclas digitadas e acessar informações pessoais O post Malware para Android transmite a tela do celular sem a vítima saber apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T20:15:30+00:00",
+      "coletado_em": "2026-12-02T22:39:38.754480+00:00",
+      "imagem_feed": null,
+      "score": 5.274,
+      "cobertura": [
+        "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
+        "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/"
+      ]
+    },
+    {
+      "id": "df6df0d28ae6",
+      "titulo": "Novo vírus para Android transmite a tela do celular ao vivo sem o usuário saber",
+      "url": "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/",
+      "resumo": "Novo vírus para Android transmite a tela do celular ao vivo sem o usuário saber Pesquisadores da empresa de cibersegurança ESET divulgaram, nesta terça-feira (1º), a descoberta de um novo malware para Android capaz de transmitir a tela do celular em tempo real sem o consentimento do usuário . Batizada de TZRat, a ameaça também permite que criminosos controlem o aparelho remotamente e roubem senhas e informações financeiras. O malware foi descoberto em 22 de setembro de 2026 e, posteriormente, identificado em celulares na Romênia e nos Emirados Árabes Unidos. Até o momento, não há registros de infecções no Brasil no levantamento da empresa. Os pesquisadores ainda não descobriram como os criminosos distribuem o aplicativo malicioso, mas identificaram que ele se disfarça do Google Chrome . Segundo a ESET, o TZRat nunca esteve disponível na Google Play Store. Como funciona o novo vírus para Android? Após ser instalado, o aplicativo solicita acesso aos recursos de acessibilidade do Android, que permitem interagir com elementos da interface e ler textos exibidos na tela do celular. Caso o usuário conceda a permissão, o malware apresenta uma falsa tela de carregamento do Google Chrome enq",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T12:30:04+00:00",
+      "coletado_em": "2026-12-02T22:39:38.762313+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/eEoCJvhTNNsjjq39V2pGdFvPp6c=/1200x675/smart/filters:format(webp):quality(85)/2054a07d-0e39-4008-9322-51d889c1ca91.png",
+      "score": 5.126,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/02/seguranca/malware-para-android-transmite-a-tela-do-celular-sem-a-vitima-saber/",
+        "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/"
+      ]
+    },
+    {
+      "id": "90ac76e5f96e",
+      "titulo": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "resumo": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+      "fonte": "Krebs on Security",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T15:17:48+00:00",
+      "coletado_em": "2026-12-02T22:39:38.750300+00:00",
+      "imagem_feed": null,
+      "score": 3.669,
+      "cobertura": []
+    }
+  ]
+}

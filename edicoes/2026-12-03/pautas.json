@@ -1,0 +1,398 @@
+[
+  {
+    "categoria": "medicina",
+    "candidato": {
+      "id": "9ccfea0d16b1",
+      "titulo": "Q&A: What losing measles elimination status means",
+      "url": "https://medicalxpress.com/news/2026-12-qa-measles-status.html",
+      "resumo": "In Nov. 2026, the United States lost its measles elimination status, which it had held since 2000, meaning the country is once again experiencing sustained local transmission of a disease that public health officials had largely kept contained for decades. Erin Carlson, a clinical professor and infectious disease expert at The University of Texas at Arlington's College of Nursing and Health Innovation, explains what the loss of that status means and how the country can regain it.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-03T03:40:04+00:00",
+      "coletado_em": "2026-12-03T11:36:45.414312+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2021/child-vaccination.jpg",
+      "score": 6.314,
+      "cobertura": [
+        "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss"
+      ]
+    },
+    "texto_fonte": "Q&A: What losing measles elimination status means\nGet Instant Summarized Text (GIST)\nThe loss of U.S. measles elimination status means local transmission persisted for at least 12 months, rather than imported cases causing only short-lived outbreaks. Two MMR doses are about 97% effective against measles. Regaining elimination requires interrupting sustained transmission; vaccination coverage of at least 95% helps prevent it.\nThis summary was automatically generated using AI. Full disclaimer\nIn Nov. 2026, the United States lost its measles elimination status, which it had held since 2000, meaning the country is once again experiencing sustained local transmission of a disease that public health officials had largely kept contained for decades. Erin Carlson, a clinical professor and infectious disease expert at The University of Texas at Arlington's College of Nursing and Health Innovation, explains what the loss of that status means and how the country can regain it.\nWhat does 'elimination status' mean?\nCarlson: Achieving \"elimination\" is an extraordinary accomplishment for a country, particularly one as large as the U.S. Nevertheless, \"elimination\" doesn't mean zero cases. Even during the 25 years we held that status, we still saw measles in the U.S., usually brought in by travelers who caught it somewhere else.\nThe difference was that high vaccination rates kept those sparks from turning into wildfires. An outbreak would flare up, public health departments would contain it, and it would burn out. Losing elimination status means that outbreak \"fires\" are no longer being contained quickly enough to prevent sustained local transmission.\nWhy should people care? What does this mean for the average American?\nMeasles is highly contagious and can be deadly or lead to serious lifelong health complications. This is a disease that is largely preventable with the MMR (measles, mumps and rubella) vaccine.\nOne of the most important reasons to get vaccinated is that babies routinely receive their first MMR dose at about 12 months of age, making them especially vulnerable to infection. This is particularly concerning because babies are more likely to experience serious complications and death from measles than older children.\nFurther, measles spreads more easily than almost any other infectious disease. One person with measles can infect roughly 17 others in an unprotected population. Nearly all of these illnesses and deaths can be prevented through vaccination.\nShould people get a booster for measles? What if I'm unsure whether I'm vaccinated?\nFor most people, no. If you have had two doses of the MMR vaccine, you are considered protected for life. Two doses are about 97% effective against measles, and one dose is about 93% effective. Adults born before 1957 are generally presumed to be immune because nearly everyone in that generation had measles as a child.\nThere are a few exceptions. If you were vaccinated between 1963 and 1967, you may have received an early, inactivated version of the vaccine that did not work well.\nThose adults, or anyone unsure which version they got, should get at least one dose of today's MMR vaccine. Before 1989, only one dose was standard, so some adults have had just one shot. A second dose is recommended for people at higher risk of exposure, such as health care workers, college students and international travelers.\nIf you aren't sure whether you're vaccinated, start by looking for your records. Your parents, your childhood doctor's office, your school or college, the military, or Texas' state immunization registry, ImmTrac2, may have them. If you can't find documentation, it is generally safe to receive another MMR dose; an extra dose poses no known health risk. Your health care provider can also order a blood test, called a titer, to check whether you have antibodies to measles.\nOne important note: The MMR vaccine is not given during pregnancy. If you are planning to become pregnant, check your status and get vaccinated beforehand if you need to.\nHow does the U.S. regain measles elimination status?\nA country maintains measles elimination status when it prevents continuous local transmission of the virus for more than 12 months. The Pan American Health Organization says maintaining vaccination coverage of at least 95% is key to preserving that status. We're already seeing the consequences of falling vaccination rates here in Texas. The 2025 outbreak in West Texas took the lives of two school-age children.\nIs the MMR vaccine safe?\nYes. It is unequivocally safe. When it comes to vaccine hesitancy, it helps to remember that most hesitant parents are not anti-vaccine. They love their children and have questions, often because they have seen conflicting information online.\nPeople make health decisions based on whom they trust, so trusted messengers matter: pediatricians, nurses, pharmacists, school nurses, faith leaders and, honestly, other parents. Reaching 95% isn't something any one person does alone. It is a community number, and we rebuild it one conversation and one family at a time.",
+    "autor_fonte": "University",
+    "site_fonte": "Medical Xpress",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2021/child-vaccination.jpg",
+    "imagem_arquivo": "imagens/medicina-q-a-what-losing-measles-elimination-stat.jpg",
+    "imagem_credito": "Medical Xpress",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://medicalxpress.com/news/2026-12-qa-measles-status.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "biologia",
+    "candidato": {
+      "id": "3ff2c09b7360",
+      "titulo": "What makes human skin 'human': An epigenetic brake may explain species differences",
+      "url": "https://phys.org/news/2026-12-human-skin-epigenetic-species-differences.html",
+      "resumo": "Researchers at the University of California San Diego School of Medicine have found a molecular \"brake\" that sets limits on skin growth and keeps inflammation in check. The protein, called KDM1A/LSD1, is an epigenetic regulator, a type of protein that controls how genes are activated without changing the underlying DNA sequence.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-02T20:40:01+00:00",
+      "coletado_em": "2026-12-02T22:39:38.730211+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/research-alert-what-ma.jpg",
+      "score": 5.394,
+      "cobertura": []
+    },
+    "texto_fonte": "What makes human skin 'human': An epigenetic brake may explain species differences\nGet Instant Summarized Text (GIST)\nKDM1A represses growth-promoting genes in skin, and its loss triggers epidermal overgrowth before immune cells arrive. KDM1A is enriched in the basal layer of mouse skin but in differentiated layers of human skin. Expressing it in the basal layer of reconstructed human skin reduced proliferation and thickness, suggesting that its location helps explain species differences in skin thickness.\nThis summary was automatically generated using AI. Full disclaimer\nResearchers at the University of California San Diego School of Medicine have found a molecular \"brake\" that sets limits on skin growth and keeps inflammation in check. The protein, called KDM1A/LSD1, is an epigenetic regulator, a type of protein that controls how genes are activated without changing the underlying DNA sequence.\nTreatments that target epigenetic regulators represent a relatively new and rapidly expanding class of therapies. A better understanding of how these regulators control skin growth and inflammation could guide new treatment approaches for inflammatory skin diseases, such as psoriasis. The work also addresses a long-standing question about how skin and other organs know when to stop growing and why skin architecture differs between species.\nKDM1A normally silences genes that drive cell growth by removing a chemical mark from histones, the proteins around which DNA is organized. When KDM1A is lost, those growth genes become active, leading to more cell division and tissue expansion. Notably, these early changes in growth occur before immune cells arrive, suggesting the overgrowth is a direct effect, not just a response to inflammation.\nThe team also found a species difference. In mice, KDM1A is highly expressed in the basal layer of the skin, where new skin cells are produced. In contrast, KDM1A is expressed in the upper, differentiated layers of human skin. Forcing KDM1A into the basal layer of rebuilt human skin reduced proliferation and made the tissue thinner, supporting the idea that its expression pattern helps set skin thickness. These findings suggest that where an epigenetic brake is placed in the skin can help set its normal size and resilience.\n\"This work shows how an epigenetic brake helps keep skin size and inflammation under control, and why loss of that brake can drive psoriasis-like growth,\" said George L. Sen, professor of dermatology and cellular and molecular medicine at UC San Diego School of Medicine. \"More broadly, it helps us understand why human skin grows the way it does, which can help us better understand how to treat diseases that impact skin growth.\"\nThe study, published in the journal Cell Death & Differentiation, was led by Sen and Ye Liu, an assistant project scientist in the Department of Dermatology at UC San Diego School of Medicine.\nMore information\nYe Liu et al., Epigenetic enforcement of epidermal tissue size and homeostasis by KDM1A/LSD1, Cell Death & Differentiation (2026). DOI: 10.1038/s41418-026-01931-2",
+    "autor_fonte": "Miles Martin",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/research-alert-what-ma.jpg",
+    "imagem_arquivo": "imagens/biologia-what-makes-human-skin-human-an-epigeneti.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-human-skin-epigenetic-species-differences.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "robotica",
+    "candidato": {
+      "id": "6f00b8af082f",
+      "titulo": "Chemical cocktail grows stronger living muscles for robots",
+      "url": "https://techxplore.com/news/2026-12-chemical-cocktail-stronger-muscles-robots.html",
+      "resumo": "A neat new muscle-building cocktail gives biohybrid robots a boost, making them stronger than before. Researchers at the University of Tokyo mixed up a variety of chemical concoctions based on ingredients known to improve cell growth in the lab. The result is a cocktail they've called NODA (Neural-medium Optimized Differentiation Additives), which creates more mature and stronger muscle tissues from immortal muscle cells (a type of lab-made cell that can reproduce indefinitely). By stacking these strands of muscle tissue in an actuator, they created a biohybrid robot capable of lifting a coin weighing 5 grams (0.18 ounces).",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-02T21:00:08+00:00",
+      "coletado_em": "2026-12-02T22:39:38.733133+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/muscle-boosting-mixolo.jpg",
+      "score": 4.41,
+      "cobertura": []
+    },
+    "texto_fonte": "Chemical cocktail grows stronger living muscles for robots\nGet Instant Summarized Text (GIST)\nThe NODA supplement promoted muscle maturation and increased contractile force 15.6-fold in tissues grown from immortalized mouse muscle cells. An electrically stimulated actuator made from stacked tissues lifted a 5-gram coin 20 times. Force increased nearly in proportion to tissue count, but oxygen and nutrient delivery remain scaling challenges.\nThis summary was automatically generated using AI. Full disclaimer\nA neat new muscle-building cocktail gives biohybrid robots a boost, making them stronger than before. Researchers at the University of Tokyo mixed up a variety of chemical concoctions based on ingredients known to improve cell growth in the lab. The result is a cocktail they've called NODA (Neural-medium Optimized Differentiation Additives), which creates more mature and stronger muscle tissues from immortal muscle cells (a type of lab-made cell that can reproduce indefinitely). By stacking these strands of muscle tissue in an actuator, they created a biohybrid robot capable of lifting a coin weighing 5 grams (0.18 ounces).\nThe work is published in the journal Science Advances.\nBiohybrid robotics explores the fusion of organic materials—such as muscle, skin and nerves—with artificial parts. The appeal of this cyborglike combination lies in its potential to self-repair and adapt and to give a unique softness and flexibility to an otherwise rigid machine or to robotic and mechanical parts.\nThe strength problem with immortal cells\nAlthough a very new area of research, the field has already made impressive progress, from the creation of biohybrid hands with moving fingers to little walking biohybrid legs. But we are still far from seeing someone walking around on their own two biohybrid feet. Current experiments are particularly limited by the challenges of growing and sustaining large muscle tissues outside the body.\nWhen muscle tissue is grown from muscle cells taken from animals (including people), these cells can multiply only a limited number of times, which restricts muscle growth. On the other hand, lab-made \"immortal\" cell lines—such as C2C12, which was developed from a mouse's muscle cells—can reproduce indefinitely and so have the potential to create large amounts of muscle tissue.\n\"The issue is that muscles made from these immortal cells have generally been too weak to lift heavier objects,\" explained Professor Shoji Takeuchi from the Graduate School of Information Science and Technology.\n\"However, by adding a special mix of ingredients to the liquid in which we grow the tissue, we were able to create more mature muscles and increase their contraction force by 15.6 times. When we combined multiple muscles, they successfully lifted a 5-gram metal coin.\"\nA cocktail helps muscle fibers mature\nThe team was inspired by its own previous work on co-culturing (growing) muscle and nerve cells together, using biochemical ingredients to encourage cell development, and wondered whether similar ingredients might also improve muscle growth.\nThe researchers began by testing different cocktail combinations based on ingredients they knew had the desired effect of improving myotube formation, which is the critical developmental stepping stone between initial muscle cells (myoblasts) and mature muscle fibers (myofibers).\n\"Our biggest challenge was finding the right combination and concentration of ingredients to help the muscles develop and become stronger. We systematically tested different possibilities before arriving at what we call the NODA cocktail,\" said Takeuchi.\n\"This biochemical cocktail promotes muscle cell differentiation and maturation, supporting the development of well-organized contractile structures and increasing the expression of genes involved in muscle contraction. Together, these changes are what likely contributed to the increased contractile force.\"\nStacked muscles lift a coin\nBy stacking tissues 30–40 millimeters long in a specially made actuator (which provided a skeleton-like scaffold), the researchers were able to get it to lift a 5-gram metal coin 20 times, using electrical stimulation to control the muscle contractions.\n\"To our knowledge, this is the first demonstration of a biohybrid muscle actuator made from an immortalized muscle cell line lifting a gram-scale object,\" said Takeuchi.\nMore muscle, more demand for oxygen\nWhile 5 grams is much lighter than what we can lift using our own muscles, it is still a substantial improvement for this type of mechanism based on an immortalized cell line. The method also appears to be scalable. Initial tests using up to 30 muscle tissues showed that the force generated by the actuator increased almost in tandem with the number of tissues used.\nThe challenge of supplying all these muscles with enough oxygen and nutrients still remains. But Takeuchi hopes that if they can grow muscle tissue that is even stronger and can keep it working longer, one day they may be able to create soft, flexible robots with a delicate touch and powerful robots driven by living muscle.\nPublication details\nShota Noda et al., Defined biochemical cocktail unlocks gram-scale contractility in C2C12-based biohybrid muscle actuators, Science Advances (2026). DOI: 10.1126/sciadv.aei9288. www.science.org/doi/10.1126/sciadv.aei9288",
+    "autor_fonte": "University",
+    "site_fonte": "Tech Xplore",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/muscle-boosting-mixolo.jpg",
+    "imagem_arquivo": "imagens/robotica-chemical-cocktail-grows-stronger-living.jpg",
+    "imagem_credito": "Tech Xplore",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://techxplore.com/news/2026-12-chemical-cocktail-stronger-muscles-robots.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "software",
+    "candidato": {
+      "id": "c44015d6dbe0",
+      "titulo": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+      "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Codex subscriptions via the Agent Client Protocol. The release also adds BrowserStack real-device support, an e2e doctor preflight command, and MCP test execution. It includes several breaking changes. By Daniel Curtis",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-02T15:59:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.733593+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg",
+      "score": 4.844,
+      "cobertura": []
+    },
+    "texto_fonte": "The team behind e2e, the open-source agentic testing framework formerly known as TesterArmy, recently announced they released version 0.23, letting developers run agent-driven test steps through their existing Claude Code or Codex subscription rather than a separate model API key. The release, announced on X by co-founder Oskar Kwaśniewski on 5 November 2026, also brings real iOS and Android devices via BrowserStack, an e2e doctor preflight command, MCP-driven test execution, and an engine protocol that runs engines out of process.\nThe primary change is a new @e2e-dev/acp package that bridges e2e to any coding agent speaking the Agent Client Protocol, the open specification originated by Zed Industries for communication between editors and agents.\ncodex() targets OpenAI's agent, and acp({ command, args }) opens the door to any other ACP-compatible agent. The e2e adapter restricts the agent to its own step tools, and cached steps replay without invoking the model at all.\nRunning end-to-end tests through coding agents has, to date, been expensive. In research published earlier this year, Slack's engineering team reported that agent-driven E2E runs cost between $15 and $30 and took over ten minutes to complete when the coding agent itself drove the browser, figures that effectively rule the approach out of CI. e2e's position is that the model should plan the path once and let a deterministic replay handle reruns, so billing those planning runs to a developer's existing Claude or Codex subscription removes a line item from the equation.\nOn the earlier Launch HN thread for the project, which reached 119 points, scepticism centred on reliability in CI:\nIt's cool, but I'm not super excited about using some 3rd party SaaS as a critical part of my testing. Agentic test runs tend to fall over the moment auth tokens expire mid-flow.\nBeyond the ACP work, 0.23 ships the @e2e-dev/browserstack package for leasing real App Automate devices, extends e2e mcp with run_tests, run_code and resize_viewport so a coding agent can drive a live test session, and adds e2e doctor for a CI-friendly preflight check that validates Node.js, config, targets and each configured model. The new engine protocol in e2e/engine uses LSP-style JSON-RPC to run engines in another process, machine or language.\nBreaking changes worth reviewing before upgrading include inputValue() and isChecked() now throwing ACTION_FAILED on nodes without a value or checked state, app.baseUrl no longer ending in a slash, and easSimulators() being renamed expoSimulators(). Filling a secret no longer disables screenshots, so test credentials are recommended for plain inputs containing sensitive values. Existing projects can upgrade with npx e2e@latest upgrade.\ne2e is open-source under Apache 2.0 and runs on Node.js. The rename from TesterArmy on 3 November was accompanied by an $8M seed round, and the company reports over 1.5M npm downloads and 12,000 GitHub stars since the project went public on 1 October.",
+    "autor_fonte": "Daniel Curtis",
+    "site_fonte": "InfoQ",
+    "imagem_url": "https://res.infoq.com/news/2026/12/e2e-agent-tests/en/headerimage/generatedHeaderImage-1796216550846.jpg",
+    "imagem_arquivo": "imagens/software-e2e-runs-agent-test-steps-through-your-o.jpg",
+    "imagem_credito": "InfoQ",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "hardware",
+    "candidato": {
+      "id": "93ff39ac6bf4",
+      "titulo": "Intel confirma CPUs Core Ultra Series 4 e prepara estreia dos chips Nova Lake",
+      "url": "https://canaltech.com.br/hardware/intel-confirma-cpus-core-ultra-series-4-e-prepara-estreia-dos-chips-nova-lake/",
+      "resumo": "Intel confirma CPUs Core Ultra Series 4 e prepara estreia dos chips Nova Lake A atual geração de processadores da Intel para desktop, os Core Ultra 200, será substituída em breve. Existem inúmeros rumores detalhando a próxima geração Nova Lake e agora o Time Azul confirmou que os \"Core Ultra Series 4 chegam em breve\" em uma postagem no X . As novas CPUs serão lançadas na CES 2027, que falta cerca de um mês para acontecer. O anúncio coincidiu com a divulgação de uma prévia da placa-mãe MSI MAG Z990 TOMAHAWK WIFI7, que oficializou o nome da nova família ao lado do inédito socket LGA-1954 , já confirmado como compatível com os coolers atuais da plataforma LGA-1700 e 1851 . Como a geração Panther Lake (Core Ultra Series 3) ficou restrita aos notebooks, os novos chips Nova Lake assumem diretamente a sucessão dos modelos Arrow Lake nos PCs de mesa. A Intel já agendou sua conferência principal na CES 2027 para 5 de janeiro , quando a arquitetura deve ser oficialmente apresentada ao público. Além disso, a indústria de rumores aponta ainda que a empresa prepara um evento dedicado exclusivamente aos desktops em Berlim entre os dias 22 e 25 de fevereiro de 2027, indicando quando os processado",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-02T14:16:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.762313+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/KPz-C7VpvuLhwfXM04A1CtG9Hoc=/1200x675/smart/filters:format(webp):quality(85)/4b8a087d-abb6-4d0b-894b-9a91710350e0.jpg",
+      "score": 6.183,
+      "cobertura": [
+        "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+        "https://www.techspot.com/news/114789-intel-confirms-core-ultra-series-4-nova-lake.html"
+      ]
+    },
+    "texto_fonte": "Intel confirma CPUs Core Ultra Series 4 e prepara estreia dos chips Nova Lake\nPor Raphael Giannotti |\nA atual geração de processadores da Intel para desktop, os Core Ultra 200, será substituída em breve. Existem inúmeros rumores detalhando a próxima geração Nova Lake e agora o Time Azul confirmou que os \"Core Ultra Series 4 chegam em breve\" em uma postagem no X. As novas CPUs serão lançadas na CES 2027, que falta cerca de um mês para acontecer.\nO anúncio coincidiu com a divulgação de uma prévia da placa-mãe MSI MAG Z990 TOMAHAWK WIFI7, que oficializou o nome da nova família ao lado do inédito socket LGA-1954, já confirmado como compatível com os coolers atuais da plataforma LGA-1700 e 1851. Como a geração Panther Lake (Core Ultra Series 3) ficou restrita aos notebooks, os novos chips Nova Lake assumem diretamente a sucessão dos modelos Arrow Lake nos PCs de mesa.\nA Intel já agendou sua conferência principal na CES 2027 para 5 de janeiro, quando a arquitetura deve ser oficialmente apresentada ao público. Além disso, a indústria de rumores aponta ainda que a empresa prepara um evento dedicado exclusivamente aos desktops em Berlim entre os dias 22 e 25 de fevereiro de 2027, indicando quando os processadores devem efetivamente chegar às prateleiras.\nO que esperar da arquitetura Nova Lake\nFabricados no avançado processo Intel 18A-P, os processadores Nova Lake-S (que devem adotar a nomenclatura Core Ultra 4000) trarão a tecnologia bLLC, com até 144 MB de cache de último nível (Last Level Cache), uma resposta direta aos processadores AMD Ryzen X3D voltados ao público gamer.\nA própria Intel já disse que a geração Nova Lake chegará para cobrir a \"lacuna no segmento de desktops de alto desempenho\" depois da baixa aceitação dos usuários com a série Arrow Lake. Porém uma das maiores dificuldades da nova geração de CPUs do Time Azul pode ser a possível falta de placas-mãe, já que existe uma escassez de PCBs para o segmento de consumo, porque boa parte da produção está sendo alocada para data centers.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/KPz-C7VpvuLhwfXM04A1CtG9Hoc=/1200x675/smart/filters:format(webp):quality(85)/4b8a087d-abb6-4d0b-894b-9a91710350e0.jpg",
+    "imagem_arquivo": "imagens/hardware-intel-confirma-cpus-core-ultra-series-4.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/intel-confirma-cpus-core-ultra-series-4-e-prepara-estreia-dos-chips-nova-lake/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "astrofisica",
+    "candidato": {
+      "id": "a2222a2215f7",
+      "titulo": "Gaia catalog adds stars, exoplanets and black holes",
+      "url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
+      "resumo": "Launched in 2013 by the European Space Agency (ESA), the Gaia space telescope has observed more than 2 billion sources of light to create a three-dimensional map of the Milky Way. The data collected are processed, analyzed and classified by the mission's six research centers, including the University of Geneva (UNIGE). The consortium is publishing its fourth data release today, providing an unprecedented wealth of information about our galaxy. Available online, this vast dataset will pave the way for numerous scientific discoveries.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-02T16:20:01+00:00",
+      "coletado_em": "2026-12-02T22:39:38.736301+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-catalogue-adds-st.jpg",
+      "score": 6.207,
+      "cobertura": [
+        "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star"
+      ]
+    },
+    "texto_fonte": "Gaia catalog adds stars, exoplanets and black holes\nGet Instant Summarized Text (GIST)\nGaia Data Release 4 catalogs about 2 billion sources, including 290 million variable stars, with variability causes identified for 37 million. It identifies 23 black hole candidates, including one about 650 light-years away. Gaia confirmed 1,322 giant planets and brown dwarfs, including a third giant planet in the PDS 70 system.\nThis summary was automatically generated using AI. Full disclaimer\nLaunched in 2013 by the European Space Agency (ESA), the Gaia space telescope has observed more than 2 billion sources of light to create a three-dimensional map of the Milky Way. The data collected are processed, analyzed and classified by the mission's six research centers, including the University of Geneva (UNIGE). The consortium is publishing its fourth data release today, providing an unprecedented wealth of information about our galaxy. Available online, this vast dataset will pave the way for numerous scientific discoveries.\nLocated 1.5 million kilometers (930,000 miles) from Earth, in the opposite direction from the sun (at the L2 Lagrange point), the Gaia satellite continuously observes the positions, distances and movements of celestial objects in our galaxy and beyond. These objects are mainly stars, but also include asteroids, exoplanets and distant galaxies. Nearly 2 billion sources have been cataloged, representing approximately 1% of the total number of stars in our galaxy.\n\"Thanks to missions such as Gaia, vast regions of the sky are observed over and over again. Astronomy is therefore undergoing a genuine revolution: it is moving from photography to cinematography. Gaia marks a key milestone in this transformation. With Gaia, the sky is no longer a static image but a moving spectacle, in which stars are gradually revealing their dynamics and the history of our galaxy,\" explains Laurent Eyer, senior lecturer in the Department of Astronomy at UNIGE.\nGaia's raw data are analyzed, interpreted and classified by nearly 500 scientists across Europe, including researchers at the University of Geneva, before being released in catalogs. Following three previous data releases in 2016, 2018 and 2022, the consortium is now publishing Gaia Data Release 4 (DR4), the fourth and penultimate data release planned for the mission.\nMillions of variable stars discovered at UNIGE\n\"For this fourth edition of the catalog, the observation period has doubled, enabling us to identify 290 million so-called 'variable' stars in the raw data, compared with 10 million in 2018,\" explains Marc Audard, senior lecturer in the Department of Astronomy at UNIGE.\nA variable star is one whose brightness changes over time. By repeatedly observing the same regions of the sky, Gaia detects these variations. They can have a wide range of causes: a star may experience outbursts, pulsate like a beating heart, be eclipsed by another star or have its light blocked by an exoplanet. Analyzing these variations helps scientists gain a better understanding of the processes taking place inside these stars and in their surroundings, as well as their formation and evolution.\nFor 37 million of the 290 million variable stars listed in DR4, the cause of the variations is now understood. A record.\n23 new black hole candidates\nThe identification of 23 potential black holes in binary systems—\"systems\" comprising a normal star and a black-hole candidate—is also one of the highlights of this latest haul. Among these remarkable discoveries is the closest black hole to Earth known to date: \"Discovering a black hole with a mass 10 times that of the sun, orbiting a white dwarf just 650 light-years away, was a wonderful surprise,\" says Berry Holl, research associate in the Department of Astronomy at UNIGE and coordinator of the consortium's working group dedicated to these celestial \"ogres.\"\nGaia also set another record: the most massive stellar-origin black hole known to date. With a mass 37 times that of the sun, it lies some 9,000 light-years from Earth.\nExoplanets and brown dwarfs\nMeanwhile, the Geneva-based \"Exoplanets\" team has scrutinized all stars within a radius of 200 parsecs (approximately 650 light-years) of the sun, studying their movements across the sky for signs of one or more celestial bodies orbiting them. The result: nearly 150,000 candidates, ranging from giant planets to brown dwarfs and binary stars.\nAmong these candidates, the Geneva-based team was able to confidently confirm the detection of 1,322 giant planets and brown dwarfs. This will enable researchers to study in detail the transition between planets and stars and gain a better understanding of the processes involved in the formation of these objects.\n\"Some systems are particularly noteworthy, notably the young PDS 70 system, which was already known to host two giant planets and a protoplanetary disk. Gaia has now revealed the presence of a new giant planet, PDS 70 e, in this system, located much closer to the star and likely aligned with the rest of the system,\" says Jean-Baptiste Delisle, a research associate in the Department of Astronomy.\nThe full DR4 dataset is now publicly available online to both the scientific community and the general public.",
+    "autor_fonte": "University",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/gaia-catalogue-adds-st.jpg",
+    "imagem_arquivo": "imagens/astrofisica-gaia-catalog-adds-stars-exoplanets-and-b.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "quantica",
+    "candidato": {
+      "id": "c60cffde7482",
+      "titulo": "What is post-quantum cryptography and why does it matter?",
+      "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "Announcements from the US National Security Agency and tech companies have raised new fears that encryption is being threatened by an AI discovery, but the details are limited. Here is what you need to know",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software",
+        "quantica",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-03T11:06:56+00:00",
+      "coletado_em": "2026-12-03T11:36:45.446579+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322903218.jpg",
+      "score": 6.293,
+      "cobertura": [
+        "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      ]
+    },
+    "texto_fonte": "Fears for the security of cryptography are rising for the second time in less than a week, after a series of coordinated announcements from government agencies and tech companies warning about the urgent need to upgrade systems worldwide. Little is known about what has triggered this latest set of public statements, but the implications could be enormous, given how much of our digital lives rely on cryptography to secure everything from our emails to our bank accounts.\nWhat has the NSA said about cryptography?\nThe US National Security Agency (NSA) has called on those responsible for national security systems to immediately accelerate their adoption of post-quantum cryptography, in an announcement published on 2 December. The agency says leading AI firms have privately disclosed discoveries that affect the security of some of the cryptographic systems we currently use – but hasn’t been clearer than that publicly.\nAdvertisement\nThe UK’s National Cyber Security Centre (NCSC) has also urged action, though it hasn’t changed its existing timelines, which recommend that organisations migrate their highest-priority systems by January 2031.\nWhat is post-quantum cryptography?\nPost-quantum cryptography (PQC) is a collection of methods for securing data designed to withstand attacks by quantum computers, but which can be run on the computers and smartphones we use today. Such methods are important because there has long been an assumption that quantum computers, which are able to solve certain maths problems faster than conventional computers, will eventually be developed and threaten many existing encryption techniques.\n“We have been relying on a method of cryptography that has been serving us well for about 50 years,” says Nalini Joshi at the University of Sydney. The security of one of the most widely used cryptographic algorithms, RSA, relies on the fact that, while it is relatively easy to multiply two large prime numbers together, it is extraordinarily difficult to work out which two prime numbers were multiplied together if you are given only the result.\nHowever, in 1994, mathematician Peter Shor devised an algorithm that could solve those problems relatively quickly on a sufficiently powerful quantum computer. That prompted a search for more difficult mathematical problems on which to base cryptography, culminating in the publication of three PQC standards in 2024.\nDidn’t AI just break PQC?\nIn an unfortunate coincidence, the NSA announcement came just days after AI firm Anthropic revealed a separate discovery that some post-quantum cryptography algorithms are theoretically less secure than previously thought. However, that finding requires a quantum computer that can run for many times the age of the universe, making it impractical and not of immediate concern.\n“They could find quantum algorithms to crack those,” says Joshi. “Those algorithms are nowhere near practical yet because they need a galactic level of parameter space.”\nSo why all the panic now?\nUnlike the earlier announcement, a group of eight large tech firms – Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle – has issued a joint statement endorsing the NSA recommendations. This level of coordination has some people spooked.\nFurther details posted on social media by Matthew Prince, the CEO of Cloudflare, have concerned people more. Prince suggested that people should assume systems using RSA or elliptic curve cryptography, or ECC – two of the most widely used forms of public-key cryptography – are affected. Cloudflare is responsible for keeping large parts of the internet secure.\nWhile we don’t have concrete information, one possibility, says Joshi, is that AI models have helped discover a means of undermining existing cryptography using conventional computers, rather than having to wait for quantum computers to become sufficiently powerful.\nSo will everything be fixed and made secure?\nPart of the challenge is that changing the cryptographic algorithms we use isn’t as simple as it sounds. “Most software systems have the crypto baked in in a way that makes it very hard to replace it by a different algorithm,” says Eerke Boiten at De Montfort University, UK. Part of the work involved in preparing for a post-quantum world is redesigning software so that if an algorithm is cracked, it can more easily be swapped out for another – something known as cryptographic agility.\nBut no such discovery has yet been publicly demonstrated, and a joint statement from US government agencies says recent AI advances don’t pose an immediate and widespread threat to existing cryptography.",
+    "autor_fonte": "Chris Stokel-Walker",
+    "site_fonte": "New Scientist",
+    "imagem_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322903218.jpg",
+    "imagem_arquivo": "imagens/quantica-what-is-post-quantum-cryptography-and-wh.jpg",
+    "imagem_credito": "New Scientist",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "computadores_pessoais",
+    "candidato": {
+      "id": "f1f35b28a9c0",
+      "titulo": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+      "resumo": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T11:30:00+00:00",
+      "coletado_em": "2026-12-03T11:36:45.418482+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/TuUrJ7mPPTzDMN7HfGCwiA-1920-80.jpg",
+      "score": 5.687,
+      "cobertura": [
+        "https://www.techspot.com/news/114801-epic-brings-fortnite-linux-revamped-anti-cheat-but.html"
+      ]
+    },
+    "texto_fonte": "Epic Games just made Easy Anti-Cheat for Linux v2 available to gamers who prefer open-source operating systems like Bazzite, Fedora, and Ubuntu. The company says that it’s initially available for Fortnite, finally allowing players who have grown tired of Windows to play the title, but will eventually be extended to other game developers.\nThe company first announced EAC for Linux v2 in October, which uses existing Linux security features to make it easier to implement by distribution maintainers. However, it also requires Secure Boot, TPM 2.0, and IOMMU, which might be an issue for some users who do not like giving up control over their hardware. Despite that, this feature would finally allow non-Windows gamers to enjoy their favorite titles while avoiding cheaters. But even then, they still cannot use Linux systems for tournaments, as those events require unsupported special integrity requirements.\nUnfortunately, the anti-cheat software’s security requirements mean that both the Steam Deck and the Steam Machine do not support EAC for Linux v2. “Fortnite will support Steam’s devices if they support Secure Boot in their BIOS settings and sign SteamOS, or help deliver an alternate solution to Linux anti-cheat,” the company said. “The ball is in Valve’s court.”\nEven though these security requirements would turn off some players, the launch of EAC for Linux v2 shows the increasing popularity of Linux distros for gaming. Valve’s work on Proton has opened the floodgates of Linux gaming, allowing gamers to enjoy many Windows titles, and has arguably revived handheld PC gaming with the Steam Deck. Some esports and online multiplayer games remain out of reach, though. That’s because some popular titles like Valorant, League of Legends, or Call of Duty require anti-cheat software; otherwise, these games could become unplayable due to cheating issues.\nWhile Epic says that every Linux distro that meets its security requirements will technically work with EAC for Linux v2 and Fortnite, it has successfully run the systems on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu. The gaming company is also open to cooperating with other maintainers, asking them to reach out so that they could work together and ensure the anti-cheat app’s compatibility with their distro.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nJowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.",
+    "autor_fonte": "Jowi Morales",
+    "site_fonte": "Tom's Hardware",
+    "imagem_url": "https://cdn.mos.cms.futurecdn.net/TuUrJ7mPPTzDMN7HfGCwiA-1920-80.jpg",
+    "imagem_arquivo": "imagens/computadores_pessoais-epic-games-brings-fortnite-to-linux-with.jpg",
+    "imagem_credito": "Tom's Hardware",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "inteligencia_artificial",
+    "candidato": {
+      "id": "240c95a2e90f",
+      "titulo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+      "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+      "resumo": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil . O agente de inteligência artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar planilhas e elaborar relatórios, mesmo quando o aplicativo está fechado. O recurso chegou ao Brasil em julho deste ano, ainda com o nome Gemini Spark, e estava restrito aos assinantes dos planos Google AI Pro e Ultra. Em 17 de novembro, o Google começou a disponibilizar o agente gratuitamente em seis países, incluindo os Estados Unidos e o Japão. A expansão anunciada nesta quarta-feira contempla os usuários brasileiros. Como funciona o Tasks do Gemini? O Tasks utiliza uma máquina virtual na nuvem do Google para executar atividades que envolvem diversas etapas e a utilização de diferentes aplicativos. A ferramenta possui integração com Gmail, Google Agenda, Docs, Sheets e Drive , o que permite ao agente consultar informações e modificar arquivos mediante as permissões concedidas pelo usuário. É possível atribuir tarefas pontuais ou configurar atividades recorrentes. O usuário também pode env",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-02T21:01:00+00:00",
+      "coletado_em": "2026-12-02T22:39:38.762313+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/K7MGesuTuho3vxUmAk3Q31s9fsM=/1200x675/smart/filters:format(webp):quality(85)/bdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg",
+      "score": 5.961,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/google-libera-funcao-tarefas-do-gemini-de-graca-no-brasil/"
+      ]
+    },
+    "texto_fonte": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você\nPor Marcelo Fischer |\nO Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil. O agente de inteligência artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar planilhas e elaborar relatórios, mesmo quando o aplicativo está fechado.\nO recurso chegou ao Brasil em julho deste ano, ainda com o nome Gemini Spark, e estava restrito aos assinantes dos planos Google AI Pro e Ultra.\nEm 17 de novembro, o Google começou a disponibilizar o agente gratuitamente em seis países, incluindo os Estados Unidos e o Japão. A expansão anunciada nesta quarta-feira contempla os usuários brasileiros.\nComo funciona o Tasks do Gemini?\nO Tasks utiliza uma máquina virtual na nuvem do Google para executar atividades que envolvem diversas etapas e a utilização de diferentes aplicativos.\nA ferramenta possui integração com Gmail, Google Agenda, Docs, Sheets e Drive, o que permite ao agente consultar informações e modificar arquivos mediante as permissões concedidas pelo usuário.\nÉ possível atribuir tarefas pontuais ou configurar atividades recorrentes. O usuário também pode enviar novas instruções enquanto o Gemini trabalha, sem precisar reiniciar o processo.\nSegundo o Google, o agente foi projetado para interromper a execução de uma atividade e solicitar autorização antes de realizar ações críticas.\nO Tasks concorre com os Dots do ChatGPT, o Muse, da Meta, e o Claude Duet, da Anthropic. Nesta quarta-feira (2), a OpenAI também anunciou a ampliação do acesso aos seus assistentes pessoais de IA, que começaram a chegar aos assinantes do ChatGPT Plus no Brasil.\nO que é possível fazer com o Tasks do Gemini?\nA integração com os serviços do Google permite automatizar atividades pessoais e profissionais. Confira alguns exemplos:\n- Gmail: identificar e-mails importantes e elaborar rascunhos de respostas para aprovação;\n- Google Agenda: consultar compromissos e preparar um resumo das atividades do dia;\n- Google Sheets: atualizar uma planilha de despesas domésticas;\n- Google Docs: elaborar relatórios periódicos com informações de diferentes fontes;\n- Google Drive: pesquisar arquivos e reunir informações de diferentes documentos;\n- Pesquisas na internet: acompanhar notícias e elaborar boletins sobre assuntos específicos.\nO usuário pode, por exemplo, pedir ao Gemini que consulte seus e-mails e compromissos todas as manhãs, identifique pendências e prepare um resumo com as atividades que devem ser priorizadas ao longo do dia.\nComo acessar o Tasks do Gemini gratuitamente?\nO recurso está disponível para maiores de 18 anos que utilizam uma conta pessoal do Google e possuem o histórico de atividades do Gemini ativado.\nVeja como atribuir uma tarefa à IA:\n- Acesse gemini.google.com ou abra o aplicativo do Gemini;\n- Altere o modo “Chat” para “Tarefa” (Task), abaixo do campo de texto;\n- Descreva a atividade que deseja delegar;\n- Informe se a tarefa deve ser executada periodicamente, caso necessário;\n- Envie a solicitação e acompanhe o progresso.\nA versão gratuita permite manter até 10 agendamentos ativos, com frequência de execução de até uma vez por dia para cada atividade.\nAssinantes dos planos Google AI Pro e Ultra podem manter até 50 agendamentos ativos, determinar horários específicos de execução e configurar tarefas que são iniciadas automaticamente quando determinados acontecimentos são identificados, como o recebimento de um e-mail.",
+    "autor_fonte": "Marcelo Fischer",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/K7MGesuTuho3vxUmAk3Q31s9fsM=/1200x675/smart/filters:format(webp):quality(85)/bdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg",
+    "imagem_arquivo": "imagens/inteligencia_artificial-gemini-libera-no-brasil-agente-de-ia-gra.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "energia_materiais",
+    "candidato": {
+      "id": "ca9487481671",
+      "titulo": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "resumo": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-03T03:23:42+00:00",
+      "coletado_em": "2026-12-03T11:36:45.425336+00:00",
+      "imagem_feed": null,
+      "score": 5.144,
+      "cobertura": []
+    },
+    "texto_fonte": "Oxford scientists discover a material that breaks a fundamental rule of solar energy\n- Date:\n  December 2, 2026\n- Source:\n  University of Oxford\n- Summary:\n  Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.\n- Share:\nResearchers led by the University of Oxford have discovered an unusual semiconductor that could overcome one of the most persistent obstacles to more efficient solar energy technology. Published in Nature, the findings reveal a new way to capture sunlight while minimizing the loss of electrical charge, potentially paving the way for solar panels capable of generating more electricity.\nFor years, scientists have faced a frustrating problem when developing materials for solar cells. The properties that allow a material to absorb sunlight particularly well also tend to make it harder to convert that energy into usable electricity.\nSolar cells depend on semiconductors, materials that absorb sunlight and use its energy to release negatively charged particles called electrons. This process leaves behind positively charged gaps known as holes. To generate electricity, these charges must be collected before the electrons and holes reunite through a process called recombination, causing their usable energy to be lost.\nUnfortunately, semiconductors that are especially effective at absorbing light also tend to experience faster recombination. This fundamental trade-off restricts the efficiency with which solar cells convert sunlight into electricity.\nAn Unusual Semiconductor Breaks the Trade-Off\nThe research team discovered that a material called bismuth sulfide appears to offer a way around this limitation. Its unusual electronic structure enables it to absorb light strongly while allowing electrical charges to survive longer. This combination could provide a blueprint for developing more efficient solar cell materials.\n\"One of the longstanding challenges in developing efficient solar-energy materials is that the properties which make a semiconductor very good at absorbing sunlight also tend to make the resulting electrical charges disappear quickly,\" said corresponding author Professor Laura Herz (Department of Physics, University of Oxford). \"Our work shows that this trade-off is not inevitable. By uncovering how an unusual electronic structure can combine strong light absorption with much slower recombination, we have identified a new principle for designing semiconductors that could help us harvest solar energy more efficiently.\"\nTo investigate the material's behavior, the researchers exposed thin films of bismuth sulfide to extremely brief pulses of laser light. They then used a technique known as ultrafast terahertz spectroscopy to track how rapidly the electrical charges disappeared. The experiments covered a wide range of temperatures, from room temperature to conditions approaching absolute zero, the lowest possible temperature.\nA Hidden Electronic Reservoir Preserves Electrical Charges\nCalculations performed by Professor Marina Filip's research group in the Department of Physics helped explain why bismuth sulfide behaves so differently from conventional semiconductors.\nThe material contains two closely spaced pathways between electronic energy levels. The primary pathway is particularly effective at absorbing light, while a second, slightly lower energy pathway is much weaker and allows electrical charges to disappear more slowly.\nBecause the difference in energy between these pathways is so small, the electrical charges spend a considerable amount of time occupying the lower energy states. These states effectively serve as a temporary 'reservoir' that protects the charges from rapid recombination.\nExperimental results supported this explanation. In most semiconductors, cooling the material accelerates the loss of electrical charges. Bismuth sulfide, however, exhibited the opposite behavior. As temperatures dropped, more charges accumulated in the reservoir, reducing the rate at which they disappeared.\nCutting Electrical Charge Loss by 75%\nThe unusual behavior agreed with the researchers' theoretical model of what physicists call a pseudo-direct semiconductor.\nAt room temperature, the team estimates that this electronic arrangement reduces the rate of electrical charge loss by approximately 75% compared with conventional semiconductor materials that absorb light equally strongly.\n\"What makes this discovery particularly exciting is that we are not simply improving an existing semiconductor property but identifying a different way in which semiconductors can behave,\" said Professor Herz. \"Understanding this mechanism gives us a roadmap for discovering and potentially engineering other materials with similarly advantageous properties.\"\nA New Path to More Efficient Solar Panels and Fuels\nThe discovery could have important implications for two areas of solar energy technology.\nIn solar cells, electrical charges that survive longer have a greater chance of being collected and converted into usable electricity. Slowing recombination without compromising light absorption could therefore help address one of the fundamental sources of energy loss in solar power generation.\nThe same mechanism could also benefit technologies designed to produce fuels using sunlight. Preserving electrical charges for longer could give the chemical reactions involved in solar fuel production more time to take place.\nThe researchers' calculations indicate that bismuth sulfide may not be the only material capable of exhibiting this advantageous behavior. By searching existing materials databases, scientists could potentially identify other semiconductors with similar electronic properties. It may also be possible to deliberately engineer materials that exhibit the same characteristics.\nHowever, the researchers emphasize that their discovery demonstrates an underlying physical mechanism, not a completed solar cell. Additional research will be necessary to determine how this unusual electronic behavior can be incorporated into practical solar technologies to improve their performance.\nThe study was conducted through an international collaboration between the University of Oxford and Wuhan University in China. Funding was provided by the UK Engineering and Physical Sciences Research Council (EPSRC), with additional support from the Italian Ministry of University and Research and Oxford Photovoltaics.\nStory Source:\nMaterials provided by University of Oxford. Note: Content may be edited for style and length.\nJournal Reference:\n- Marcello Righetto, Debalina Banerjee, Zhenglin Jia, Joshua R. S. Lilly, Vincent J. -Y. Lim, Snigdha Lal, Siyu Yan, Jae Eun Lee, Jay B. Patel, Michael B. Johnston, Qianqian Lin, Marina R. Filip, Laura M. Herz. Delayed electronâhole recombination in a pseudo-direct semiconductor. Nature, 2026; 659 (8139): 76 DOI: 10.1038/s41586-026-11223-x\nCite This Page:",
+    "autor_fonte": null,
+    "site_fonte": "ScienceDaily",
+    "imagem_url": "https://www.sciencedaily.com/images/1920/inspecting-new-solar-cell.webp",
+    "imagem_arquivo": "imagens/energia_materiais-oxford-scientists-discover-a-material-th.jpg",
+    "imagem_credito": "ScienceDaily",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "ciberseguranca",
+    "candidato": {
+      "id": "a25d6de66725",
+      "titulo": "Malware para Android transmite a tela do celular sem que a vítima perceba",
+      "url": "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
+      "resumo": "Chamado TZRat, programa imita o Chrome e pode roubar senhas e dados financeiros. Malware para Android transmite a tela do celular sem que a vítima perceba",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-02T18:22:42+00:00",
+      "coletado_em": "2026-12-02T22:39:38.756374+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2025/06/tbr-trojan.png",
+      "score": 5.489,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/02/seguranca/malware-para-android-transmite-a-tela-do-celular-sem-a-vitima-saber/",
+        "https://canaltech.com.br/seguranca/novo-virus-para-android-transmite-a-tela-do-celular-ao-vivo-sem-o-usuario-saber/"
+      ]
+    },
+    "texto_fonte": "Resumo IA\n- O TZRat envia imagens da tela em tempo real, sem exibir o aviso de compartilhamento.\n- O aplicativo falso se apresenta como Chrome e pede acesso aos recursos de acessibilidade do Android.\n- A ESET comunicou a descoberta ao Google.\nO TZRat, um novo malware para Android, consegue transmitir a tela de um celular infectado sem aviso de compartilhamento ou pedido de autorização para a transmissão. A empresa de cibersegurança ESET divulgou a descoberta na terça-feira (01/12).\nSegundo a publicação, o software foi encontrado em aparelhos na Romênia e nos Emirados Árabes Unidos entre o fim de setembro e o início de outubro. A Eset classifica a ameaça como um trojan de acesso remoto, ou seja, um programa que permite a terceiros controlar um aparelho infectado à distância.\nO objetivo do malware seria roubar informações financeiras e conseguir registrar o que a vítima digita no aparelho.\nAplicativo falso se passa pelo Chrome\nAtravés de um aplicativo malicioso, o malware imita o navegador do Google e pede que o usuário habilite os serviços de acessibilidade do Android. Com a permissão concedida, o TZRat pode ler textos na tela e interagir com outros apps, segundo a ESET.\nA montagem mostra o que a vítima vê ao abrir o aplicativo. À esquerda está o pedido de acesso. No centro, uma tela de carregamento. À direita aparece uma página, em inglês, para compra de criptomoedas ao terminar a configuração.\nEm outros momentos, o malware pode exibir uma tela falsa de atualização, um aviso de bateria baixa ou uma tela preta enquanto age em segundo plano.\nA ESET suspeita que os responsáveis usem IA para orientar o software. Em fevereiro, a empresa já havia identificado o PromptSpy, malware que recorria ao Gemini para interpretar telas do Android.\nComo se proteger do TZRat?\nA forma como o falso Chrome chegou aos celulares segue desconhecida, mas afirma que o programa circulou fora da Play Store. A empresa compartilhou suas descobertas com o Google, que já oferece proteção contra versões conhecidas do TZRat por meio do Play Protect. O recurso vem ativado por padrão em aparelhos com os serviços do Google Play.\nPara conferir se a verificação está ativa, siga os passos:\n- Abra a Play Store e toque na foto de perfil;\n- Vá até Play Protect e depois Configurações;\n- A opção “Verificar apps com o Play Protect” deve estar ligada. O recurso também pode examinar aplicativos instalados de outras fontes.\nEm caso de suspeita, o Google recomenda verificar se há atualizações de segurança e remover aplicativos desconhecidos. Também vale revisar as permissões dos apps. Outra orientação do Google é buscar ajuda do fabricante ou considerar a restauração do aparelho.",
+    "autor_fonte": "Gabriel Sérvio",
+    "site_fonte": "Mobilon Mídia LTDA",
+    "imagem_url": "https://files.tecnoblog.net/wp-content/uploads/2025/06/tbr-trojan-1536x864.png",
+    "imagem_arquivo": "imagens/ciberseguranca-malware-para-android-transmite-a-tela-do.jpg",
+    "imagem_credito": "Mobilon Mídia LTDA",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://tecnoblog.net/noticias/malware-para-android-transmite-a-tela-do-celular-sem-que-a-vitima-perceba/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  }
+]
