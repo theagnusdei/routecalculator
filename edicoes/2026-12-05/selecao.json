@@ -1,0 +1,760 @@
+{
+  "medicina": [
+    {
+      "id": "f8f0f296de0e",
+      "titulo": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+      "url": "https://medicalxpress.com/news/2026-12-patient-derived-cancer-mirror-drug.html",
+      "resumo": "Researchers at the National Institutes of Health (NIH) have shown that cancer models developed directly from patient tumor tissue responded to various anticancer drugs at rates similar to those observed in human clinical trials. This new analysis provides evidence that NIH's Patient-Derived Models Repository (PDMR) models can yield clinically relevant insights and, ultimately, be useful in the development and testing of effective new cancer therapies.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-04T10:00:06+00:00",
+      "coletado_em": "2026-12-04T13:52:17.754882+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2023/cancer-tumor.jpg",
+      "score": 6.811,
+      "cobertura": [
+        "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials"
+      ]
+    },
+    {
+      "id": "84dddb32e417",
+      "titulo": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+      "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+      "resumo": "Validated preclinical models provide a robust tool to accelerate therapeutic development.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-04T13:52:17.753397+00:00",
+      "imagem_feed": null,
+      "score": 6.5,
+      "cobertura": [
+        "https://medicalxpress.com/news/2026-12-patient-derived-cancer-mirror-drug.html"
+      ]
+    },
+    {
+      "id": "7fea48702d0c",
+      "titulo": "Who participates in clinical trials? The world's wealthy nations",
+      "url": "https://medicalxpress.com/news/2026-12-clinical-trials-world-wealthy-nations.html",
+      "resumo": "When new lifesaving drugs and medical treatments are evaluated in clinical trials, where are the patients actually recruited? A study by researchers in Canada, China and Spain reveals a striking global disconnect: clinical trial participation is overwhelmingly concentrated in wealthy nations, virtually ignoring where the actual burden of disease is highest.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-04T16:40:02+00:00",
+      "coletado_em": "2026-12-04T17:59:04.197274+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/who-participates-in-cl.jpg",
+      "score": 6.403,
+      "cobertura": []
+    },
+    {
+      "id": "f2d73cd51587",
+      "titulo": "STAT+: FDA approves first drug for CNS lymphoma",
+      "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+      "resumo": "The FDA has approved the first drug specifically used to treat primary central nervous system lymphoma — a rare, aggressive cancer.",
+      "fonte": "STAT News",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-04T17:17:37+00:00",
+      "coletado_em": "2026-12-04T17:59:04.197788+00:00",
+      "imagem_feed": "https://www.statnews.com/wp-content/uploads/2025/10/AdobeStock_1421404177-1024x576.jpeg",
+      "score": 6.272,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "ea9d5f36fcaa",
+      "titulo": "Iguana antiviral protein could help humans fight dengue, Zika and yellow fever",
+      "url": "https://phys.org/news/2026-12-iguana-antiviral-protein-humans-dengue.html",
+      "resumo": "Researchers have discovered a new class of virus-fighting proteins in iguanas and other reptiles. One of these proteins reduces dengue virus replication in human cells by a factor of 10,000. This new family of proteins could reveal how viruses that cause dengue, yellow fever and Zika replicate and ultimately help develop new strategies to stop them.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-04T16:40:04+00:00",
+      "coletado_em": "2026-12-04T17:59:04.198524+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/iguana-antiviral-prote.jpg",
+      "score": 5.404,
+      "cobertura": []
+    },
+    {
+      "id": "8bac2a38710e",
+      "titulo": "Free tool uses clues from evolution to check AI predictions of protein shapes",
+      "url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+      "resumo": "Proteins are the tiny machines that do most of the work in living cells, and their shape determines what they do. AI systems such as AlphaFold can now predict those shapes from a protein's sequence, a breakthrough that has transformed biology. But the models don't show their work, which makes it hard for researchers to judge how far to trust a prediction. The new toolkit, called CoEVFold, helps fill that gap.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-04T00:00:06+00:00",
+      "coletado_em": "2026-12-04T13:52:17.756890+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-free-tool-opens-th.jpg",
+      "score": 5.258,
+      "cobertura": []
+    },
+    {
+      "id": "95c5d108f2fc",
+      "titulo": "Newly discovered RNA quality control system keeps mitochondria working",
+      "url": "https://phys.org/news/2026-12-newly-rna-quality-mitochondria.html",
+      "resumo": "Our cells carefully control gene expression, using the instructions in our genes to create proteins that carry out multiple functions throughout the body. This process starts in the nucleus through the production and maturation of messenger RNA (mRNA), which copies genetic instructions from DNA and delivers them to the cell's protein-making machinery.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-03T23:00:01+00:00",
+      "coletado_em": "2026-12-04T13:52:17.756890+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-discovered-quali.jpg",
+      "score": 5.218,
+      "cobertura": []
+    },
+    {
+      "id": "4b6f307d6008",
+      "titulo": "Células da saliva ajudam a investigar a progressão do câncer de boca sem exames invasivos",
+      "url": "https://jornal.usp.br/ciencias/celulas-da-saliva-ajudam-a-investigar-a-progressao-do-cancer-de-boca-sem-exames-invasivos/",
+      "resumo": "Estudo brasileiro analisa proteínas de células imunes uma a uma e revela como o organismo reage ao avanço do tumor; técnica ainda experimental cria base para o acompanhamento futuro da doença",
+      "fonte": "Jornal da USP",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "biologia",
+        "medicina"
+      ],
+      "publicado": "2026-12-04T10:55:55+00:00",
+      "coletado_em": "2026-12-04T13:52:17.777569+00:00",
+      "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/12/20261203_destacada-1024x537.jpg",
+      "score": 5.181,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "80433656c00d",
+      "titulo": "Video Friday: The Robot You’ll Want to Hug",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "resumo": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug”. [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot recreates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.” [ JSK Lab ] Thanks, Kento! Watch as the Ultra Mobility Vehicle (UMV) is powered by a perceptive",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T17:00:01+00:00",
+      "coletado_em": "2026-12-04T17:59:04.199696+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/pink-robot-with-red-arms-sorting-jars-on-shelves-in-a-spice-shop.jpg?id=68826904&width=980",
+      "score": 6.539,
+      "cobertura": []
+    },
+    {
+      "id": "882a29a9d746",
+      "titulo": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "resumo": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T17:37:42+00:00",
+      "coletado_em": "2026-12-04T17:59:04.238096+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+      "score": 5.809,
+      "cobertura": []
+    },
+    {
+      "id": "b0135f8b949e",
+      "titulo": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+      "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
+      "resumo": "A humanoid, AI-powered robot turned heads and raised eyebrows when it strode down New York's packed Fifth Avenue on Thursday.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T11:20:01+00:00",
+      "coletado_em": "2026-12-04T13:52:17.759135+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/other-than-doing-a-cre.jpg",
+      "score": 4.912,
+      "cobertura": []
+    },
+    {
+      "id": "bad782d93438",
+      "titulo": "Irregular spiderweb shape inspires highly sensitive robotic sensor design",
+      "url": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html",
+      "resumo": "Researchers led by the Swiss Federal Technology Institute of Lausanne (EPFL), in collaboration with the University of Bristol in the U.K., have shown that spider webs are not only resilient but can also be powerful transmitters of information because of their shape. The study, published in the journal Advanced Science, used the interconnected, asymmetrical architecture of orb spider webs to design highly accurate sensors for detecting physical shape changes—deformations—caused by touch.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T14:40:06+00:00",
+      "coletado_em": "2026-12-04T17:59:04.200093+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/irregular-shape-of-orb.jpg",
+      "score": 4.701,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "cc0af1fb9e9c",
+      "titulo": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1111598/",
+      "resumo": "Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, libnetpbm-devel, nova, open-vm-tools, perl-CGI, perl-Email-Sender, perl-HTTP-Body, perl-Net-IDN-Encode, perl-SQL-Abstract, pluto, polaris, python-Django, and xrdp), and Ubuntu (aodh, cimg, gdm3, gegl, gstreamer1.0, hplip, ipsec-tools, kamailio, kedpm, libbson-xs-perl, libexif, libfile-find-rule-perl, libgd-perl, libgphoto2, libhtml-parser-perl, libjdom1-java, libjson-xs-perl, libmaxminddb, libpgjava",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-04T14:15:12+00:00",
+      "coletado_em": "2026-12-04T17:59:04.200835+00:00",
+      "imagem_feed": null,
+      "score": 5.162,
+      "cobertura": []
+    },
+    {
+      "id": "6df86d8c2a9a",
+      "titulo": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "resumo": "The weather pattern could push nearly 50 million more people into food insecurity.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-04T14:59:01+00:00",
+      "coletado_em": "2026-12-04T17:59:04.238096+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
+      "score": 5.032,
+      "cobertura": []
+    },
+    {
+      "id": "af0103a0987f",
+      "titulo": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+      "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default. The feature is now supported in all major browsers and has reached Baseline. It ties animations to scroll position or element visibility without JavaScript. Firefox requires a non-zero animation-duration, and native animations do not cover advanced uses such as pinning. By Daniel Curtis",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-04T15:41:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.200348+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/firefox-159-scroll-animations/en/headerimage/generatedHeaderImage-1796381098592.jpg",
+      "score": 4.951,
+      "cobertura": []
+    },
+    {
+      "id": "fda5ad70f42e",
+      "titulo": "Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
+      "url": "https://tecnoblog.net/noticias/lembra-das-conexoes-firewire-elas-estao-sendo-largadas-pelo-windows/",
+      "resumo": "A Microsoft incluiu o conjunto de drivers FireWire (IEEE 1394) na lista de recursos obsoletos do Windows. Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "software",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-04T17:13:36+00:00",
+      "coletado_em": "2026-12-04T17:59:04.214805+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/09/windows-11-26h2.jpg",
+      "score": 4.664,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "b0e6af31d40c",
+      "titulo": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+      "resumo": "Jensen Huang stood in front of the U.S. Senate Banking committee as they investigated the allegations of chip smuggling into China.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-04T14:16:19+00:00",
+      "coletado_em": "2026-12-04T17:59:04.201160+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/KWuz3gxFWkGVHapXjGyBGo-1920-80.jpg",
+      "score": 5.814,
+      "cobertura": [
+        "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+      ]
+    },
+    {
+      "id": "74aae02b1613",
+      "titulo": "Vai trocar de notebook? 2027 deve ter preços até 30% mais altos",
+      "url": "https://canaltech.com.br/hardware/vai-trocar-de-notebook-2027-deve-ter-precos-ate-30-mais-altos/",
+      "resumo": "Vai trocar de notebook? 2027 deve ter preços até 30% mais altos Quem planeja comprar seu notebook no próximo ano deve preparar o bolso. De acordo com o relatório mais recente da consultoria International Data Corporation (IDC), o agravamento da crise global de memórias continuará pressionando a cadeia de suprimentos ao longo dos próximos dois anos, levando a uma nova rodada de reajustes que pode encarecer dispositivos eletrônicos em geral em até 30% em 2027 , algo que já começou nesse ano . O cenário atual já reflete uma escalada severa nos custos de produção iniciada no fim de 2025, impulsionada pela demanda massiva dos data centers de inteligência artificial e nuvem, que hoje absorvem cerca de metade de toda a capacidade global de memórias DRAM e armazenamento NAND. Apenas no quarto trimestre de 2026, o preço médio de venda de PCs e notebooks em nível global subiu 34,8% na comparação anual , com saltos ainda mais expressivos de 60,5% para notebooks Windows distribuídos na América do Norte . Fim dos estoques antigos e queda histórica nas vendas Para 2027, a IDC projeta que o preço médio global dos PCs voltará a subir 15,7% , com o pico de valores acontecendo até o segundo trimestr",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T17:08:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.218674+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/YGtlFeCLGmaOCNVA-CAt19jrvMM=/1200x675/smart/filters:format(webp):quality(85)/6e400e53-8203-424f-b2e3-e300fccc3497.jpg",
+      "score": 5.504,
+      "cobertura": []
+    },
+    {
+      "id": "36fd20141333",
+      "titulo": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+      "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+      "resumo": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-04T14:45:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.201160+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/YZyzJanYmorEVRZ5yxqfwX-1920-80.jpg",
+      "score": 5.359,
+      "cobertura": []
+    },
+    {
+      "id": "f0e0ac9f1d80",
+      "titulo": "Intel Foundry customers mulling equity investments, CFO reveals",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+      "resumo": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-04T15:30:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.201160+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/sc4jMRDcUQARDogxU6vbKM-1920-80.jpg",
+      "score": 4.933,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "adba3b5e5f09",
+      "titulo": "Designing the 'eyes' of NASA's next great space telescope",
+      "url": "https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html",
+      "resumo": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London, Richard Massey of Durham University and their team of astronomers and engineers.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-04T16:10:01+00:00",
+      "coletado_em": "2026-12-04T17:59:04.201835+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/designing-the-eyes-of.jpg",
+      "score": 5.351,
+      "cobertura": []
+    },
+    {
+      "id": "52fe6f243b4e",
+      "titulo": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "url": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
+      "resumo": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-04T14:00:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.202281+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/7zifCvqonMag6rRn5agmXo-1920-80.png",
+      "score": 4.989,
+      "cobertura": [
+        "https://www.techspot.com/news/114830-alien-trilogy-definitive-edition-coming-consoles-pc-2027.html"
+      ]
+    },
+    {
+      "id": "25eda718e260",
+      "titulo": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "resumo": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+      "fonte": "NASA",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-04T17:19:39+00:00",
+      "coletado_em": "2026-12-04T17:59:04.201585+00:00",
+      "imagem_feed": null,
+      "score": 4.926,
+      "cobertura": []
+    },
+    {
+      "id": "742afcab66c0",
+      "titulo": "Novo luxo em viagens: turismo de detox digital transforma a desconexão em experiência",
+      "url": "https://jornal.usp.br/atualidades/novo-luxo-em-viagens-turismo-de-detox-digital-transforma-a-desconexao-em-experiencia/",
+      "resumo": "Já existe um tipo de turismo que oferece destinos e hospedagens, além de condições concretas para o visitante se afastar da internet, das redes sociais e do celular",
+      "fonte": "Jornal da USP",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-04T13:34:39+00:00",
+      "coletado_em": "2026-12-04T17:59:04.211395+00:00",
+      "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/09/20260908_jovemolhandocelular-1024x538.jpg",
+      "score": 4.901,
+      "cobertura": []
+    }
+  ],
+  "quantica": [
+    {
+      "id": "2f6cd0de69b4",
+      "titulo": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
+      "url": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert Einstein. Measuring one particle reveals information about the other, no matter how far apart they are. […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-04T14:13:45+00:00",
+      "coletado_em": "2026-12-04T17:59:04.202571+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/24Tongcang-Li-team.jpg",
+      "score": 6.31,
+      "cobertura": [
+        "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html"
+      ]
+    },
+    {
+      "id": "cf1a2b0edd91",
+      "titulo": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
+      "url": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
+      "resumo": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no matter how far apart they are.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-04T14:20:09+00:00",
+      "coletado_em": "2026-12-04T17:59:04.202900+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/room-temperature-spook.jpg",
+      "score": 6.17,
+      "cobertura": [
+        "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/"
+      ]
+    },
+    {
+      "id": "ba16fb080646",
+      "titulo": "Florida State University Opens Quantum Networking Testbed",
+      "url": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
+      "resumo": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as FSU-QNet and describes it as the first multi-node, heterogeneous quantum networking testbed in Florida. According […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-04T15:26:56+00:00",
+      "coletado_em": "2026-12-04T17:59:04.202571+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_20-25.png",
+      "score": 4.928,
+      "cobertura": []
+    },
+    {
+      "id": "e67c7a4ca961",
+      "titulo": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+      "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
+      "resumo": "Insider Brief PRESS RELEASE — IBM (NYSE: IBM) strongly supports the NSA‘s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway. The work to replace cryptography must start now, […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-04T13:10:26+00:00",
+      "coletado_em": "2026-12-04T13:52:17.762760+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-04_18-09.png",
+      "score": 4.715,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "e16e6ad1fc3c",
+      "titulo": "Best Chromebooks 2026: Top picks for work, school, and more",
+      "url": "https://www.pcworld.com/article/608636/best-chromebooks.html",
+      "resumo": "A laptop doesn’t need to do everything to be useful, you know. That’s the Chromebook in a nutshell. It keeps most of the experience inside a browser, which leaves behind the complexity that comes with a Windows PC. They can be remarkably quick, straightforward, and easy to live with. For this roundup, we focused on the models that deliver that experience without making big compromises on speed and battery life. Every laptop here was tested hands-on. If you’d rather step outside Google’s ecosystem, PCWorld has a separate roundup of the best Windows laptops . And if you’re curious where Chromebooks are headed next, check out this deep dive into the new AI-powered Googlebooks. Why you should trust us: It’s in our name! PCWorld prides itself on laptop experience and expertise. We’ve been covering PCs since 1983, and we now review more than 70 laptops every year. All of the picks below have been personally tested and vetted by our experts, who’ve applied not only performance benchmarks but rigorous usability standards. We’re also committed to reviewing PC laptops at every price point to help you find a machine that matches your budget. Asus Chromebook Plus CX34 – Best overall Chromebook",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-04T17:00:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.203521+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/10/608636-0-92485900-1793381427-ports.jpg?quality=50&strip=all",
+      "score": 6.589,
+      "cobertura": []
+    },
+    {
+      "id": "3ede32db99b8",
+      "titulo": "Alien Trilogy: Definitive Edition is coming to consoles and PC in 2027",
+      "url": "https://www.techspot.com/news/114830-alien-trilogy-definitive-edition-coming-consoles-pc-2027.html",
+      "resumo": "Alien Trilogy was developed by Probe Entertainment, published by Acclaim Entertainment, and launched on the Sony PlayStation, Sega Saturn, and MS-DOS way back in 1996. It is based on the first three movies in the franchise, and the remaster will be no different. Read Entire Article",
+      "fonte": "TechSpot",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-04T17:03:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.207375+00:00",
+      "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-04-ts3_thumbs-542.jpg",
+      "score": 5.795,
+      "cobertura": [
+        "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027"
+      ]
+    },
+    {
+      "id": "9fc8794a78a7",
+      "titulo": "Backbone’s new free app lets you stream PC games to your phone or TV",
+      "url": "https://www.pcworld.com/article/3306526/new-free-app-lets-you-stream-pc-games-to-your-mobile.html",
+      "resumo": "Accessories manufacturer Backbone, best known for its gaming controllers , is launching a new service for streaming PC games. Called PC Remote Play , it lets you play your computer’s gaming library on other screens around your home. With PC Remote Play, the games run locally on your computer while the video and audio stream to another device. To get started with this service, first you’ll need to install Backbone’s software on your Windows computer. Next, connect it to the app on the device you want to play on. Game libraries from platforms including Steam, Xbox, the Epic Games Store, and GOG are automatically recognized. You can also manually add other games. The service supports up to 4K resolution at 120 frames-per-second on compatible devices. The computer must be equipped with a graphics card from AMD or Nvidia, as Intel graphics solutions are not supported. PC Remote Play is launching first in beta. It’ll support platforms like Android and Roku. Support for Android TV and Samsung TVs is in the pipeline. Unlike traditional cloud gaming services, the games run on your own hardware rather than external servers. PC Remote Play is free of charge and requires no paid subscription. ",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-04T17:05:58+00:00",
+      "coletado_em": "2026-12-04T17:59:04.203521+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3306526-0-05671200-1796403969-4_73e932.png",
+      "score": 5.6,
+      "cobertura": []
+    },
+    {
+      "id": "74aae02b1613",
+      "titulo": "Vai trocar de notebook? 2027 deve ter preços até 30% mais altos",
+      "url": "https://canaltech.com.br/hardware/vai-trocar-de-notebook-2027-deve-ter-precos-ate-30-mais-altos/",
+      "resumo": "Vai trocar de notebook? 2027 deve ter preços até 30% mais altos Quem planeja comprar seu notebook no próximo ano deve preparar o bolso. De acordo com o relatório mais recente da consultoria International Data Corporation (IDC), o agravamento da crise global de memórias continuará pressionando a cadeia de suprimentos ao longo dos próximos dois anos, levando a uma nova rodada de reajustes que pode encarecer dispositivos eletrônicos em geral em até 30% em 2027 , algo que já começou nesse ano . O cenário atual já reflete uma escalada severa nos custos de produção iniciada no fim de 2025, impulsionada pela demanda massiva dos data centers de inteligência artificial e nuvem, que hoje absorvem cerca de metade de toda a capacidade global de memórias DRAM e armazenamento NAND. Apenas no quarto trimestre de 2026, o preço médio de venda de PCs e notebooks em nível global subiu 34,8% na comparação anual , com saltos ainda mais expressivos de 60,5% para notebooks Windows distribuídos na América do Norte . Fim dos estoques antigos e queda histórica nas vendas Para 2027, a IDC projeta que o preço médio global dos PCs voltará a subir 15,7% , com o pico de valores acontecendo até o segundo trimestr",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T17:08:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.218674+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/YGtlFeCLGmaOCNVA-CAt19jrvMM=/1200x675/smart/filters:format(webp):quality(85)/6e400e53-8203-424f-b2e3-e300fccc3497.jpg",
+      "score": 5.504,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "977b13d55e77",
+      "titulo": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "resumo": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, they’ve paid the same amount of attention to security issues with their software as their competitors: approximately zero. I’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute ’s Computer Emergency Response Team (SEI CERT), I have found 7 ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T14:00:01+00:00",
+      "coletado_em": "2026-12-04T17:59:04.208774+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/photo-of-giant-ads-for-anthropic-loom-over-people-sitting-on-steps-outside-in-times-square.jpg?id=68770548&width=980",
+      "score": 6.739,
+      "cobertura": []
+    },
+    {
+      "id": "47c06f0ffb2b",
+      "titulo": "AI Safety Has a Lot to Learn From Aviation",
+      "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "resumo": "In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej Karpathy listed “thoughts, tips and tricks” for “trying to understand the outputs of language models.” Among the tricks, Karpathy said he told large language models (LLMs) he was working with to answer prompts using a constrained form of English called ASD-STE100 . ASD-STE100 is a version of Simplified Technical English, a specialized language that didn’t originate in an AI lab: It was created to keep air travel safe. It was developed in the 1980s for aircraft maintenance and repair manuals in order to prevent potentially fatal misunderstandings. Karpathy, a co-founder of OpenAI who now works on LLM training at Anthropic, argues that because Simplified Technical English has only 900 words and strict rules for short sentences and logical grammar, it makes the AI produce text that is more easily understandable. Some coders took up the idea. For example, Dustin Yuchen Teng, a coder based in Bangkok, created a Claude Code skill that translates an AI agent’s output into ASD-STE100 , so that another agent can be sure about what it means. “The same rules that keep a mechanic from misreading a torque spec keep a downstream a",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-03T16:00:02+00:00",
+      "coletado_em": "2026-12-04T13:52:17.773716+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/airplane-over-circular-eye-shape-with-binary-numbers.jpg?id=68742040&width=980",
+      "score": 5.596,
+      "cobertura": []
+    },
+    {
+      "id": "8cdcf338a6fa",
+      "titulo": "OpenAI solved a huge problem in computer science and didn’t even notice",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "biologia",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T14:00:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.236739+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
+      "score": 5.439,
+      "cobertura": []
+    },
+    {
+      "id": "16b402df928c",
+      "titulo": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "resumo": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-03T22:00:00+00:00",
+      "coletado_em": "2026-12-04T13:52:17.773415+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
+      "score": 5.431,
+      "cobertura": [
+        "https://medicalxpress.com/news/2026-12-ai-pregnancy-complications.html"
+      ]
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "122e315a5091",
+      "titulo": "Can a Planet X2 explain the oddities of the outer solar system?",
+      "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+      "resumo": "Astronomers’ latest idea for a planet hiding in the outer solar system and messing with objects’ orbits is a relatively small world dubbed Planet X2.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-04T14:00:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.237689+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_MB_PlanetX2_main.jpg?w=800",
+      "score": 5.589,
+      "cobertura": []
+    },
+    {
+      "id": "a1a8542f17e3",
+      "titulo": "Europe's clean energy transition could increase blackout risks, but those risks can be mitigated by securing the grid",
+      "url": "https://techxplore.com/news/2026-12-europe-energy-transition-blackout-mitigated.html",
+      "resumo": "Wind turbines and solar panels are key to a clean energy future, but generating greener electricity is only half of the challenge. Reporting in the journal Joule, researchers found that Europe's power grid could become more vulnerable to blackouts as it approaches zero carbon emissions. But an investment of €1.1 billion to €2.5 billion annually in power grid stability and transmission infrastructure could reduce the risks.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-04T16:00:11+00:00",
+      "coletado_em": "2026-12-04T17:59:04.210108+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/flashlight.jpg",
+      "score": 5.334,
+      "cobertura": []
+    },
+    {
+      "id": "045df8d9ea2d",
+      "titulo": "Hydrogen planes could avoid contrails as well as CO2 emissions",
+      "url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "Contrails from jet engines play a part in heating the planet, but models suggest hydrogen-powered planes would reduce this warming impact by two-thirds",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "energia_materiais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T12:00:00+00:00",
+      "coletado_em": "2026-12-04T13:52:17.814342+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322781210.jpg",
+      "score": 4.765,
+      "cobertura": []
+    },
+    {
+      "id": "36c135b46433",
+      "titulo": "Brasileiro lidera estudo internacional sobre possível novo planeta além de Netuno",
+      "url": "https://olhardigital.com.br/2026/12/04/ciencia-e-espaco/brasileiro-lidera-estudo-internacional-sobre-possivel-novo-planeta-alem-de-netuno/",
+      "resumo": "Estudo liderado por brasileiro propõe um novo planeta além de Netuno para explicar órbitas extremas de objetos gelados nos confins do Sistema Solar O post Brasileiro lidera estudo internacional sobre possível novo planeta além de Netuno apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-04T16:05:38+00:00",
+      "coletado_em": "2026-12-04T17:59:04.213370+00:00",
+      "imagem_feed": null,
+      "score": 4.743,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "a6c6a229c51c",
+      "titulo": "Mercado Livre nega vazamento massivo de dados de clientes",
+      "url": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
+      "resumo": "Posts no X/Twitter alegavam exposição de dados pessoais e CVV de cartões. Empresa diz que acusações são falsas. Mercado Livre nega vazamento massivo de dados de clientes",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-04T15:43:36+00:00",
+      "coletado_em": "2026-12-04T17:59:04.214805+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-meli_tb.png",
+      "score": 4.505,
+      "cobertura": []
+    },
+    {
+      "id": "40e818720769",
+      "titulo": "Diretora deixa escapar quando estreia a 2ª temporada do spin-off de Game of Thrones",
+      "url": "https://canaltech.com.br/entretenimento/diretora-deixa-escapar-quando-estreia-a-2-temporada-do-spin-off-de-game-of-thrones/",
+      "resumo": "Diretora deixa escapar quando estreia a 2ª temporada do spin-off de Game of Thrones O Cavaleiro dos Sete Reinos chegou ao streaming no começo de 2026 conquistando o coração dos fãs da obra de George R.R. Martin. Com a segunda temporada já confirmada, parece que a data de estreia do próximo capítulo finalmente foi revelada. Isso porque a diretora Andrea Harkin deixou escapar em seu site a previsão de lançamento da segunda temporada da série. Segundo o Polygon, a informação já foi excluída da página, mas não antes dos fãs descobrirem que a estreia pode estar prevista para fevereiro de 2027. Apesar do vazamento ter deixado os entusiastas da franquia animados, vale ressaltar que a informação ainda não é oficial . A HBO não se pronunciou a respeito da estreia do segundo ano de O Cavaleiro dos Sete Reinos até o momento. Caso a previsão se concretize, a segunda temporada do spin-off de Game of Thrones estrearia na HBO Max e na HBO pouco mais de um ano depois do lançamento do primeiro capítulo do programa. O que esperar da temporada 2 de O Cavaleiro dos Sete Reinos Adaptação dos contos de Dunk e Egg, assinados por George R.R. Martin, O Cavaleiro dos Sete Reinos estreou no começo de 2026 pa",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-04T16:34:00+00:00",
+      "coletado_em": "2026-12-04T17:59:04.218674+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/-yqxxx4_kn1JFQf8qzLO6kKrWoc=/1200x675/smart/filters:format(webp):quality(85)/6b021ecd-79ac-46d0-9c8a-322364749fcd.jpg",
+      "score": 4.443,
+      "cobertura": []
+    },
+    {
+      "id": "65223d38a37f",
+      "titulo": "CEO da Nvidia admite que chips da empresa são contrabandeados",
+      "url": "https://tecnoblog.net/noticias/ceo-da-nvidia-admite-que-chips-da-empresa-sao-contrabandeados/",
+      "resumo": "Jensen Huang reconheceu “vazamentos” na cadeia de distribuição, mas nega ter conhecimento de participação da Megaspeed nos desvios. CEO da Nvidia admite que chips da empresa são contrabandeados",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca",
+        "hardware"
+      ],
+      "publicado": "2026-12-03T20:28:38+00:00",
+      "coletado_em": "2026-12-04T13:52:17.782307+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/03/gdoh4382-scaled-1-edited.jpg",
+      "score": 3.327,
+      "cobertura": []
+    },
+    {
+      "id": "47ae8741032d",
+      "titulo": "Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6",
+      "url": "https://canaltech.com.br/games/vazamento-revela-quanto-a-rockstar-pagou-por-musica-nas-radios-de-gta-6/",
+      "resumo": "Vazamento revela quanto a Rockstar pagou por música nas rádios de GTA 6 A Rockstar pode ter gasto até US$ 16 milhões com mais de 800 músicas pré-existentes para as rádios de GTA 6 . É o que diz Robert Levine, jornalista do The Ankler, que afirma ser este o maior projeto de licenciamento musical já feito . O jornalista, que acompanha a indústria há quase 20 anos, obteve acesso a uma tabela de preços de licenciamento musical da Rockstar e conversou com cerca de uma dúzia de executivos de edição e licenciamento de músicas. Segundo ele, a produtora de GTA 6 teria desembolsado entre US$ 11 milhões e mais de US$ 16 milhões para licenciar as centenas de músicas que estão divididas em mais de 20 estações de rádio dentro do jogo. Levine também destaca que o valor não inclui a trilha sonora original do jogo nem GTA 6 The Album. O documento que o jornalista acessou basicamente \"coloca um preço na carreira de um artista”. A conta de quanto a Rockstar pagou por cada música foi baseada no álbum mais vendido da carreira do artista . A produtora, então, dobra o valor e divide uma parte com o artista e outra com a gravadora. Por exemplo, se o álbum mais vendido do artista for ouro (500 mil cópias v",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-03T23:20:00+00:00",
+      "coletado_em": "2026-12-04T13:52:17.786978+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/6iFs8EdnoPvBXiFbFUaVyGiFDiE=/1200x675/smart/filters:format(webp):quality(85)/63e75796-2f60-4902-8c1a-9d0340ee06bc.jpg",
+      "score": 3.281,
+      "cobertura": []
+    }
+  ]
+}
