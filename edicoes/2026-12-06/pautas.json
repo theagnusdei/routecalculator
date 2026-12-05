@@ -1,0 +1,384 @@
+[
+  {
+    "categoria": "medicina",
+    "candidato": {
+      "id": "37f4fb655184",
+      "titulo": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "resumo": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-05T17:50:11+00:00",
+      "coletado_em": "2026-12-05T18:00:12.860502+00:00",
+      "imagem_feed": null,
+      "score": 6.381,
+      "cobertura": []
+    },
+    "texto_fonte": "Nearly 10,000 patients reveal what really works for knee arthritis pain\n- Date:\n  December 5, 2026\n- Source:\n  PLOS\n- Summary:\n  An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.\n- Share:\nSome of the most effective ways to relieve knee osteoarthritis pain may also be among the simplest. A large analysis of nearly 10,000 patients found that knee braces, water-based therapy, and exercise were the most promising treatments that do not involve medication. Surprisingly, these accessible approaches performed better than several more technologically advanced therapies.\nThe findings were published on June 18, 2025, in the open-access journal PLOS One by Yuan Luo of the First People's Hospital of Neijiang, China, and colleagues.\nKnee osteoarthritis (KOA) is a widespread and often debilitating joint condition that affects millions of older adults. It develops as cartilage and other structures within the knee joint undergo gradual deterioration, leading to pain, stiffness, and difficulty moving. Over time, even everyday activities such as walking, climbing stairs, and standing up from a chair can become challenging.\nAnti-inflammatory medications are commonly used to manage these symptoms. However, they can also increase the risk of digestive complications, including stomach ulcers and bleeding, as well as cardiovascular problems. Finding effective alternatives that do not rely on medication could therefore have significant benefits for patients.\nComparing 12 Drug-Free Treatments for Knee Arthritis\nTo determine which approaches offer the greatest benefits, the researchers analyzed data from 139 clinical trials involving nearly 10,000 participants. Their investigation compared 12 different treatments, including laser therapy, electrical stimulation, knee braces, shoe insoles, kinesiology tape, water-based therapy, exercise, and therapeutic ultrasound.\nThe researchers used a statistical approach known as a network meta-analysis. Unlike a traditional meta-analysis, which typically combines studies comparing the same treatments, this method allows researchers to evaluate multiple therapies simultaneously, even when some have not been directly compared in individual clinical trials.\nBy bringing together this extensive body of evidence, the team was able to rank the treatments according to their effectiveness in reducing pain, improving physical function, and relieving joint stiffness.\nThree Simple Therapies Rise to the Top\nKnee braces emerged as the strongest overall performer, ranking highly across most measures of effectiveness. They helped reduce pain, improve physical function, and ease stiffness. Depending on their design, knee braces can provide additional joint stability and redistribute pressure away from affected areas of the knee.\nHydrotherapy, which involves performing exercises or receiving therapeutic treatments in warm water, was particularly effective at relieving pain. Water provides buoyancy, reducing the amount of weight placed on the knee joint while allowing patients to move and exercise with less discomfort. Its natural resistance can also help strengthen muscles, while warmth may ease joint stiffness.\nGeneral exercise also produced consistent improvements in both pain and physical function. Strengthening the muscles surrounding the knee can help support the joint, while regular movement can improve flexibility and maintain mobility.\nSome more technologically advanced interventions, including high-intensity laser therapy and shock wave therapy, also demonstrated benefits. However, therapeutic ultrasound consistently ranked lowest in effectiveness among the approaches examined.\nCould Simpler Treatments Reshape Knee Arthritis Care?\nAlthough the findings are encouraging, the researchers emphasize that the rankings should be interpreted with some caution. Differences in trial design, relatively small sample sizes in some studies, and variations in how long patients received treatment may have affected the precision of the results.\nNevertheless, the analysis highlights the potential of physical therapies to help manage knee osteoarthritis without exposing patients to the gastrointestinal and cardiovascular risks associated with anti-inflammatory medications.\nThe researchers recommend that future studies investigate whether combining different therapies could provide even greater clinical benefits. They also call for research into the cost-effectiveness of these approaches to help determine which treatments offer the greatest value for patients and healthcare systems.\nThe authors add: \"Knee braces, hydrotherapy, and exercise are the most effective non-drug therapies for knee osteoarthritis. They reduce pain and improve mobility without the gastrointestinal or cardiovascular risks linked to common pain medications. Patients and clinicians should prioritize these evidence-based options.\"\n\"Our analysis of nearly 10,000 patients reveals that simple, accessible therapies like knee bracing and water-based exercise outperform high-tech options like ultrasound. This could reshape clinical guidelines to focus on safer, lower-cost interventions.\"\nStory Source:\nMaterials provided by PLOS. Note: Content may be edited for style and length.\nJournal Reference:\n- Xiao Chen, Yuanhe Fan, Hongliang Tu, Yuan Luo. Clinical efficacy of different therapeutic options for knee osteoarthritis: A network meta-analysis based on randomized clinical trials. PLOS One, 2025; 20 (6): e0324864 DOI: 10.1371/journal.pone.0324864\nCite This Page:",
+    "autor_fonte": null,
+    "site_fonte": "ScienceDaily",
+    "imagem_url": "https://www.sciencedaily.com/images/1920/knee-joint-pain-woman.webp",
+    "imagem_arquivo": "imagens/medicina-nearly-10-000-patients-reveal-what-reall.jpg",
+    "imagem_credito": "ScienceDaily",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "biologia",
+    "candidato": {
+      "id": "a68489963c75",
+      "titulo": "New tool reveals what happens when ribosomes lose one protein at a time",
+      "url": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html",
+      "resumo": "The ribosome is the unsung hero of the cell. It's a biological machine made up of more than 80 components that reads the genetic instructions carried by messenger RNA and uses them to build the thousands of different proteins that carry out the work of the body—from ferrying oxygen in your blood to fighting off infections to digesting your food.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-04T23:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.862563+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tool-reveals-what.jpg",
+      "score": 5.217,
+      "cobertura": []
+    },
+    "texto_fonte": "New tool reveals what happens when ribosomes lose one protein at a time\nGet Instant Summarized Text (GIST)\ndTAG rapidly removes individual ribosomal proteins with less cellular disruption than siRNA. RPL29 depletion had little effect on translation or ribosome structure, whereas RPL24 depletion halved protein synthesis and increased ribosome production and clearance. Tracking newly made RPL24 indicated that it can rejoin existing ribosomes.\nThis summary was automatically generated using AI. Full disclaimer\nThe ribosome is the unsung hero of the cell. It's a biological machine made up of more than 80 components that reads the genetic instructions carried by messenger RNA and uses them to build the thousands of different proteins that carry out the work of the body—from ferrying oxygen in your blood to fighting off infections to digesting your food.\nIndividual cells in the human body can contain as many as 10 million ribosomes—but despite being fundamental to life, there's still a lot we don't know about these critical organelles. What does each of the 80 individual proteins that make up the structure of a ribosome do? Are some ribosomal proteins more essential than others? Can defective ribosomes be repaired? Are ribosomes passive players, translating whichever RNAs come their way, or do they specialize in making certain proteins?\nA new tool developed by a research team from Memorial Sloan Kettering Cancer Center (MSK) is helping to answer these decades-old questions. A precision approach developed in the lab of chemical biologist Heeseon An, Ph.D., at MSK's Sloan Kettering Institute allows scientists to tag and remove individual proteins that make up a ribosome—while minimizing broader disruptions to the cell caused by current methods.\nThe study—led by Ersilia Barin, Ph.D., a former graduate student in the lab now conducting research at the European Institute of Oncology in Milan—could help scientists answer fundamental questions about the ribosome and shed new light on diseases caused by defective ribosomes, as well as their role in cancer.\n\"You might think that after decades of research, we would have a pretty complete picture of how ribosomes work,\" An says. \"But there are still many questions about the individual roles of the many proteins that they're made of, and about how they function. Our goal was to develop a method that could help provide some answers.\"\nTheir technique, which was published Dec. 4 in Nature Chemical Biology, could also be used to study other large protein complexes that are important in health and disease, the researchers note.\nWhy a new precision approach is needed to improve on siRNA\nAt the heart of a ribosome lie four ribosomal RNAs that do the chemical work of building proteins. They sit in the middle of a lumpy ball of ribosomal proteins (r-proteins) that play various structural and functional roles.\nTo understand the contributions of each of those 80 individual r-proteins, scientists have traditionally relied on a genetic tool called small interfering RNA (siRNA) that can block a cell from producing a specific protein.\nBut the technique turns out to be a pretty blunt instrument. The approach takes two to three days to work, during which time the changes can throw a cell into chaos.\n\"There can be so much collateral damage that it's not clear which changes were caused by the missing ribosomal protein and which were caused by something else,\" An says.\nThe new study quantified this problem. When the team used siRNA to remove a single ribosomal protein called RPL24, nearly a third of all proteins in the cell changed—and 39 r-proteins were reduced, indicating widespread disruption to ribosome production.\n\"This is why a precision approach is needed,\" An says.\nFrom sledgehammer to scalpel: removing one r-protein at a time\nThe An Lab's approach uses a chemical tagging system called dTAG—adapted from existing chemical biology tools—to label individual r-proteins. Then, when a drug is added, the tag works like a homing beacon, guiding the cell's protein disposal machinery directly to that protein and destroying it in just a few hours.\nThe team demonstrated that the dTAG system avoids the broader disruption caused by the standard siRNA approach, allowing individual r-proteins to be targeted with newfound accuracy.\n\"By removing the protein so quickly, we are able to ask—for the first time—what happens to a ribosome when you just remove this piece or that piece, without throwing the whole cell into chaos,\" An says.\nA tale of two r-proteins: RPL29 and RPL24\nTo showcase the utility of the new approach, An's team focused on two ribosomal proteins: RPL29 and RPL24. And they showed just how different the functional contributions of individual r-proteins can be.\nRemoving RPL29 had almost no effect. The ribosomes kept working normally, protein production was unchanged, and high-resolution imaging showed the ribosome's overall structure remained intact.\n\"We were a bit shocked that there was almost no change in global translation or in the structure,\" An recalls. \"We thought all 80 ribosomal proteins would be important for holding the ribosomal RNAs together, so they don't fall apart. And that raises more questions, like, 'Why is this protein there then? Why did it evolve to be in that place?'\"\nRemoving RPL24, however, was far more dramatic. The protein sits at the junction between the two halves of the ribosome, and without it, the two halves have trouble functioning together. Removing RPL24 caused the ribosome's protein production to be cut in half. It also led the cell to launch a sweeping emergency response—ramping up production of new ribosomes while simultaneously clearing away the defective ones at an accelerated rate.\nAnd yet even these results came with a surprise.\n\"Even without that very critical piece, the ribosomes are still able to make proteins,\" An says.\nRibosome, heal thyself\nPerhaps the most intriguing finding came when the researchers asked whether a defective ribosome can be repaired. The question had been raised before in studies of neurons—brain cells that don't divide and whose long-lasting ribosomes can persist for more than a week.\n\"Cells that divide quickly to make new cells might not need a repair mechanism, but it makes sense that long-lasting neurons might,\" An says. \"But without precise tools, it's hard to know for certain.\"\nBy using a labeling system that can distinguish old ribosomes from newly built ones, the team briefly paused RPL24 production, then tracked where new copies of RPL24 ended up. Their results support what scientists have long suspected—that new copies of the protein can slot into an existing ribosome, patching the missing piece.\nAn hopes the new tool will also help answer the obvious follow-up questions about how these repairs get made and what other players are involved.\nBuilding a tool for scientific discovery\nAn is careful to frame the study not as providing definitive answers, but as a starting point for the broader scientific community to deepen the understanding of the ribosome—and help resolve some of the burning questions and controversies in the field. Moreover, the approach pioneered at MSK could also be used to study the individual components of other large, important molecular machines.\nThe team was also upfront about what didn't work. They tested their tagging system on more than 30 ribosomal proteins and in different cell lines, and the system didn't work in every case.\nFor An, that transparency is a point of pride when there can be pressure to present a single clean storyline instead of the often messy reality of scientific research.\n\"I first got interested in studying how ribosomes are degraded as a postdoc,\" An says. \"And when I started my own lab at MSK, I knew I wanted to push further and ask what these individual proteins actually do. Six years later, we have a powerful new tool to share with the scientific community.\"\nPublication details\nErsilia Barin et al., Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome, Nature Chemical Biology (2026). DOI: 10.1038/s41589-026-02405-9",
+    "autor_fonte": "Ian Demsky",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/new-tool-reveals-what.jpg",
+    "imagem_arquivo": "imagens/biologia-new-tool-reveals-what-happens-when-ribos.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "robotica",
+    "candidato": {
+      "id": "80433656c00d",
+      "titulo": "Video Friday: The Robot You’ll Want to Hug",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "resumo": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug.” [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot re-creates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.” [ JSK Lab ] Thanks, Kento! Watch as the Ultra Mobility Vehicle (UMV) is powered by a percepti",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T17:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.864481+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/pink-robot-with-red-arms-sorting-jars-on-shelves-in-a-spice-shop.jpg?id=68826904&width=980",
+      "score": 5.122,
+      "cobertura": []
+    },
+    "texto_fonte": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.\nHumanoids 2026: 6–9 December 2026, SANTA CLARA, CA\nEnjoy today’s videos!\nVerne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug.”\n[ Verne ]\nThanks, Simon!\nFrom Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot re-creates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.”\n[ JSK Lab ]\nThanks, Kento!\nWatch as the Ultra Mobility Vehicle (UMV) is powered by a perceptive, autonomous racing pipeline. A single reinforcement-learning policy handles control and local navigation, guided by a semantic elevation map (SemMap) that is built in real time from a stereo camera and lidar. This approach enables the UMV to dynamically balance and navigate sharp curves, rock beds, tabletop drops, and steep mountain bike trail descents.\nFifty million boxes—that’s how many cases Stretch robots have unloaded from trailers and shipping containers since it first commercially deployed in 2022. Behind that number are thousands of trucks, a lot of hot summer days, and a few years of learnings you can get only on a real dock.\n[ Boston Dynamics ]\nI like this Japanese tomato picking robot because it was developed by a company that grows tomatoes in an effort to solve its own problem, and is now expanding to other farms.\n[ Tokuiten ]\nThanks, Martin!\nIs the real challenge of robots walking on sand the walking, or the getting the sand out of the robot afterward?\n[ PAL Robotics ]\nThanks, Luca!\nThis fall, Memo moved into homes he’s never seen before and worked out of the box with 99.8% autonomy.\n[ Sunday Robotics ]\nPicking up a soft, fragile object, like a strawberry, is very hard for robots—it is difficult to design robot fingertips that have high sensitivity, the ability to sense a broad range of forces, and a flexible surface. A new approach uses inflation to provide the right amount of flex while using a visual trick to measure force with very high sensitivity.\nThe surface of the sensor contains two layers with very fine stripes, oriented at an angle to one another, creating a visual effect called a Moiré pattern—the weird, wavy lines that can appear in a photo or video of someone wearing stripes. The presentation of that pattern enables the team to measure the inner pressure experienced by the sensor and the outline of the contact surface with the object. The prototype robot skin can detect the weight of a sticky note and identify the region in contact with an object, with an error of about the width of a human hair. The team applied their skin to a $50 LEGO robot, enabling it to pick up a strawberry without crushing it. The skin can also sense the growing weight of a glass filling with water, enabling the robot to automatically tighten its grip.\n[ MoiréSkin ]\nThanks, Kate!\nEnhanced capability through cooperation is something that robots need more of.\n[ CoTAMP ] from [ KAIST Robotics and Artificial Intelligence Lab ]\nHere’s a concept for an assistive robot that I’m not sure I’ve seen before: It’s wearable, but also autonomous and mobile once you put it down.\nThanks, Kate!\nToday, at the AI Journey conference, a performance of “The Frog Princess” premiered, featuring Sber’s robot, Yuni, on the ice alongside Olympic champion Anna Shcherbakova.\n[ Sber Robotics ]\nThe future of drone delivery.\n[ UZH RPG ]\nWith SwapBot, we turn everyday tools into portable, sensorized end-effectors, enabling humans to demonstrate skills naturally in the wild. Together with Tactile-as-Action (TAS), we teach robots to predict both tool motion and future tactile interactions, translating these predictions into contact-aware robot actions.\n[ SwapBot ]\nLook, bears are SCARY, alright?!\n[ Unitree ]\nThe world’s first humanoid robot to rappel. Finally!\n[ UBTECH Robotics ]\nAndrea Thomaz is the CEO and cofounder of Diligent Robotics, creators of Moxi—a roaming robot designed to navigate crowded hospital hallways and automate routine logistics, giving clinical staff more time for patient care. Each episode, Waymo AI distinguished engineer Vincent Vanhoucke invites a new AI expert to join him for coffee and an insightful backseat conversation in between.\n[ Waymo ]",
+    "autor_fonte": "Evan Ackerman",
+    "site_fonte": "IEEE Spectrum",
+    "imagem_url": "https://spectrum.ieee.org/media-library/image.jpg?id=68826904&width=1200&height=600&coordinates=0%2C200%2C0%2C200",
+    "imagem_arquivo": "imagens/robotica-video-friday-the-robot-youll-want-to-hug.jpg",
+    "imagem_credito": "IEEE Spectrum",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "software",
+    "candidato": {
+      "id": "75bb16e64d32",
+      "titulo": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-05T12:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.865551+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg",
+      "score": 4.614,
+      "cobertura": []
+    },
+    "texto_fonte": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium.\nAccording to Google, ABFS grants significant improvements on Android's codebase, reducing checkout times from ~36 minutes to under 8 seconds and full build times from ~80 minutes to just over 2 minutes.\nABFS makes building Android fast by replacing massive local source checkouts with a virtual, content-addressable filesystem (CASFS). ABFS streams files on demand only when a build actually touches them and utilizes shared build caching to help eliminate redundant downloads and compilation.\nBeyond checkout and build speedups, ABFS enables parallel agentic workflows, which often requires duplicating substantial amount of work and improves shared cache reuse across CI and developers workspaces.\nBecause ABFS does lazy loading and local cache deduplication, developers and their agents can now mount multiple concurrent Android workspaces on a single machine, benefit from a shared local build cache, and achieve massive scale in development time.\nABFS combines CASFS, a custom Linux kernel module, with local caching daemons and server-side infrastructure to stream source files on demand only when needed, eliminating the need to download entire repositories upfront.\nAt the core of ABFS, CASFS exposes Git SHA content hashes via extended attributes. Thanks to this approach, checking out a directory requires only downloading its metadata, while file contents are downloaded when accessed. CASFS implements Git's object model natively, so all repo operations work transparently.\nAnother key mechanism in ABFS is two-phase caching through Ninja-go, which enables developers and CI systems to reuse previous build artifacts across multiple workspaces and AI coding agents:\nCASFS can also tap build processes. Tapping records every file actually read, written, or deleted into lists called patches, which are stored alongside cached build outputs. Ninja-go replaces timestamp checks with two-phase content-addressable caching.\nThe first phase hashes the build command, environment, and declared input files to identify potentially reusable build results. The second verifies that files actually read during the original build match the current filesystem state before using cached results. If there is a mismatch, ABFS rejects the stale candidate and reruns the step to preserve clean-build correctness.\nCommenting on the announcement on LinkedIn, Hopsworks CEO Jim Downling noted that:\nAfter Git on S3 this summer by Cursor, the trend has started of rewriting systems software to handle the massively increased codebases enabled by coding agents.\nAter.tech CTO Vladimir Churyukin expressed his concern that \"content addressing is a huge bottleneck by itself\" and suggested an alternative:\nAnother option, a bit more rigid but supported on filesystem level - if you have a versioned, CoW filesystem, there are other ways to detect differences, based on file metadata rather than content. Such a filesystem can be distributed too.\nAs a final comment, Dishant Sharma observed that the speedup brought by ABFS could be relatively smaller compared to \"a repo already using partial clone or a commit-graph, where a good chunk of that checkout cost is already gone\".",
+    "autor_fonte": "Sergio De Simone",
+    "site_fonte": "InfoQ",
+    "imagem_url": "https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg",
+    "imagem_arquivo": "imagens/software-google-open-sources-abfs-to-accelerate-d.jpg",
+    "imagem_credito": "InfoQ",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "hardware",
+    "candidato": {
+      "id": "09879d6bac4a",
+      "titulo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
+      "url": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+      "resumo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento moderno: AMD FSR e NVIDIA DLSS . Embora ambas tenham nascido com o foco em reconstrução de imagem (o famoso upscaling), renderizando o jogo em uma resolução interna menor para reconstruí-la para a resolução nativa do monitor, o verdadeiro multiplicador de taxas de quadros veio com a geração de quadros . Vamos entender como cada empresa aborda essa técnica, quais gerações de hardware são suportadas e qual é o impacto real na latência. Como funciona a geração de quadros? Em um pipeline tradicional de renderização, a CPU prepara os dados da cena e a GPU desenha cada quadro completo do zero antes de enviá-lo para o monitor. A geração de quadros altera essa lógica: em vez de fazer com que a placa de vídeo calcule toda a geometria, sombras e iluminação de cada frame novo, algoritmos analisam do",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T15:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/FP3kol0_elqS14B-k1oTd6MGDBA=/1200x675/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+      "score": 5.781,
+      "cobertura": []
+    },
+    "texto_fonte": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos\nPor Raphael Giannotti • Editado por Jones Oliveira |\nNos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento moderno: AMD FSR e NVIDIA DLSS.\nEmbora ambas tenham nascido com o foco em reconstrução de imagem (o famoso upscaling), renderizando o jogo em uma resolução interna menor para reconstruí-la para a resolução nativa do monitor, o verdadeiro multiplicador de taxas de quadros veio com a geração de quadros. Vamos entender como cada empresa aborda essa técnica, quais gerações de hardware são suportadas e qual é o impacto real na latência.\nComo funciona a geração de quadros?\nEm um pipeline tradicional de renderização, a CPU prepara os dados da cena e a GPU desenha cada quadro completo do zero antes de enviá-lo para o monitor. A geração de quadros altera essa lógica: em vez de fazer com que a placa de vídeo calcule toda a geometria, sombras e iluminação de cada frame novo, algoritmos analisam dois quadros reais consecutivos, mapeiam os vetores de movimento dos objetos e da câmera e sintetizam quadros intermediários inteiramente novos.\nIsso permite contornar inclusive gargalos pesados de processador. Mesmo quando a CPU está no limite preparando a simulação de um mundo aberto, a GPU consegue inserir quadros gerados entre os frames reais, dobrando ou até quadruplicando a contagem final de FPS em qualquer jogo suportado.\nNVIDIA DLSS: núcleos dedicados e Multi Frame Generation\nA abordagem da NVIDIA sempre apostou na aceleração dedicada por hardware através dos Tensor Cores presentes nas placas GeForce RTX. Enquanto o DLSS 3 inaugurou a geração de quadros por IA na série RTX 40 (criando um quadro gerado para cada quadro renderizado tradicionalmente), a evolução para o DLSS 4 e, principalmente, DLSS 4.5 para as RTX 50 introduziu o Multi Frame Generation (gerador de múltiplos quadros), capaz de integrar até cinco quadros intermediários a partir de um único frame real.\nEssa exclusividade a nível de hardware traz vantagens claras em estabilidade temporal e qualidade de imagem, reduzindo ghosting em objetos rápidos, partículas e elementos de interface. Por outro lado, o DLSS funciona apenas em placas GeForce RTX, e o recurso de MFG exige a arquitetura Blackwell (até o momento) para funcionar.\nAMD FSR: flexível e para todos\nA AMD seguiu o caminho oposto no início, apostando em soluções de código aberto baseadas em otimizações a nível de software que não exigiam núcleos dedicados de IA. Com o FSR 3 e 3.1, a empresa democratizou a geração de quadros, permitindo que placas Radeon antigas e até mesmo GPUs concorrentes (como as GTX e RTX da série 20 e 30) ganhassem fôlego extra em dezenas de títulos.\nCom a chegada das placas Radeon RX 9000 e da arquitetura RDNA 4, a empresa deu uma guinada importante com o FSR 4, passando a utilizar aprendizado de máquina acelerado por hardware para melhorar a qualidade de imagem e a estabilidade dos quadros gerados. Mesmo mantendo opções compatíveis com gerações anteriores, a implementação moderna da AMD aproximou bastante a fidelidade visual da solução da rival NVIDIA, mantendo uma integração mais amigável para os desenvolvedores.\nLatência e o piso mínimo de FPS\nApesar de multiplicar os números no contador de taxa de FPS, a geração de quadros não faz milagres quando o desempenho real da placa de vídeo é baixo demais. Para implementar um quadro intermediário, o sistema precisa primeiro segurar o próximo quadro real para comparar o movimento entre ambos e esse processo adiciona um atraso natural entre o comando no mouse ou controle e a resposta na tela (o input lag).\nPara compensar esse atraso, tanto o DLSS quanto o FSR exigem o uso conjunto de tecnologias de redução de latência: o NVIDIA Reflex do lado verde e o AMD Anti-Lag 2 do lado vermelho. Ainda assim, a geração de quadros só entrega uma experiência realmente fluida e responsiva quando o jogo já roda nativamente (ou apenas com upscaling) na casa dos 50 a 60 FPS base. Ativar o recurso sobre uma taxa base de 25 ou 30 FPS resulta em uma imagem visualmente rápida, mas com controles pesados e artefatos visíveis na tela.\nQual escolher na hora de configurar seus jogos?\nNa prática, a escolha entre AMD FSR e NVIDIA DLSS é definida pela placa de vídeo instalada no seu gabinete, mas a forma de extrair o melhor de ambas segue o mesmo princípio técnico. Se você possui uma placa GeForce RTX recente, o DLSS entrega hoje a reconstrução mais limpa e a maior multiplicação de quadros, especialmente em jogos pesados com Ray Tracing ou Path Tracing ativados.\nJá para quem utiliza placas Radeon ou modelos mais antigos que não contam com suporte às tecnologias proprietárias da NVIDIA, o AMD FSR, combinado ao recurso via driver (AFMF) quando o jogo não traz suporte nativo, continua sendo uma ferramenta indispensável. Em ambos os casos, lembre-se de priorizar a taxa base antes de ativar o multiplicador e deixe o recurso desligado em partidas competitivas online, onde cada milissegundo de tempo de resposta conta mais do que a fluidez visual.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/FP3kol0_elqS14B-k1oTd6MGDBA=/1200x675/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+    "imagem_arquivo": "imagens/hardware-amd-fsr-vs-nvidia-dlss-entenda-como-a-ge.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "astrofisica",
+    "candidato": {
+      "id": "96ac50bf2f27",
+      "titulo": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+      "resumo": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-05T16:30:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.867831+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-unveils-two-billi.jpg",
+      "score": 6.384,
+      "cobertura": []
+    },
+    "texto_fonte": "Gaia unveils 2-billion-star map of our galaxy and beyond\nGet Instant Summarized Text (GIST)\nGaia Data Release 4 comprises 1.5 trillion observations of 2.8 billion sources, including nearly 2 billion Milky Way stars. It identifies 23 additional dormant stellar-mass black holes and thousands of exoplanet candidates. Parallax measurements map the warped disk of the Large Magellanic Cloud in three dimensions.\nThis summary was automatically generated using AI. Full disclaimer\nThe European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.\nThere have been several intermediate Gaia data releases over the past decade, each of which has fundamentally changed our view of the Milky Way galaxy and wider cosmos. Yet despite their profound scientific impact, these were previews of the main event: Gaia Data Release 4, the mission's first principal data release.\nReleased today, this dataset is what Gaia was built for. Gathered over 66 months, it contains more than 400 TB of new information about our cosmic surroundings: a colossal 1.5 trillion observations of 2.8 billion stars and other celestial objects in our galaxy and beyond.\n\"Today we're realizing the vision ESA and its member states had decades ago when we conceived Gaia,\" says ESA's director of science, professor Carole Mundell. \"This data release will have a profound impact on astronomy. It's a remarkable demonstration of European leadership and international collaboration in space science.\"\nThe greatest number of 'dormant' black holes ever found\nSome of the Milky Way's black holes are \"dormant\": They do not feed on surrounding material, making them especially difficult to find. Until now, Gaia had spotted three dormant stellar-mass black holes.\nThe new dataset adds 23 more, all more massive than five suns. This exciting discovery, made possible by how the black holes make their companion stars \"wobble,\" includes two new record-breakers: the most massive dormant black hole ever found (as massive as 37 suns) and the closest known one to Earth (still safely distant, around 650 light-years away).\nThousands of new possible exoplanets\nThe release enables the first comprehensive census of temperate giant planets around other stars in the Milky Way. An initial list identifies several thousand possible exoplanets, hundreds of which are as good as confirmed.\nThis census is crucial to understanding planetary systems throughout our galaxy. Gaia also spies exotic star systems, including a possible exoplanet around a binary star—a world with two suns, like Tatooine from \"Star Wars\"—and another in an \"exoplanet nursery\" (a newborn planet in a star system with two other forming planets).\nA discovery machine\nLaunched in December 2013, Gaia wrapped up its groundbreaking sky survey last year. The telescope aimed to survey 1 billion stars in and around the Milky Way to reveal the origin, evolution and structure of our galaxy.\nGaia has been an amazing discovery machine for other celestial objects too, including rare and failed stars, stellar \"strings,\" asteroids with moons and more.\n\"Gaia is transforming a vision from over 30 years ago into reality,\" says Johannes Sahlmann, ESA's Gaia project scientist. \"This release marks the point at which scientific exploration truly begins. Scientists worldwide can now dig deep into this data gold mine to reveal the story of our cosmic home.\"\nMapping the Milky Way and its neighborhood\nGaia's data provides the positions, motions, brightnesses and characteristics of nearly 2 billion stars in our galaxy—including variable stars, which pulse in brightness.\n\"Variable stars are central to measuring cosmic distances and exploring how the universe is expanding,\" adds Antonella Vallenari of the Italian National Institute for Astrophysics (INAF) and a leading member of the Gaia consortium. \"Thanks to Gaia's precise observations of these stars, we can better map the structure of our galaxy.\"\nGaia's insight extends to our local galactic neighborhood, opening up a new era of cosmic cartography. The release includes data on parallaxes in the nearby Large Magellanic Cloud, directly revealing the 3D geometry of this galaxy and its warped disk for the first time. Together with the accurate positions and motions of tens of thousands of individual stars within the Andromeda and Triangulum galaxies, this offers an unprecedented view of our galaxy's cosmic \"ecosystem.\"\nGaia diligently logged the position, brightness and color of every light source within its field of view. This treasure trove of new data now provides the details needed to figure out how these sources are moving, whether they have companions, and how they relate to one another.\n\"The breadth of science enabled by this release can't be overstated. The dataset is unprecedented in size, scope and precision,\" says Anthony Brown of Leiden University in the Netherlands and a leading member of the Gaia consortium.\n\"Gaia data is a backbone of modern astronomy, achieved thanks to the dedication and talent of countless individuals—including the 450-person-strong Gaia Data Processing and Analysis Consortium. These initial findings are a mere glimpse of what's to come.\"",
+    "autor_fonte": "European Space Agency",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/gaia-unveils-two-billi.jpg",
+    "imagem_arquivo": "imagens/astrofisica-gaia-unveils-2-billion-star-map-of-our-g.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "quantica",
+    "candidato": {
+      "id": "b9d6ae69d566",
+      "titulo": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+      "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:44:43+00:00",
+      "coletado_em": "2026-12-05T18:00:12.869037+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/rbk_hlztfpk.jpg",
+      "score": 5.455,
+      "cobertura": []
+    },
+    "texto_fonte": "Insider Brief\n- The UK government announced £140 million in funding for 11 UK-based companies to develop and test next-generation quantum computers under the first phase of its ProQure program.\n- The program will establish testbeds to independently evaluate prototypes, with projects spanning light-based and silicon-based systems and integration with the UK’s supercomputing network.\n- Results from the first phase will inform plans to procure large-scale quantum computers after 2030, with a budget of up to £1 billion.\n- Image: Photo by Samuel Isaacs on Unsplash\nPRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities.\nNew funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – growing British companies and supply chains, attracting new investment, and contributing to the 100,000 highly-skilled new jobs the technology is expected to deliver over the next two decades.\nFew technologies better illustrate the opportunities of a reindustrialised Britain than quantum. With the potential to transform sectors from healthcare to advanced manufacturing, today’s announcement is the first in a series through which the Business Secretary will set out his vision for building the industries of the future in the UK.\nWith winning companies being based around the UK – from Edinburgh to London and Sheffield to Cambridge – this investment will open more doors for good local jobs, investment, and opportunities that will sustain livelihoods and communities for generations to come.\nBusiness Secretary Jonathan Reynolds said:\nWhen I talk about reindustrialising Britain, this is exactly what I mean.\nFor too long we’ve been good at coming up with the ideas but too often the investment, production and jobs that follow have ended up elsewhere. I’m determined that the industries of the future are built here in Britain.\nQuantum computing could transform the way we develop new medicines, power our industries and solve some of the biggest challenges facing our economy. The countries that lead in technologies like this will help shape the future.\nThat’s why we’re backing companies from Edinburgh to Sheffield, Cambridge to London. It’s about creating good jobs, backing innovation and making sure people in every part of the country can benefit from the opportunities these breakthrough technologies will create.\nQuantum could be among the most transformative technologies in history, with the UK backing its potential to drive those new opportunities for communities up and down the country. Estimates suggest that over the next two decades, as well as creating around 100,000 new jobs, it could boost UK productivity by 7% and generate up to £212 billion for the economy.\nProgress made in this phase will help realise that potential, and shape plans for the public procurement of large-scale quantum computers beyond 2030 – backed by a budget of up to £1 billion.\nWhile everyday computers work through potential problems methodically, Quantum systems could explore dozens of possible solutions at once – getting us answers that would not otherwise be possible.\nApplied to healthcare, that could mean a step change in how we discover new drugs to treat conditions like diabetes and cancer. In advanced manufacturing, it could mean new materials which are more efficient and cheaper to produce – slashing costs and boosting efficiency. It could also transform how our energy system works – making the grid more efficient, uncovering new materials for use in batteries, and building up a better picture of spikes in demand.\nThe ProQure programme launched by the government in March, and delivered by UK Research and Innovation (UKRI) in coordination with National Quantum Computing Centre and National Physical Laboratory, will now look to move Quantum computing towards practical use for the first time.\nEleven UK-based firms will be contracted in the first phase of the scheme to scale up the technologies, designs and manufacturing processes needed to build next-generation quantum computers. It will establish testbeds for independent evaluation, meaning we can test a range of Quantum prototypes and explore their practical uses.\nThey include Aegiq from Sheffield, who are developing light-based quantum computer hardware, testing key components and designing larger, more powerful future systems.\nMeanwhile London-based Quantum Motion is building a silicon-based quantum computer and exploring how it can tackle real-world challenges, including developing new materials and better batteries. Elsewhere ORCA’s project will connect to the UK’s supercomputer network so researchers, businesses and government can start testing how quantum computing could solve problems to benefit us all.\nFurther subcontracting companies will be based across Scotland, the north-west, north-east, and south of the UK – giving more people the opportunity to stay rooted in their communities while accessing the high skilled and high paid jobs.\nThrough this clear future commitment, ProQure supports the government’s wider ambition to make the UK a place where quantum computers are not only invented, but built and deployed, creating skilled jobs, stronger supply chains and long-term growth across the country.\nProfessor Charlotte Deane, UKRI’s senior responsible owner for UKRI IS8 Quantum, said:\nThe UK is backing the industries of the future. Through ProQure, part of UKRI’s Quantum Technologies Priority Programme, we are using long-term public investment to help build quantum computers here in the UK, and to gather the evidence we need to shape the jobs and technologies that will drive future growth.\nMatt Swayne\nGet the latest research, company news, and market intelligence every week.\nMENTIONED IN THE ARTICLE",
+    "autor_fonte": "Matt Swayne",
+    "site_fonte": "The Quantum Insider",
+    "imagem_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/rbk_hlztfpk.jpg",
+    "imagem_arquivo": "imagens/quantica-uk-backs-11-firms-with-140-million-to-bu.jpg",
+    "imagem_credito": "The Quantum Insider",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "computadores_pessoais",
+    "candidato": {
+      "id": "3aa3627be504",
+      "titulo": "These portable monitors are only $100",
+      "url": "https://www.pcworld.com/article/3304110/these-portable-monitors-are-only-100.html",
+      "resumo": "TL;DR: Add a 15.6-inch second screen to your laptop with this refurbished ASUS ZenScreen portable monitor for $99.99 (reg. $179). A second screen makes laptop work much easier, but a full-size monitor can’t come with you to a café. If you want that extra space on the road, try a refurbished ASUS ZenScreen , a 15.6-inch portable monitor that’s $99.99 (reg. $179). One USB-C cable carries both video and power from your laptop, so there’s no separate power adapter to pack. Your laptop’s USB-C port needs to support DisplayPort Alt Mode, and both Windows and macOS laptops work. All you need to connect the ZenScreen to your laptop is a USB-C cable. Just make sure your laptop’s USB-C port supports DisplayPort Alt Mode. Weighing under 2 pounds and measuring less than half an inch thick, the ZenScreen fits in your laptop bag without much extra bulk. When you set it down, a built-in kickstand tilts the screen between 15 and 35 degrees. You can also mount it on a tripod to raise it to eye level, or turn it sideways for long documents and code. Picture quality holds up from almost any angle, and a matte finish cuts glare from lights and windows. On long workdays, flicker-free and low blue light",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-05T08:00:58+00:00",
+      "coletado_em": "2026-12-05T18:00:12.870369+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3304110-0-40342100-1796457658-ASUS-ZenScreen.jpg?quality=50&strip=all",
+      "score": 5.323,
+      "cobertura": []
+    },
+    "texto_fonte": "TL;DR: Add a 15.6-inch second screen to your laptop with this refurbished ASUS ZenScreen portable monitor for $99.99 (reg. $179).\nA second screen makes laptop work much easier, but a full-size monitor can’t come with you to a café. If you want that extra space on the road, try a refurbished ASUS ZenScreen, a 15.6-inch portable monitor that’s $99.99 (reg. $179).\nOne USB-C cable carries both video and power from your laptop, so there’s no separate power adapter to pack. Your laptop’s USB-C port needs to support DisplayPort Alt Mode, and both Windows and macOS laptops work.\nAll you need to connect the ZenScreen to your laptop is a USB-C cable. Just make sure your laptop’s USB-C port supports DisplayPort Alt Mode.\nWeighing under 2 pounds and measuring less than half an inch thick, the ZenScreen fits in your laptop bag without much extra bulk. When you set it down, a built-in kickstand tilts the screen between 15 and 35 degrees. You can also mount it on a tripod to raise it to eye level, or turn it sideways for long documents and code.\nPicture quality holds up from almost any angle, and a matte finish cuts glare from lights and windows. On long workdays, flicker-free and low blue light tech helps reduce eye strain.\nThis unit is Grade A refurbished, so it arrives near-mint with little to no scuffing on the case. Returns are accepted within 30 days of shipment in the contiguous US.\nDouble your screen space anywhere you open your laptop.",
+    "autor_fonte": "DealPost Team",
+    "site_fonte": "PCWorld",
+    "imagem_url": "https://www.pcworld.com/wp-content/uploads/2026/12/3304110-0-40342100-1796457658-ASUS-ZenScreen.jpg?quality=50&strip=all&w=1024",
+    "imagem_arquivo": "imagens/computadores_pessoais-these-portable-monitors-are-only-100.jpg",
+    "imagem_credito": "PCWorld",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.pcworld.com/article/3304110/these-portable-monitors-are-only-100.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "inteligencia_artificial",
+    "candidato": {
+      "id": "863a7e989cdb",
+      "titulo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
+      "url": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+      "resumo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares Moto AI e Qira são duas soluções da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de terem funções específicas, existem diferenças entre ambos os assistentes de inteligência artificial. O Moto AI foi lançado em 2025 pela empresa para concorrer com o Galaxy AI, da Samsung, e alguns recursos do Google Gemini. A Qira foi anunciada neste ano, estreou no Motorola Signature 27 e reforçou o ecossistema entre Motorola e Lenovo . Qira e Moto AI são a mesma coisa? Não. A Qira funciona como uma evolução do Moto AI : incorpora alguns recursos já existentes, mas cria um ambiente personalizado e integrado entre aparelhos de Motorola e Lenovo. Funções para criar imagens, transcrever reuniões e resumir mensagens são mantidas, mas a grande diferença é a sincronização . Uma conversa iniciada num computador da Lenovo pode ser recuperada no celular e vice-versa, por exemplo. O que muda com a Qira? A Motorola Qira tem novas formas de ativação, incluindo pop-up na tela, atalho nas teclas laterais e o comando de voz “Hey, Qira” . O menu suspenso é o mesmo entre dispositivos com ícones para abrir o modo de voz, gr",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "biologia",
+        "hardware",
+        "astrofisica",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T16:30:06+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/_XOfADzkWPzuKBkTmijqbaswcQw=/1200x675/smart/filters:format(webp):quality(85)/7239dc48-5e74-4af3-814a-3690aa753d1a.jpg",
+      "score": 5.934,
+      "cobertura": []
+    },
+    "texto_fonte": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares\nPor André Lourenti Magalhães • Editado por Jones Oliveira |\nMoto AI e Qira são duas soluções da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de terem funções específicas, existem diferenças entre ambos os assistentes de inteligência artificial.\nO Moto AI foi lançado em 2025 pela empresa para concorrer com o Galaxy AI, da Samsung, e alguns recursos do Google Gemini. A Qira foi anunciada neste ano, estreou no Motorola Signature 27 e reforçou o ecossistema entre Motorola e Lenovo.\nQira e Moto AI são a mesma coisa?\nNão. A Qira funciona como uma evolução do Moto AI: incorpora alguns recursos já existentes, mas cria um ambiente personalizado e integrado entre aparelhos de Motorola e Lenovo.\nFunções para criar imagens, transcrever reuniões e resumir mensagens são mantidas, mas a grande diferença é a sincronização. Uma conversa iniciada num computador da Lenovo pode ser recuperada no celular e vice-versa, por exemplo.\nO que muda com a Qira?\nA Motorola Qira tem novas formas de ativação, incluindo pop-up na tela, atalho nas teclas laterais e o comando de voz “Hey, Qira”. O menu suspenso é o mesmo entre dispositivos com ícones para abrir o modo de voz, gravar ou enviar imagens.\nOs recursos de destaque são Anota aí, para transcrever e resumir gravações; Próximo Passo, com sugestões contextuais na tela com base no comportamento do usuário; O que Rolou? com um resumo diário de notificações e atividades; e o Zona de Criação para gerar imagens e vídeos.\nQuais aparelhos são compatíveis com a assistente de IA?\nA Qira começou a ser liberada para celulares da Motorola a partir do segundo semestre de 2026 com a atualização para o Android 17. O Motorola Signature 27 já foi lançado com o novo sistema, mas os demais dispositivos compatíveis são:\n- Motorola Signature 27\n- Motorola Signature\n- Edge 70\n- Edge 70 Fusion\n- Edge 70 Fusion+\n- Edge 70 Pro\n- Edge 60\n- Edge 60 Neo\n- Edge 60 Fusion\n- Edge 60 Pro\n- Edge 50 Neo\n- Edge 50 Fusoin\n- Edge 50 Pro\n- Edge 50 Ultra\n- Razr 70\n- Razr 70 Ultra\n- Razr 60\n- Razr 60 Ultra\n- Razr 50\n- Razr 50 Ultra\n- Razr Fold",
+    "autor_fonte": "André Lourenti Magalhães",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/_XOfADzkWPzuKBkTmijqbaswcQw=/1200x675/smart/filters:format(webp):quality(85)/7239dc48-5e74-4af3-814a-3690aa753d1a.jpg",
+    "imagem_arquivo": "imagens/inteligencia_artificial-motorola-qira-ai-vs-moto-ai-o-que-muda-c.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "energia_materiais",
+    "candidato": {
+      "id": "47fb091b9696",
+      "titulo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km",
+      "url": "https://canaltech.com.br/carros/sedan-japones-fica-no-precinho-e-e-opcao-ao-cronos-0km/",
+      "resumo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km Nem todo mundo precisa comprar um carro zero-quilômetro para fazer uma boa escolha . No mercado de usados , alguns modelos ainda entregam um conjunto interessante de mecânica, conforto e equipamentos por um preço bem abaixo do cobrado por um sedan básico novo. É o caso do Toyota Yaris Sedan XLS 2020 , que já saiu de linha, mas continua sendo uma alternativa para quem procura um carro automático e bem equipado. A versão tem preço médio de R$ 81.588 na Tabela Fipe do mês. Com motor 1.5 aspirado, transmissão automatizada, tipo CVT , e uma lista de itens que inclui até teto solar, o japonês pode ser uma opção mais interessante que alguns modelos zero-quilômetro de entrada. O Fiat Cronos Drive 1.0 , por exemplo, custa mais e oferece um pacote mais simples. Quais são os pontos fortes do Yaris Sedan? O principal argumento do Yaris está na combinação de mecânica conhecida e equipamentos de conforto . Seu motor 1.5 flex entrega até 110 cv com etanol e 105 cv com gasolina, enquanto o câmbio automático CVT simula sete marchas. Não é um sedan de proposta esportiva, mas privilegia a condução tranquila e o uso cotidiano. Outro ponto favorá",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-05T16:03:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/dcEIDu-W99vs80OPTQ4Sqfi0bDw=/1200x675/smart/filters:format(webp):quality(85)/42414960-3112-48e2-b0e9-9d6e24348908.jpg",
+      "score": 4.887,
+      "cobertura": []
+    },
+    "texto_fonte": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km\nPor Paulo Amaral |\nNem todo mundo precisa comprar um carro zero-quilômetro para fazer uma boa escolha. No mercado de usados, alguns modelos ainda entregam um conjunto interessante de mecânica, conforto e equipamentos por um preço bem abaixo do cobrado por um sedan básico novo.\nÉ o caso do Toyota Yaris Sedan XLS 2020, que já saiu de linha, mas continua sendo uma alternativa para quem procura um carro automático e bem equipado. A versão tem preço médio de R$ 81.588 na Tabela Fipe do mês.\nCom motor 1.5 aspirado, transmissão automatizada, tipo CVT, e uma lista de itens que inclui até teto solar, o japonês pode ser uma opção mais interessante que alguns modelos zero-quilômetro de entrada. O Fiat Cronos Drive 1.0, por exemplo, custa mais e oferece um pacote mais simples.\nQuais são os pontos fortes do Yaris Sedan?\nO principal argumento do Yaris está na combinação de mecânica conhecida e equipamentos de conforto. Seu motor 1.5 flex entrega até 110 cv com etanol e 105 cv com gasolina, enquanto o câmbio automático CVT simula sete marchas. Não é um sedan de proposta esportiva, mas privilegia a condução tranquila e o uso cotidiano.\nOutro ponto favorável é a eficiência. Segundo o Inmetro, o modelo registra médias de até 14,5 km/l com gasolina na estrada. O porta-malas de 473 litros também ajuda na rotina familiar, enquanto os sete airbags reforçam o pacote de segurança.\nYaris usado ou Cronos 0km: qual compensa mais?\nO Fiat Cronos Drive 1.0 2026 é uma alternativa zero-quilômetro para quem procura um sedan acessível. A versão tem preço de tabela de R$ 108.990, mas pode ser encontrada por R$ 97.990 em uma condição promocional anunciada pela fabricante. Mesmo com o desconto, custa cerca de R$ 16,4 mil a mais que a referência do Yaris XLS 2020 na Fipe, de R$ 81.588.\nA diferença não está apenas no ano de fabricação. O Cronos de entrada utiliza motor 1.0 Firefly de até 75 cv e câmbio manual, enquanto o Toyota oferece propulsor 1.5 mais potente, transmissão automática e itens como teto solar, ar-condicionado digital e sete airbags. O Fiat leva vantagem por ser zero-quilômetro e ter garantia de fábrica, mas o Yaris entrega mais equipamentos e um conjunto mecânico mais completo por menos dinheiro.\nUm dos motivos pelos quais muitos consumidores podem optar pelo Yaris sedan, mesmo usado, em detrimento do Cronos, está no fato da confiabilidade do carro japonês. De qualquer forma, é bom também ficar atento também aos 5 defeitos que carros japoneses têm em comum.",
+    "autor_fonte": "Paulo Amaral",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/dcEIDu-W99vs80OPTQ4Sqfi0bDw=/1200x675/smart/filters:format(webp):quality(85)/42414960-3112-48e2-b0e9-9d6e24348908.jpg",
+    "imagem_arquivo": "imagens/energia_materiais-sedan-japones-fica-no-precinho-e-e-opcao.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/carros/sedan-japones-fica-no-precinho-e-e-opcao-ao-cronos-0km/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "ciberseguranca",
+    "candidato": {
+      "id": "a6c6a229c51c",
+      "titulo": "Mercado Livre nega vazamento massivo de dados de clientes",
+      "url": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
+      "resumo": "Posts no X/Twitter alegavam exposição de dados pessoais e CVV de cartões. Empresa diz que acusações são falsas. Mercado Livre nega vazamento massivo de dados de clientes",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-04T15:43:36+00:00",
+      "coletado_em": "2026-12-05T18:00:12.886659+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-meli_tb.png",
+      "score": 3.188,
+      "cobertura": []
+    },
+    "texto_fonte": "Resumo IA\n- Mercado Livre diz que são falsas as informações sobre um vazamento de dados de clientes.\n- Empresa afirma que dados de clientes, incluindo CVV de cartões, não foram expostos.\n- Posts nas redes sociais classificavam o suposto vazamento como o maior do Brasil.\nO Mercado Livre afirma que são falsas as informações que circulam nas redes sociais sobre um suposto vazamento massivo de dados da companhia. Publicações com grande repercussão nas redes sociais alegavam que informações de clientes, incluindo dados de cartões de crédito e códigos de segurança (CVV), teriam sido expostas.\nProcurada nesta sexta-feira (04/12) pelo Tecnoblog, a empresa negou a ocorrência. Uma das publicações acusava o Mercado Livre de tentar ocultar o caso para evitar que as informações chegassem à imprensa. O autor também classificou o episódio como um dos maiores vazamentos de dados da história do Brasil.\nHá uma série de relatos de vazamentos de dados nas últimas semanas. Muitos invasores vêm utilizando inteligência artificial e agentes autônomos para aplicar golpes, uma das razões para o número de casos ter crescido tanto.\nDiante desse contexto, empresas do setor, incluindo OpenAI e Anthropic, se uniram em torno da chamada Criptografia Pós-Quântica (PQC, na sigla em inglês), com o objetivo de promover sua adoção como padrão nas organizações.\nA iniciativa seria uma forma de disseminar algoritmos criptográficos projetados para resistir a tentativas de quebra tanto por computadores convencionais quanto por futuros computadores quânticos, que poderão comprometer os métodos de criptografia utilizados atualmente.",
+    "autor_fonte": "Bruno Andrade",
+    "site_fonte": "Mobilon Mídia LTDA",
+    "imagem_url": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-meli_tb-1536x864.png",
+    "imagem_arquivo": "imagens/ciberseguranca-mercado-livre-nega-vazamento-massivo-de.jpg",
+    "imagem_credito": "Mobilon Mídia LTDA",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  }
+]

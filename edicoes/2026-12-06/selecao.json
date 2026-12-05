@@ -1,0 +1,737 @@
+{
+  "medicina": [
+    {
+      "id": "37f4fb655184",
+      "titulo": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "resumo": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-05T17:50:11+00:00",
+      "coletado_em": "2026-12-05T18:00:12.860502+00:00",
+      "imagem_feed": null,
+      "score": 6.381,
+      "cobertura": []
+    },
+    {
+      "id": "620a21301f08",
+      "titulo": "Integrated health service delivery through medical mobile units helped to reduce deaths among individuals at risk for HIV who also inject drugs",
+      "url": "https://www.nih.gov/news-events/news-releases/integrated-health-service-delivery-through-medical-mobile-units-helped-reduce-deaths-among-individuals-risk-hiv-who-also-inject-drugs",
+      "resumo": "NIH-funded clinical trial shows mobile units may help overcome significant barriers to accessing HIV and addiction treatment, but replication is needed.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-05T18:00:12.859658+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    },
+    {
+      "id": "84dddb32e417",
+      "titulo": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+      "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+      "resumo": "Validated preclinical models provide a robust tool to accelerate therapeutic development.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-05T18:00:12.859658+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    },
+    {
+      "id": "57e783dedd02",
+      "titulo": "Lab model puts both steps of HIV 'shock and kill' approach to the test",
+      "url": "https://medicalxpress.com/news/2026-12-lab-hiv-approach.html",
+      "resumo": "Researchers at Liverpool School of Tropical Medicine (LSTM) exploring the \"shock and kill\" method have brought a cure for HIV one step closer. Recent rollbacks in international aid funding have resulted in lower- and middle-income countries experiencing disruptions to the supply chains of antiretroviral therapy (ART), a highly effective treatment for preventing the development of AIDS in people living with HIV.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-05T17:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.861027+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/lstm-research-improves.jpg",
+      "score": 5.437,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "a68489963c75",
+      "titulo": "New tool reveals what happens when ribosomes lose one protein at a time",
+      "url": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html",
+      "resumo": "The ribosome is the unsung hero of the cell. It's a biological machine made up of more than 80 components that reads the genetic instructions carried by messenger RNA and uses them to build the thousands of different proteins that carry out the work of the body—from ferrying oxygen in your blood to fighting off infections to digesting your food.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-04T23:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.862563+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tool-reveals-what.jpg",
+      "score": 5.217,
+      "cobertura": []
+    },
+    {
+      "id": "677af50264bd",
+      "titulo": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+      "url": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
+      "resumo": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow individual molecules in motion, Keesiang Lim and Richard W. Wong observed how two protein complexes called condensin I and condensin II interact with DNA, causing local structures to expand, loops to extend and retract, and DNA strands to form more compact arrangements.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-04T22:20:03+00:00",
+      "coletado_em": "2026-12-05T18:00:12.862563+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-speed-atomic-forc.jpg",
+      "score": 4.692,
+      "cobertura": []
+    },
+    {
+      "id": "af65e532fd23",
+      "titulo": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "resumo": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some herbivores—thrive without oxygen and excel at breaking down hardy grasses and other plant fibers.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-05T13:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.862563+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/microbial-community-su.jpg",
+      "score": 4.548,
+      "cobertura": []
+    },
+    {
+      "id": "aa66f71882bd",
+      "titulo": "Key protein helps plant cells seal off salt-damaged parts for recycling",
+      "url": "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html",
+      "resumo": "Heat waves and droughts this past summer put European flora under enormous stress. In addition to experiencing heat stress and dehydration, plants growing in water-starved soils can be weakened by excess salts that may accumulate during droughts. Salty soils pose a major threat to agricultural plants in particular. Understanding how plants respond to salt stress might be the key to developing more resilient crops.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-04T23:40:04+00:00",
+      "coletado_em": "2026-12-05T18:00:12.862563+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/digging-into-plants-sa.jpg",
+      "score": 4.244,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "80433656c00d",
+      "titulo": "Video Friday: The Robot You’ll Want to Hug",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "resumo": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has been designed as “the robot you’ll want to hug.” [ Verne ] Thanks, Simon! From Kento Kawaharazuka at the University of Tokyo: “I’m writing to introduce our new anatomically inspired face robot, recently accepted at Humanoids 2026. Our robot re-creates the human facial structure, including bones, 65 artificial muscles, and silicone skin, based on 3D anatomical data. By manually pulling the muscle wires, we reproduced 30 of 47 target facial action units, including subtle facial movements and wrinkles.” [ JSK Lab ] Thanks, Kento! Watch as the Ultra Mobility Vehicle (UMV) is powered by a percepti",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T17:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.864481+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/pink-robot-with-red-arms-sorting-jars-on-shelves-in-a-spice-shop.jpg?id=68826904&width=980",
+      "score": 5.122,
+      "cobertura": []
+    },
+    {
+      "id": "6e0fd3be32c2",
+      "titulo": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "resumo": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-05T16:01:05+00:00",
+      "coletado_em": "2026-12-05T18:00:12.864979+00:00",
+      "imagem_feed": null,
+      "score": 4.683,
+      "cobertura": []
+    },
+    {
+      "id": "882a29a9d746",
+      "titulo": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "resumo": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T17:37:42+00:00",
+      "coletado_em": "2026-12-05T18:00:12.920079+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+      "score": 4.339,
+      "cobertura": []
+    },
+    {
+      "id": "d73757edfd03",
+      "titulo": "Put the right intelligence in the right place",
+      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "resumo": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-04T23:33:53+00:00",
+      "coletado_em": "2026-12-05T18:00:12.864979+00:00",
+      "imagem_feed": null,
+      "score": 4.089,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "75bb16e64d32",
+      "titulo": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-05T12:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.865551+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg",
+      "score": 4.614,
+      "cobertura": []
+    },
+    {
+      "id": "09879d6bac4a",
+      "titulo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
+      "url": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+      "resumo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento moderno: AMD FSR e NVIDIA DLSS . Embora ambas tenham nascido com o foco em reconstrução de imagem (o famoso upscaling), renderizando o jogo em uma resolução interna menor para reconstruí-la para a resolução nativa do monitor, o verdadeiro multiplicador de taxas de quadros veio com a geração de quadros . Vamos entender como cada empresa aborda essa técnica, quais gerações de hardware são suportadas e qual é o impacto real na latência. Como funciona a geração de quadros? Em um pipeline tradicional de renderização, a CPU prepara os dados da cena e a GPU desenha cada quadro completo do zero antes de enviá-lo para o monitor. A geração de quadros altera essa lógica: em vez de fazer com que a placa de vídeo calcule toda a geometria, sombras e iluminação de cada frame novo, algoritmos analisam do",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T15:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/FP3kol0_elqS14B-k1oTd6MGDBA=/1200x675/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+      "score": 4.281,
+      "cobertura": []
+    },
+    {
+      "id": "16d1186cd485",
+      "titulo": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-05T05:42:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.865551+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg",
+      "score": 4.183,
+      "cobertura": []
+    },
+    {
+      "id": "cc0af1fb9e9c",
+      "titulo": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1111598/",
+      "resumo": "Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, libnetpbm-devel, nova, open-vm-tools, perl-CGI, perl-Email-Sender, perl-HTTP-Body, perl-Net-IDN-Encode, perl-SQL-Abstract, pluto, polaris, python-Django, and xrdp), and Ubuntu (aodh, cimg, gdm3, gegl, gstreamer1.0, hplip, ipsec-tools, kamailio, kedpm, libbson-xs-perl, libexif, libfile-find-rule-perl, libgd-perl, libgphoto2, libhtml-parser-perl, libjdom1-java, libjson-xs-perl, libmaxminddb, libpgjava",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-04T14:15:12+00:00",
+      "coletado_em": "2026-12-05T18:00:12.866297+00:00",
+      "imagem_feed": null,
+      "score": 3.953,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "09879d6bac4a",
+      "titulo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
+      "url": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+      "resumo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento moderno: AMD FSR e NVIDIA DLSS . Embora ambas tenham nascido com o foco em reconstrução de imagem (o famoso upscaling), renderizando o jogo em uma resolução interna menor para reconstruí-la para a resolução nativa do monitor, o verdadeiro multiplicador de taxas de quadros veio com a geração de quadros . Vamos entender como cada empresa aborda essa técnica, quais gerações de hardware são suportadas e qual é o impacto real na latência. Como funciona a geração de quadros? Em um pipeline tradicional de renderização, a CPU prepara os dados da cena e a GPU desenha cada quadro completo do zero antes de enviá-lo para o monitor. A geração de quadros altera essa lógica: em vez de fazer com que a placa de vídeo calcule toda a geometria, sombras e iluminação de cada frame novo, algoritmos analisam do",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T15:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/FP3kol0_elqS14B-k1oTd6MGDBA=/1200x675/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+      "score": 5.781,
+      "cobertura": []
+    },
+    {
+      "id": "cc13afb9ee73",
+      "titulo": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "resumo": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels of electrical resistance when their diameters are shrunk to about 10 nanometers or less. But researchers are increasingly optimistic that a strange class of materials known as topological conductors—which can conduct electrons efficiently along their surfaces—may offer a way out of this bind. Such conductors reverse the normal interconnect scaling trend: When they are made smaller, they become more conductive, not less. Now, research shows these wires can be fabricated using techniques compatible with semiconductor processing while maintaining their record-breaking electrical properties. Researchers led by Stanford University electrical engineer Eric Pop deposited thin films of niobium phosphide (NbP) onto wafers, then etched them into nanowires. NbP nanowires about 9 nm in width have a resistivity of only about 18 microohms per centimeter, which is lower than that of all known three-di",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "hardware"
+      ],
+      "publicado": "2026-12-04T18:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.866474+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/microscope-image-of-two-pieces-on-a-computer-chip-that-are-connected-by-a-very-thin-wire.jpg?id=68829582&width=980",
+      "score": 5.65,
+      "cobertura": []
+    },
+    {
+      "id": "d457c1c6b88c",
+      "titulo": "Intel’s Nova Lake processors will not require new CPU cooler",
+      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+      "resumo": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-04T21:30:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.867073+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/mPLeYQKmwFYAvaM68oVSb7-1920-80.jpg",
+      "score": 5.312,
+      "cobertura": []
+    },
+    {
+      "id": "0912a41f366a",
+      "titulo": "Intel vai revelar toda a linha de CPUs Core Ultra 4 na CES 2027; veja o que esperar",
+      "url": "https://canaltech.com.br/hardware/intel-vai-revelar-toda-a-linha-de-cpus-core-ultra-4-na-ces-2027-veja-o-que-esperar/",
+      "resumo": "Intel vai revelar toda a linha de CPUs Core Ultra 4 na CES 2027; veja o que esperar A indústria de hardware e tecnologia está nos preparativos finais para a CES 2027, que começa no dia 5 de janeiro . Entre as gigantes que já confirmaram presença está a Intel . Algo já confirmado pelo Time Azul é o lançamento da nova geração de processadores, os Core Ultra Series 4 (Nova Lake) para voltar a brigar pelo espaço perdido para a rival AMD nos últimos anos. Antes que isso aconteça, saiba o que esperar da novidade. Segundo os leakers Jaykihn e OneRaichu, a Intel planeja apresentar na feira toda a linha de desktops Nova Lake-S de bloco único (single-tile) de uma só vez, abrangendo modelos de 6 a 28 núcleos das famílias Core Ultra 3, 5, 7 e 9 , ao lado da linha atualizada Raptor Lake Next . Apesar do anúncio conjunto, os chips não chegarão às lojas durante a CES, e as variantes para notebooks ficarão para um momento posterior. No varejo, a prioridade será o público gamer com os modelos desbloqueados, chamados agora de BFC , equipados com o cache bLLC (resposta direta aos Ryzen X3D da AMD). Entre os destaques vazados estão o Core Ultra 9 4970K BFC (28 núcleos, boost de até 5,5 GHz e 144 MB de",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T18:15:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/etUNm-BEcKXS92RHp6Uor2uomp8=/1200x675/smart/filters:format(webp):quality(85)/be57c403-20bd-4c90-8a7e-88bf12c7604a.png",
+      "score": 4.607,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "96ac50bf2f27",
+      "titulo": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+      "resumo": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-05T16:30:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.867831+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-unveils-two-billi.jpg",
+      "score": 6.384,
+      "cobertura": []
+    },
+    {
+      "id": "b150063ded9a",
+      "titulo": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+      "url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+      "resumo": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large Millimeter/submillimeter Array (ALMA), of which the U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) is a partner, finds that, in nearby galaxies, the evidence for it is missing exactly where it might be expected.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-04T20:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.867831+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/archive-treasure-hunt.jpg",
+      "score": 4.611,
+      "cobertura": []
+    },
+    {
+      "id": "cfc8f50fa308",
+      "titulo": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
+      "url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
+      "resumo": "The haze that conceals many exoplanet surfaces could also offer important clues — and may even contribute — to their habitability, a new study reports.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-05T11:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.868550+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/BLFHpM3BRmb3FWrmK2CuPi-1920-80.jpg",
+      "score": 4.235,
+      "cobertura": []
+    },
+    {
+      "id": "5fe1456652f6",
+      "titulo": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+      "resumo": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-05T15:50:33+00:00",
+      "coletado_em": "2026-12-05T18:00:12.868550+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/hKcVb3g4zwyUkFRWXnz8ZL-1920-80.jpg",
+      "score": 4.165,
+      "cobertura": []
+    }
+  ],
+  "quantica": [
+    {
+      "id": "b9d6ae69d566",
+      "titulo": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+      "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:44:43+00:00",
+      "coletado_em": "2026-12-05T18:00:12.869037+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/rbk_hlztfpk.jpg",
+      "score": 5.455,
+      "cobertura": []
+    },
+    {
+      "id": "c84099acbf9a",
+      "titulo": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+      "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "resumo": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s technological independence, economic competitiveness and national security. OQC, a global leader in quantum computing, today announces it has been awarded a significant contract under ProQure, […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:26:51+00:00",
+      "coletado_em": "2026-12-05T18:00:12.869037+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png",
+      "score": 5.425,
+      "cobertura": []
+    },
+    {
+      "id": "03563b282bee",
+      "titulo": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+      "url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is supported through ProQure, the UK government’s program, developed and delivered […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:17:20+00:00",
+      "coletado_em": "2026-12-05T18:00:12.869037+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.16.31-AM.png",
+      "score": 5.41,
+      "cobertura": []
+    },
+    {
+      "id": "5c2d3513e578",
+      "titulo": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+      "url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "resumo": "Insider Brief PRESS RELEASE — Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The programme advances Aegiq’s ambition to bring quantum computing from warehouse-scale facilities into server racks, enabling […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T10:10:24+00:00",
+      "coletado_em": "2026-12-05T18:00:12.869037+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/AegiqSensorsStudio_7.jpg",
+      "score": 4.972,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "3aa3627be504",
+      "titulo": "These portable monitors are only $100",
+      "url": "https://www.pcworld.com/article/3304110/these-portable-monitors-are-only-100.html",
+      "resumo": "TL;DR: Add a 15.6-inch second screen to your laptop with this refurbished ASUS ZenScreen portable monitor for $99.99 (reg. $179). A second screen makes laptop work much easier, but a full-size monitor can’t come with you to a café. If you want that extra space on the road, try a refurbished ASUS ZenScreen , a 15.6-inch portable monitor that’s $99.99 (reg. $179). One USB-C cable carries both video and power from your laptop, so there’s no separate power adapter to pack. Your laptop’s USB-C port needs to support DisplayPort Alt Mode, and both Windows and macOS laptops work. All you need to connect the ZenScreen to your laptop is a USB-C cable. Just make sure your laptop’s USB-C port supports DisplayPort Alt Mode. Weighing under 2 pounds and measuring less than half an inch thick, the ZenScreen fits in your laptop bag without much extra bulk. When you set it down, a built-in kickstand tilts the screen between 15 and 35 degrees. You can also mount it on a tripod to raise it to eye level, or turn it sideways for long documents and code. Picture quality holds up from almost any angle, and a matte finish cuts glare from lights and windows. On long workdays, flicker-free and low blue light",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-05T08:00:58+00:00",
+      "coletado_em": "2026-12-05T18:00:12.870369+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3304110-0-40342100-1796457658-ASUS-ZenScreen.jpg?quality=50&strip=all",
+      "score": 5.323,
+      "cobertura": []
+    },
+    {
+      "id": "e16e6ad1fc3c",
+      "titulo": "Best Chromebooks 2026: Top picks for work, school, and more",
+      "url": "https://www.pcworld.com/article/608636/best-chromebooks.html",
+      "resumo": "A laptop doesn’t need to do everything to be useful, you know. That’s the Chromebook in a nutshell. It keeps most of the experience inside a browser, which leaves behind the complexity that comes with a Windows PC. They can be remarkably quick, straightforward, and easy to live with. For this roundup, we focused on the models that deliver that experience without making big compromises on speed and battery life. Every laptop here was tested hands-on. If you’d rather step outside Google’s ecosystem, PCWorld has a separate roundup of the best Windows laptops . And if you’re curious where Chromebooks are headed next, check out this deep dive into the new AI-powered Googlebooks. Why you should trust us: It’s in our name! PCWorld prides itself on laptop experience and expertise. We’ve been covering PCs since 1983, and we now review more than 70 laptops every year. All of the picks below have been personally tested and vetted by our experts, who’ve applied not only performance benchmarks but rigorous usability standards. We’re also committed to reviewing PC laptops at every price point to help you find a machine that matches your budget. Asus Chromebook Plus CX34 – Best overall Chromebook",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-04T17:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.870369+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/10/608636-0-92485900-1793381427-ports.jpg?quality=50&strip=all",
+      "score": 5.172,
+      "cobertura": []
+    },
+    {
+      "id": "474563e97175",
+      "titulo": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "resumo": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-05T14:47:15+00:00",
+      "coletado_em": "2026-12-05T18:00:12.867073+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
+      "score": 4.861,
+      "cobertura": []
+    },
+    {
+      "id": "46ac615bacd4",
+      "titulo": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas",
+      "url": "https://canaltech.com.br/games/gta-6-para-pc-e-confirmado-em-processo-da-take-two-para-derrubar-ports-piratas/",
+      "resumo": "GTA 6 para PC é confirmado em processo da Take-Two para derrubar ports piratas A Take-Two Interactive e a Rockstar confirmaram em documentos recentes que GTA 6 chegará aos computadores . A existência da versão foi usada como justificativa para derrubar os ports piratas do título para Windows e macOS. No comunicado enviado para o GitHub, as companhias deixam claro que existe um projeto em desenvolvimento para as plataformas — mesmo sem divulgar uma possível data. Confira: “Além disso, third parties usam ativamente o GitHub para alocar e distribuir os procedimentos de seu trabalho para descompilar, traduzir e recompilar os códigos-fonte vazados e não autorizados do console, disponibilizando uma versão de PC de Grand Theft Auto VI antes do lançamento comercial pela Take-Two”, informam. Há algum tempo, o CEO da companhia, Strauss Zelnick , já havia afirmado que o estúdio mantinha o PC como uma de suas prioridades . Contudo, nenhuma informação sobre a sua chegada ou recursos foi divulgada. Alguns especulam que ela será lançada em 2027 , mas ainda não há um comunicado oficial. É importante lembrar que, inicialmente, GTA 6 estreou apenas no PS5 e XBOX Series. Enquanto trabalham em uma ver",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "astrofisica",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-04T20:56:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/H9AmvAkvw0oZ2t5RtUW8UCbdT9g=/1200x675/smart/filters:format(webp):quality(85)/dcf7156c-31d3-4a75-aae5-671df7cb607b.jpg",
+      "score": 4.692,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "863a7e989cdb",
+      "titulo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
+      "url": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+      "resumo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares Moto AI e Qira são duas soluções da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de terem funções específicas, existem diferenças entre ambos os assistentes de inteligência artificial. O Moto AI foi lançado em 2025 pela empresa para concorrer com o Galaxy AI, da Samsung, e alguns recursos do Google Gemini. A Qira foi anunciada neste ano, estreou no Motorola Signature 27 e reforçou o ecossistema entre Motorola e Lenovo . Qira e Moto AI são a mesma coisa? Não. A Qira funciona como uma evolução do Moto AI : incorpora alguns recursos já existentes, mas cria um ambiente personalizado e integrado entre aparelhos de Motorola e Lenovo. Funções para criar imagens, transcrever reuniões e resumir mensagens são mantidas, mas a grande diferença é a sincronização . Uma conversa iniciada num computador da Lenovo pode ser recuperada no celular e vice-versa, por exemplo. O que muda com a Qira? A Motorola Qira tem novas formas de ativação, incluindo pop-up na tela, atalho nas teclas laterais e o comando de voz “Hey, Qira” . O menu suspenso é o mesmo entre dispositivos com ícones para abrir o modo de voz, gr",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "biologia",
+        "hardware",
+        "astrofisica",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T16:30:06+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/_XOfADzkWPzuKBkTmijqbaswcQw=/1200x675/smart/filters:format(webp):quality(85)/7239dc48-5e74-4af3-814a-3690aa753d1a.jpg",
+      "score": 5.934,
+      "cobertura": []
+    },
+    {
+      "id": "977b13d55e77",
+      "titulo": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "resumo": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero. I’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute ’s Computer Emergency Response Team (SEI CERT), I have found seven ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T14:00:01+00:00",
+      "coletado_em": "2026-12-05T18:00:12.878908+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/photo-of-giant-ads-for-anthropic-loom-over-people-sitting-on-steps-outside-in-times-square.jpg?id=68770548&width=980",
+      "score": 5.547,
+      "cobertura": []
+    },
+    {
+      "id": "3c077b77cb5b",
+      "titulo": "Quem testa a inteligência artificial antes que ela nos teste?",
+      "url": "https://jornal.usp.br/artigos/quem-testa-a-inteligencia-artificial-antes-que-ela-nos-teste/",
+      "resumo": "Por Glauco Arbix, coordenador acadêmico, Carlos Pacheco, titular, e Cristina Godoy Bernardo de Oliveira, pesquisadora, todos da Cátedra IA Responsável do Instituto de Estudos Avançados da USP",
+      "fonte": "Jornal da USP",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-04T19:05:50+00:00",
+      "coletado_em": "2026-12-05T18:00:12.881088+00:00",
+      "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/09/20260911_artigo1-destaque-1024x538.jpg",
+      "score": 4.383,
+      "cobertura": []
+    },
+    {
+      "id": "09879d6bac4a",
+      "titulo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
+      "url": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+      "resumo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento moderno: AMD FSR e NVIDIA DLSS . Embora ambas tenham nascido com o foco em reconstrução de imagem (o famoso upscaling), renderizando o jogo em uma resolução interna menor para reconstruí-la para a resolução nativa do monitor, o verdadeiro multiplicador de taxas de quadros veio com a geração de quadros . Vamos entender como cada empresa aborda essa técnica, quais gerações de hardware são suportadas e qual é o impacto real na latência. Como funciona a geração de quadros? Em um pipeline tradicional de renderização, a CPU prepara os dados da cena e a GPU desenha cada quadro completo do zero antes de enviá-lo para o monitor. A geração de quadros altera essa lógica: em vez de fazer com que a placa de vídeo calcule toda a geometria, sombras e iluminação de cada frame novo, algoritmos analisam do",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T15:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/FP3kol0_elqS14B-k1oTd6MGDBA=/1200x675/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+      "score": 4.281,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "47fb091b9696",
+      "titulo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km",
+      "url": "https://canaltech.com.br/carros/sedan-japones-fica-no-precinho-e-e-opcao-ao-cronos-0km/",
+      "resumo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km Nem todo mundo precisa comprar um carro zero-quilômetro para fazer uma boa escolha . No mercado de usados , alguns modelos ainda entregam um conjunto interessante de mecânica, conforto e equipamentos por um preço bem abaixo do cobrado por um sedan básico novo. É o caso do Toyota Yaris Sedan XLS 2020 , que já saiu de linha, mas continua sendo uma alternativa para quem procura um carro automático e bem equipado. A versão tem preço médio de R$ 81.588 na Tabela Fipe do mês. Com motor 1.5 aspirado, transmissão automatizada, tipo CVT , e uma lista de itens que inclui até teto solar, o japonês pode ser uma opção mais interessante que alguns modelos zero-quilômetro de entrada. O Fiat Cronos Drive 1.0 , por exemplo, custa mais e oferece um pacote mais simples. Quais são os pontos fortes do Yaris Sedan? O principal argumento do Yaris está na combinação de mecânica conhecida e equipamentos de conforto . Seu motor 1.5 flex entrega até 110 cv com etanol e 105 cv com gasolina, enquanto o câmbio automático CVT simula sete marchas. Não é um sedan de proposta esportiva, mas privilegia a condução tranquila e o uso cotidiano. Outro ponto favorá",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-05T16:03:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/dcEIDu-W99vs80OPTQ4Sqfi0bDw=/1200x675/smart/filters:format(webp):quality(85)/42414960-3112-48e2-b0e9-9d6e24348908.jpg",
+      "score": 4.887,
+      "cobertura": []
+    },
+    {
+      "id": "122e315a5091",
+      "titulo": "Can a Planet X2 explain the oddities of the outer solar system?",
+      "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+      "resumo": "Astronomers’ latest idea for a planet hiding in the outer solar system and messing with objects’ orbits is a relatively small world dubbed Planet X2.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-04T14:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.919680+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_MB_PlanetX2_main.jpg?w=800",
+      "score": 4.397,
+      "cobertura": []
+    },
+    {
+      "id": "a1a8542f17e3",
+      "titulo": "Europe's clean energy transition could increase blackout risks, but those risks can be mitigated by securing the grid",
+      "url": "https://techxplore.com/news/2026-12-europe-energy-transition-blackout-mitigated.html",
+      "resumo": "Wind turbines and solar panels are key to a clean energy future, but generating greener electricity is only half of the challenge. Reporting in the journal Joule, researchers found that Europe's power grid could become more vulnerable to blackouts as it approaches zero carbon emissions. But an investment of €1.1 billion to €2.5 billion annually in power grid stability and transmission infrastructure could reduce the risks.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-04T16:00:11+00:00",
+      "coletado_em": "2026-12-05T18:00:12.880602+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/flashlight.jpg",
+      "score": 3.995,
+      "cobertura": []
+    },
+    {
+      "id": "045df8d9ea2d",
+      "titulo": "Hydrogen planes could avoid contrails as well as CO2 emissions",
+      "url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "Contrails from jet engines play a part in heating the planet, but models suggest hydrogen-powered planes would reduce this warming impact by two-thirds",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-04T12:00:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.918317+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322781210.jpg",
+      "score": 3.703,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "a6c6a229c51c",
+      "titulo": "Mercado Livre nega vazamento massivo de dados de clientes",
+      "url": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
+      "resumo": "Posts no X/Twitter alegavam exposição de dados pessoais e CVV de cartões. Empresa diz que acusações são falsas. Mercado Livre nega vazamento massivo de dados de clientes",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-04T15:43:36+00:00",
+      "coletado_em": "2026-12-05T18:00:12.886659+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2024/05/capa-meli_tb.png",
+      "score": 3.188,
+      "cobertura": []
+    },
+    {
+      "id": "40e818720769",
+      "titulo": "Diretora deixa escapar quando estreia a 2ª temporada do spin-off de Game of Thrones",
+      "url": "https://canaltech.com.br/entretenimento/diretora-deixa-escapar-quando-estreia-a-2-temporada-do-spin-off-de-game-of-thrones/",
+      "resumo": "Diretora deixa escapar quando estreia a 2ª temporada do spin-off de Game of Thrones O Cavaleiro dos Sete Reinos chegou ao streaming no começo de 2026 conquistando o coração dos fãs da obra de George R.R. Martin. Com a segunda temporada já confirmada, parece que a data de estreia do próximo capítulo finalmente foi revelada. Isso porque a diretora Andrea Harkin deixou escapar em seu site a previsão de lançamento da segunda temporada da série. Segundo o Polygon, a informação já foi excluída da página, mas não antes dos fãs descobrirem que a estreia pode estar prevista para fevereiro de 2027. Apesar do vazamento ter deixado os entusiastas da franquia animados, vale ressaltar que a informação ainda não é oficial . A HBO não se pronunciou a respeito da estreia do segundo ano de O Cavaleiro dos Sete Reinos até o momento. Caso a previsão se concretize, a segunda temporada do spin-off de Game of Thrones estrearia na HBO Max e na HBO pouco mais de um ano depois do lançamento do primeiro capítulo do programa. O que esperar da temporada 2 de O Cavaleiro dos Sete Reinos Adaptação dos contos de Dunk e Egg, assinados por George R.R. Martin, O Cavaleiro dos Sete Reinos estreou no começo de 2026 pa",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-04T16:34:00+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/-yqxxx4_kn1JFQf8qzLO6kKrWoc=/1200x675/smart/filters:format(webp):quality(85)/6b021ecd-79ac-46d0-9c8a-322364749fcd.jpg",
+      "score": 3.06,
+      "cobertura": []
+    },
+    {
+      "id": "a900cb6a7363",
+      "titulo": "“iPhone Duo da Motorola” aparece em 48 imagens antes do lançamento",
+      "url": "https://canaltech.com.br/smartphone/iphone-duo-da-motorola-aparece-em-48-imagens-antes-do-lancamento/",
+      "resumo": "“iPhone Duo da Motorola” aparece em 48 imagens antes do lançamento O primeiro celular dobrável amplo da Motorola apareceu em várias renderizações oficiais vazadas antes do lançamento. Chamado de Motorola Razr Flex 27 , o aparelho também vem sendo apelidado de “iPhone Duo da Motorola” por seu formato que lembra um livro aberto e amplia a tela para uso semelhante ao de um tablet. As imagens divulgadas pelo Android Headlines mostram o dispositivo praticamente de todos os ângulos e revelam duas opções de acabamento: PANTONE Botanical Garden, em verde, e uma variante branca cujo nome comercial ainda não foi divulgado. Uma terceira opção, PANTONE Coriander, já havia aparecido em vazamentos anteriores. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Diferente dos modelos Razr tradicionais , que dobram na vertical para formar um aparelho compacto, o Razr Flex 27 terá uma estrutura mais larga, seguindo a proposta de celulares como a linha Galaxy Z Fold. O dispositivo aparece com tela externa plana , câmera frontal centralizada e bordas finas. Já o painel interno terá um pequeno recorte para a câmera frontal no canto superior direito. Na lateral, o aparelho conta com botões de",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-04T19:26:02+00:00",
+      "coletado_em": "2026-12-05T18:00:12.889533+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/4FxbXxrFOEyBOwbPuI0vYSB6BVk=/1200x675/smart/filters:format(webp):quality(85)/8350c1a4-08e6-4e62-a70c-3f7f2c918bb9.png",
+      "score": 0.143,
+      "cobertura": []
+    }
+  ]
+}
