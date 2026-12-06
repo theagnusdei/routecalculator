@@ -1,0 +1,636 @@
+{
+  "medicina": [
+    {
+      "id": "620a21301f08",
+      "titulo": "Integrated health service delivery through medical mobile units helped to reduce deaths among individuals at risk for HIV who also inject drugs",
+      "url": "https://www.nih.gov/news-events/news-releases/integrated-health-service-delivery-through-medical-mobile-units-helped-reduce-deaths-among-individuals-risk-hiv-who-also-inject-drugs",
+      "resumo": "NIH-funded clinical trial shows mobile units may help overcome significant barriers to accessing HIV and addiction treatment, but replication is needed.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-06T17:53:27.802446+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    },
+    {
+      "id": "84dddb32e417",
+      "titulo": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+      "url": "https://www.nih.gov/news-events/news-releases/patient-derived-cancer-models-mirror-drug-response-rates-human-clinical-trials",
+      "resumo": "Validated preclinical models provide a robust tool to accelerate therapeutic development.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-06T17:53:27.802446+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": []
+    },
+    {
+      "id": "b8cb8f2dac41",
+      "titulo": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+      "url": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk",
+      "resumo": "Evidence continues to grow for the potential for long-term health consequences of wildfire smoke exposure.",
+      "fonte": "NIH",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": null,
+      "coletado_em": "2026-12-06T17:53:27.802446+00:00",
+      "imagem_feed": null,
+      "score": 5.5,
+      "cobertura": [
+        "https://medicalxpress.com/news/2026-12-exposure-fine-particulate-wildfires-breast.html"
+      ]
+    },
+    {
+      "id": "1a0a353c9547",
+      "titulo": "Engineers uncover how some cancer drugs accidentally help cancer cells survive",
+      "url": "https://medicalxpress.com/news/2026-12-uncover-cancer-drugs-accidentally-cells.html",
+      "resumo": "Drug resistance is one of the greatest challenges in treating cancer. Even when targeted therapies successfully block the signals of specific cancer-driving proteins that spur tumor growth, some cancer cells can still find alternate ways to survive.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-06T17:00:01+00:00",
+      "coletado_em": "2026-12-06T17:53:27.803818+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/penn-engineers-uncover-1.jpg",
+      "score": 5.45,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "a81f0da0275f",
+      "titulo": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+      "url": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
+      "resumo": "Giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-06T15:00:01+00:00",
+      "coletado_em": "2026-12-06T17:53:27.804522+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/large-head-bones-on-di.jpg",
+      "score": 4.242,
+      "cobertura": []
+    },
+    {
+      "id": "daf870b0f0ac",
+      "titulo": "O triunfo da viola caipira no campo e na cidade",
+      "url": "https://revistapesquisa.fapesp.br/o-triunfo-da-viola-caipira-no-campo-e-na-cidade/",
+      "resumo": "Vídeo conta como o instrumento atravessou a história do Brasil, das festas religiosas à música popular, passando por festivais e orquestras",
+      "fonte": "Revista Pesquisa FAPESP",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-06T13:22:08+00:00",
+      "coletado_em": "2026-12-06T17:53:27.805468+00:00",
+      "imagem_feed": null,
+      "score": 4.24,
+      "cobertura": []
+    },
+    {
+      "id": "4a6104f02777",
+      "titulo": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+      "resumo": "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and diversity evolved have remained unclear.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-05T22:00:06+00:00",
+      "coletado_em": "2026-12-06T17:53:27.804522+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-brain-region-r.jpg",
+      "score": 4.184,
+      "cobertura": []
+    },
+    {
+      "id": "b7d1385f4266",
+      "titulo": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+      "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
+      "resumo": "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. By targeting a key metabolic enzyme, the team successfully expanded functional mouse blood stem cells approximately 500-fold in laboratory culture over 30 days. The findings, published in Nature Communications, could pave the way for new technologies to expand human blood stem cells for transplantation and regenerative medicine.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-05T21:00:01+00:00",
+      "coletado_em": "2026-12-06T17:53:27.804522+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-discover-h-15.jpg",
+      "score": 4.148,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "6e0fd3be32c2",
+      "titulo": "How to choose the right perception for mobile robots",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "resumo": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-05T16:01:05+00:00",
+      "coletado_em": "2026-12-06T17:53:27.805871+00:00",
+      "imagem_feed": null,
+      "score": 3.349,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "8a74c94df474",
+      "titulo": "Five more stable kernel updates",
+      "url": "https://lwn.net/Articles/1111654/",
+      "resumo": "The 7.3.8 , 6.18.67 , 6.12.121 , 6.6.164 , and 6.1.194 stable kernel updates have been released; each contains another large set of important fixes.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-06T15:09:49+00:00",
+      "coletado_em": "2026-12-06T17:53:27.806840+00:00",
+      "imagem_feed": null,
+      "score": 4.758,
+      "cobertura": []
+    },
+    {
+      "id": "215bbf9e7395",
+      "titulo": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. By Steef-Jan Wiggers",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-06T05:30:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.806288+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg",
+      "score": 4.178,
+      "cobertura": []
+    },
+    {
+      "id": "75bb16e64d32",
+      "titulo": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-05T12:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.806288+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/google-abfs-large-git-repos/en/headerimage/google-adk-java-1-0-1796468730920.jpeg",
+      "score": 3.556,
+      "cobertura": []
+    },
+    {
+      "id": "09879d6bac4a",
+      "titulo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos",
+      "url": "https://canaltech.com.br/hardware/amd-fsr-vs-nvidia-dlss-como-geracao-de-quadros-multiplica-fps-nos-jogos/",
+      "resumo": "AMD FSR vs NVIDIA DLSS: entenda como a geração de quadros multiplica o FPS nos jogos Nos últimos anos, a corrida por mais desempenho nos jogos de PC deixou de depender exclusivamente do poder bruto de rasterização das placas de vídeo para se apoiar cada vez mais em algoritmos avançados de software e inteligência artificial. Hoje, duas siglas dominam as configurações gráficas de qualquer lançamento moderno: AMD FSR e NVIDIA DLSS . Embora ambas tenham nascido com o foco em reconstrução de imagem (o famoso upscaling), renderizando o jogo em uma resolução interna menor para reconstruí-la para a resolução nativa do monitor, o verdadeiro multiplicador de taxas de quadros veio com a geração de quadros . Vamos entender como cada empresa aborda essa técnica, quais gerações de hardware são suportadas e qual é o impacto real na latência. Como funciona a geração de quadros? Em um pipeline tradicional de renderização, a CPU prepara os dados da cena e a GPU desenha cada quadro completo do zero antes de enviá-lo para o monitor. A geração de quadros altera essa lógica: em vez de fazer com que a placa de vídeo calcule toda a geometria, sombras e iluminação de cada frame novo, algoritmos analisam do",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T15:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/FP3kol0_elqS14B-k1oTd6MGDBA=/1200x675/smart/filters:format(webp):quality(85)/87e2bbef-e04b-4dae-aa79-7051d76fc0b2.jpg",
+      "score": 3.023,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "b615319bc456",
+      "titulo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks?",
+      "url": "https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/",
+      "resumo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks? Escolher um notebook exige olhar muito além da numeração principal da CPU, como AMD Ryzen 5 , Ryzen 7 ou Ryzen 9 , ou da geração do chip. Logo ao final do nome do modelo, o Time Vermelho, por exemplo, adiciona letras que definem o perfil térmico (TDP) e o foco de uso desse hardware . Na prática, dois notebooks com chips Ryzen 7 da mesma geração podem entregar experiências completamente diferentes : enquanto um prioriza autonomia de bateria longe da tomada em um chassi fino, outro sacrifica a portabilidade para manter clocks elevados durante horas de renderização 3D ou jogos pesados. Entender o significado das siglas HX, HS, U e LP evita comprar um equipamento subdimensionado para o trabalho ou pesado demais para a rotina diária. HX: desempenho máximo em notebooks A sigla HX (como nos Ryzen 9000HX) representa o topo da hierarquia de desempenho da AMD para notebooks . Diferente dos chips mobile tradicionais, os processadores Ryzen HX utilizam o mesmo silício desenvolvido originalmente para PCs de mesa, adaptado em um encapsulamento mais fino para caber dentro de notebooks robustos. Com TDP padrão a partir de 55 W ",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-06T15:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/x7018MBoARu9HR62va5bWbBTIZY=/1200x675/smart/filters:format(webp):quality(85)/efe303cb-157d-4e13-a910-918e0eff3881.jpg",
+      "score": 5.792,
+      "cobertura": []
+    },
+    {
+      "id": "75fb5a6b58ff",
+      "titulo": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "resumo": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-06T16:06:54+00:00",
+      "coletado_em": "2026-12-06T17:53:27.807174+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/yosPLoq34bH7MmNchxwuse-1920-80.jpg",
+      "score": 5.505,
+      "cobertura": []
+    },
+    {
+      "id": "bcdda59b3db5",
+      "titulo": "Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia",
+      "url": "https://olhardigital.com.br/2026/12/06/pro/chefe-da-cia-cita-lei-chinesa-ao-comentar-suspeitas-no-caso-nvidia/",
+      "resumo": "John Ratcliffe afirmou que cidadãos da China devem colaborar com os serviços de inteligência do país, mas não confirmou que Alice Huang tenha repassado informações da fabricante de chips a Pequim O post Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "hardware"
+      ],
+      "publicado": "2026-12-06T16:40:46+00:00",
+      "coletado_em": "2026-12-06T17:53:27.814511+00:00",
+      "imagem_feed": null,
+      "score": 5.315,
+      "cobertura": []
+    },
+    {
+      "id": "16591b0e3c2d",
+      "titulo": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "resumo": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-06T12:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.807174+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-1920-80.jpg",
+      "score": 5.123,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "96ac50bf2f27",
+      "titulo": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+      "resumo": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-05T16:30:01+00:00",
+      "coletado_em": "2026-12-06T17:53:27.807978+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-unveils-two-billi.jpg",
+      "score": 5.011,
+      "cobertura": []
+    },
+    {
+      "id": "d96f2030dc23",
+      "titulo": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+      "resumo": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-06T15:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.808526+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/zNQyp8yfyHiJ5DzavQyJ8X-1920-80.jpg",
+      "score": 4.592,
+      "cobertura": []
+    },
+    {
+      "id": "6c55a4aa4728",
+      "titulo": "Sua banda larga está lenta? Brasil terá velocímetro oficial",
+      "url": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/",
+      "resumo": "Ferramenta oferecida pela Anatel vai funcionar como evidência para contestar a qualidade do serviço oferecido pelas operadoras. Sua banda larga está lenta? Brasil terá velocímetro oficial",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-06T15:20:19+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817380+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2023/10/governo-cria-meta-internet-movel.jpg",
+      "score": 4.476,
+      "cobertura": []
+    },
+    {
+      "id": "6ae87999796a",
+      "titulo": "Do black holes destroy information?",
+      "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+      "resumo": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-06T11:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.808526+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/B7hCh33mRC43LZBWJcduvd-1920-80.jpg",
+      "score": 4.243,
+      "cobertura": []
+    }
+  ],
+  "quantica": [
+    {
+      "id": "0cc4ef5ca8af",
+      "titulo": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+      "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolerant quantum computer based in the UK, […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-06T09:31:34+00:00",
+      "coletado_em": "2026-12-06T17:53:27.808941+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-4.27.57-AM.png",
+      "score": 4.934,
+      "cobertura": []
+    },
+    {
+      "id": "b9d6ae69d566",
+      "titulo": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+      "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:44:43+00:00",
+      "coletado_em": "2026-12-06T17:53:27.808941+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/rbk_hlztfpk.jpg",
+      "score": 4.142,
+      "cobertura": []
+    },
+    {
+      "id": "c84099acbf9a",
+      "titulo": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+      "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "resumo": "Insider Brief PRESS RELEASE — OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s technological independence, economic competitiveness and national security. OQC, a global leader in quantum computing, today announces it has been awarded a significant contract under ProQure, […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:26:51+00:00",
+      "coletado_em": "2026-12-06T17:53:27.808941+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png",
+      "score": 4.134,
+      "cobertura": []
+    },
+    {
+      "id": "03563b282bee",
+      "titulo": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+      "url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+      "resumo": "Insider Brief PRESS RELEASE — Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy two quantum computers. This project is supported through ProQure, the UK government’s program, developed and delivered […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-05T15:17:20+00:00",
+      "coletado_em": "2026-12-06T17:53:27.808941+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.16.31-AM.png",
+      "score": 4.13,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "54cda497a517",
+      "titulo": "Apple reality-distortion gadgets, Anthropic panic, and other must-reads from Foundry tech sites",
+      "url": "https://www.pcworld.com/article/3306836/apple-reality-distortion-gadgets-anthropic-encryption-panic-and-other-must-reads-from-foundry-tech-sites.html",
+      "resumo": "We’ll start the Sunday link roundup with a Macworld story that revisits Apple’s reality distortion field. Executive editor Michael Simon observes that while the iPhone Duo and HomeView smart home hub are getting dragged in public user feedback, the “ new Apple stuff that no one wants is all sold out .” Is the gear sold out because Apple is creating artificial scarcity? Or do customers want the new toys so badly that they’ll ignore the criticism and put themselves on a back-order list? We’ll never know, but let’s take a moment to appreciate the unchecked enthusiasm of Apple’s diehard faithful. “ Dude, you’re getting a Dell! ” wasn’t really a thing in 2001 and remains not a thing today. Indeed, there’s no single halo computer in the PC universe, and as PCWorld’s own executive editor, Brad Chacos, wrote this week, “ Everything I love about PC hardware is happening in monitors .” Read the article for a fast-paced overview of the latest developments in affordable but increasingly innovative desktop displays. Then check out staff writer Michael Crider’s report on a “capybara terrarium mouse .” The capybara was all the PCWorld staff could talk about when the story went live on Thursday. I",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-06T14:31:58+00:00",
+      "coletado_em": "2026-12-06T17:53:27.810250+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3306836-0-97664000-1796567527-IphoneDuo-hero2.jpg?quality=50&strip=all",
+      "score": 5.347,
+      "cobertura": []
+    },
+    {
+      "id": "16591b0e3c2d",
+      "titulo": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "resumo": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-06T12:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.807174+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/PMYKTpAHf85wzqJeRCoAPS-1920-80.jpg",
+      "score": 5.123,
+      "cobertura": []
+    },
+    {
+      "id": "b68409c2c496",
+      "titulo": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "resumo": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]",
+      "fonte": "The Verge",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-06T14:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.811983+00:00",
+      "imagem_feed": null,
+      "score": 4.847,
+      "cobertura": []
+    },
+    {
+      "id": "ffc6897fceed",
+      "titulo": "PC shipments are headed for their lowest level since 2005, and the AI memory crunch is why",
+      "url": "https://www.techspot.com/news/114833-pc-shipments-headed-their-lowest-level-since-2005.html",
+      "resumo": "IDC's latest forecasts point to a steep decline in PC and smartphone shipments in 2026 and 2027, before a slight rebound in 2028. Unfortunately for customers looking to buy a brand-new phone or build a new computer, the light at the end of the tunnel looks considerably brighter for memory... Read Entire Article",
+      "fonte": "TechSpot",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-06T16:33:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.810988+00:00",
+      "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-04-ts3_thumbs-ebc.jpg",
+      "score": 4.751,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "9c0360d53e81",
+      "titulo": "Como transformar um roteiro em vídeo para o YouTube usando IA?",
+      "url": "https://canaltech.com.br/inteligencia-artificial/como-transformar-roteiro-em-video-para-youtube-usando-ia/",
+      "resumo": "Como transformar um roteiro em vídeo para o YouTube usando IA? Ferramentas de inteligência artificial (IA) como CapCut, Google Flow e Canva permitem produzir vídeos para o YouTube a partir de um roteiro. Com elas, é possível criar cenas, gerar narrações e utilizar apresentadores virtuais sem precisar investir em equipamentos de gravação. Algumas dessas plataformas oferecem acesso gratuito, embora tenham limitações quanto à quantidade de vídeos que podem ser gerados, à duração das cenas e à resolução dos arquivos. Para quem deseja criar um canal no YouTube e ganhar dinheiro com os vídeos, também é importante conhecer as diferenças entre os formatos de publicação e as regras de monetização de conteúdos produzidos com IA. Neste texto você encontra: 4 ferramentas de IA para transformar roteiros em vídeos Como preparar um roteiro para gerar vídeos com IA? Shorts ou vídeos tradicionais: qual formato escolher? Como funciona a contagem de visualizações do YouTube? É possível monetizar vídeos feitos com IA no YouTube? 4 ferramentas de IA para transformar roteiros em vídeos As ferramentas abaixo podem ser utilizadas individualmente ou em conjunto, dependendo do tipo de conteúdo que você pret",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-06T17:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/XgiqLjCgkHvhPuKF4sHa1y5zJKA=/1200x675/smart/filters:format(webp):quality(85)/fe5d869d-3f8c-469d-a973-0a5cbb558392.png",
+      "score": 5.0,
+      "cobertura": []
+    },
+    {
+      "id": "95200e81dd53",
+      "titulo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer",
+      "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-claude-design/",
+      "resumo": "O que é o Claude Design? Entenda o que a ferramenta pode fazer O Claude Design é uma ferramenta para criar artes, elementos gráficos e outros ativos visuais dentro da IA da Anthropic. Prompts simples podem ser transformados em arquivos prontos e editáveis sem a necessidade de usar um aplicativo externo para isso. O recurso é totalmente integrado ao Claude , então pode considerar informações como relatórios, arquivos e conversas para gerar os arquivos. Lançado em abril de 2026, o Design está disponível na aba de Artefatos e concorre com Gemini e ChatGPT na criação de artes digitais. A seguir, o Canaltech explica os diferenciais do modo. O que o Claude Design pode criar? O Claude pode criar vídeos, imagens estáticas e outros elementos interativos. Confira algumas possibilidades: Logos e posts para redes sociais Apresentações de slides Vídeos e ajustes com motion design Dashboards interativos Gráficos, tabelas e infográficos Banners para sites Sites interativos Telas para aplicativos ( mockups ) Como acessar o Claude Design O Claude Design pode ser acessado pela seção “Artefatos” do menu lateral e com o comando “/Design”. Todas as conversas e interações com a ferramenta são sinalizada",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-06T10:30:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/aQeXBd5cTDpcY7k1P6OBnm_-a4k=/1200x675/smart/filters:format(webp):quality(85)/4ef463f1-605c-4ee7-be94-35fafeebbf38.png",
+      "score": 4.905,
+      "cobertura": []
+    },
+    {
+      "id": "e6b718ed3859",
+      "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "resumo": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "fonte": "TechCrunch",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-06T16:32:36+00:00",
+      "coletado_em": "2026-12-06T17:53:27.813235+00:00",
+      "imagem_feed": null,
+      "score": 4.6,
+      "cobertura": []
+    },
+    {
+      "id": "863a7e989cdb",
+      "titulo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
+      "url": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+      "resumo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares Moto AI e Qira são duas soluções da Motorola para integrar recursos de IA nos celulares da empresa. Apesar de terem funções específicas, existem diferenças entre ambos os assistentes de inteligência artificial. O Moto AI foi lançado em 2025 pela empresa para concorrer com o Galaxy AI, da Samsung, e alguns recursos do Google Gemini. A Qira foi anunciada neste ano, estreou no Motorola Signature 27 e reforçou o ecossistema entre Motorola e Lenovo . Qira e Moto AI são a mesma coisa? Não. A Qira funciona como uma evolução do Moto AI : incorpora alguns recursos já existentes, mas cria um ambiente personalizado e integrado entre aparelhos de Motorola e Lenovo. Funções para criar imagens, transcrever reuniões e resumir mensagens são mantidas, mas a grande diferença é a sincronização . Uma conversa iniciada num computador da Lenovo pode ser recuperada no celular e vice-versa, por exemplo. O que muda com a Qira? A Motorola Qira tem novas formas de ativação, incluindo pop-up na tela, atalho nas teclas laterais e o comando de voz “Hey, Qira” . O menu suspenso é o mesmo entre dispositivos com ícones para abrir o modo de voz, gr",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "biologia",
+        "hardware",
+        "astrofisica",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-05T16:30:06+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/_XOfADzkWPzuKBkTmijqbaswcQw=/1200x675/smart/filters:format(webp):quality(85)/7239dc48-5e74-4af3-814a-3690aa753d1a.jpg",
+      "score": 4.561,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "b8142c86f121",
+      "titulo": "\"Apagão elétrico\": entenda a dor de cabeça que afeta oficinas no Brasil",
+      "url": "https://canaltech.com.br/carros/apagao-eletrico-entenda-a-dor-de-cabeca-que-afeta-oficinas-no-brasil/",
+      "resumo": "\"Apagão elétrico\": entenda a dor de cabeça que afeta oficinas no Brasil O carro eletrificado , seja ele híbrido ou elétrico puro, caiu no gosto do brasileiro, e isso já é fato consumado. Essa mudança de mercado tem obrigado empresas e governo a investirem cada vez mais em infraestrutura de recarga , mas há um outro gargalo bastante preocupante que, de acordo com o Grupo Oficina Brasil, não vem crescendo na mesma proporção. Estamos falando das oficinas e, claro, dos mecânicos responsáveis pela reparação e conserto desse tipo de veículo. De acordo com o levantamento do Oficinal Brasil, apenas 16% dos mecânicos entrevistados afirmaram estar preparados para trabalhar com sistemas de alta tensão. Outros 63% admitiram não ter qualificação suficiente, enquanto 21% afirmaram que preferem não realizar nenhum tipo de intervenção elétrica e, assim, continuam restritos aos serviços convencionais. O receio não é sem motivo. Trabalhar com baterias e outros componentes de alta tensão exige conhecimento específico e procedimentos de segurança que vão além de uma formação básica em eletricidade, como a NR-10. Na hora de identificar defeitos, a bateria principal é a maior fonte de dúvidas , citada p",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-06T16:04:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/inLnfRF1O9gjYy3jeNdAGRDm-YE=/1200x675/smart/filters:format(webp):quality(85)/fd307491-59d3-4e38-9682-967a5bc34639.jpeg",
+      "score": 4.4,
+      "cobertura": []
+    },
+    {
+      "id": "b615319bc456",
+      "titulo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks?",
+      "url": "https://canaltech.com.br/hardware/o-que-significam-siglas-hx-hs-u-e-lp-cpus-amd-notebooks/",
+      "resumo": "O que significam as siglas HX, HS, U e LP nas CPUs AMD para notebooks? Escolher um notebook exige olhar muito além da numeração principal da CPU, como AMD Ryzen 5 , Ryzen 7 ou Ryzen 9 , ou da geração do chip. Logo ao final do nome do modelo, o Time Vermelho, por exemplo, adiciona letras que definem o perfil térmico (TDP) e o foco de uso desse hardware . Na prática, dois notebooks com chips Ryzen 7 da mesma geração podem entregar experiências completamente diferentes : enquanto um prioriza autonomia de bateria longe da tomada em um chassi fino, outro sacrifica a portabilidade para manter clocks elevados durante horas de renderização 3D ou jogos pesados. Entender o significado das siglas HX, HS, U e LP evita comprar um equipamento subdimensionado para o trabalho ou pesado demais para a rotina diária. HX: desempenho máximo em notebooks A sigla HX (como nos Ryzen 9000HX) representa o topo da hierarquia de desempenho da AMD para notebooks . Diferente dos chips mobile tradicionais, os processadores Ryzen HX utilizam o mesmo silício desenvolvido originalmente para PCs de mesa, adaptado em um encapsulamento mais fino para caber dentro de notebooks robustos. Com TDP padrão a partir de 55 W ",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-06T15:00:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/x7018MBoARu9HR62va5bWbBTIZY=/1200x675/smart/filters:format(webp):quality(85)/efe303cb-157d-4e13-a910-918e0eff3881.jpg",
+      "score": 4.292,
+      "cobertura": []
+    },
+    {
+      "id": "f5bc81d09083",
+      "titulo": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "resumo": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+      "fonte": "ScienceDaily",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-06T06:39:56+00:00",
+      "coletado_em": "2026-12-06T17:53:27.813671+00:00",
+      "imagem_feed": null,
+      "score": 3.946,
+      "cobertura": []
+    },
+    {
+      "id": "47fb091b9696",
+      "titulo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km",
+      "url": "https://canaltech.com.br/carros/sedan-japones-fica-no-precinho-e-e-opcao-ao-cronos-0km/",
+      "resumo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km Nem todo mundo precisa comprar um carro zero-quilômetro para fazer uma boa escolha . No mercado de usados , alguns modelos ainda entregam um conjunto interessante de mecânica, conforto e equipamentos por um preço bem abaixo do cobrado por um sedan básico novo. É o caso do Toyota Yaris Sedan XLS 2020 , que já saiu de linha, mas continua sendo uma alternativa para quem procura um carro automático e bem equipado. A versão tem preço médio de R$ 81.588 na Tabela Fipe do mês. Com motor 1.5 aspirado, transmissão automatizada, tipo CVT , e uma lista de itens que inclui até teto solar, o japonês pode ser uma opção mais interessante que alguns modelos zero-quilômetro de entrada. O Fiat Cronos Drive 1.0 , por exemplo, custa mais e oferece um pacote mais simples. Quais são os pontos fortes do Yaris Sedan? O principal argumento do Yaris está na combinação de mecânica conhecida e equipamentos de conforto . Seu motor 1.5 flex entrega até 110 cv com etanol e 105 cv com gasolina, enquanto o câmbio automático CVT simula sete marchas. Não é um sedan de proposta esportiva, mas privilegia a condução tranquila e o uso cotidiano. Outro ponto favorá",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-05T16:03:00+00:00",
+      "coletado_em": "2026-12-06T17:53:27.817913+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/dcEIDu-W99vs80OPTQ4Sqfi0bDw=/1200x675/smart/filters:format(webp):quality(85)/42414960-3112-48e2-b0e9-9d6e24348908.jpg",
+      "score": 3.55,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": []
+}
