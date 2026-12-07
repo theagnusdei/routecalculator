@@ -1,0 +1,399 @@
+[
+  {
+    "categoria": "medicina",
+    "candidato": {
+      "id": "4e0fe4170ef5",
+      "titulo": "Healthy diet helps patients prepare for colorectal cancer surgery",
+      "url": "https://medicalxpress.com/news/2026-12-healthy-diet-patients-colorectal-cancer.html",
+      "resumo": "University of Chicago Medicine researchers have developed a low-fat, high-fiber diet for patients awaiting colorectal cancer surgery. The diet changed gut bacteria in ways that could reduce the risk of complications and cancer recurrence.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-07T21:00:06+00:00",
+      "coletado_em": "2026-12-07T22:52:52.591291+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-fiber-diet.jpg",
+      "score": 6.344,
+      "cobertura": []
+    },
+    "texto_fonte": "Healthy diet helps patients prepare for colorectal cancer surgery\nGet Instant Summarized Text (GIST)\nIn a 15-patient pilot trial, a three-week high-fiber, low-fat diet before colorectal cancer surgery was well tolerated and reduced gut microbial collagenase activity. No postoperative infections or cancer recurrences were observed over an average of one year, but the trial did not establish that the diet prevented either outcome.\nThis summary was automatically generated using AI. Full disclaimer\nUniversity of Chicago Medicine researchers have developed a low-fat, high-fiber diet for patients awaiting colorectal cancer surgery. The diet changed gut bacteria in ways that could reduce the risk of complications and cancer recurrence.\nIn the pilot Dietary Intervention to Enhance Outcome Trial (DIET), which explored the benefits of optimizing the gut microbiome before bowel surgery, patients experienced no postoperative infections or problems tolerating the diet.\n\"This is the next frontier in how we can intervene in the gut microbiome to change outcomes,\" said UChicago Medicine colorectal surgeon Benjamin Shogan, MD. \"If we can figure out who actually needs a nutritional intervention, provide that until they're ready for surgery and then operate, we can bring this surgical treatment into the current century.\"\nNone of the 15 study participants experienced cancer recurrence during an average of one year of follow-up.\nTapping into the gut microbiome\nThe gut microbiome consists of trillions of microorganisms, including bacteria, that help regulate digestion, metabolism and immune function. These microorganisms can behave differently depending on their environment and affect other parts of the body, including the brain, liver and eyes.\nResearchers are investigating whether changing this microbial community can reduce complications and improve cancer surgery outcomes.\nShogan's previous research found that mice fed high-fat diets that then had part of their bowel removed (a procedure similar to surgery for colorectal cancer in people) had gut bacteria that could impair healing and help leftover cancer cells spread.\nBut these changes weren't permanent.\n\"If we fed the mice a high-fiber, low-fat diet, their microbiome wasn't enriched with these bad bugs,\" Shogan said. \"The mice didn't get infections and they didn't get cancer recurrence.\"\nFor the DIET trial, 15 colorectal cancer patients received tailored breakfasts, lunches and dinners for three weeks. They provided stool and blood samples before and during the diet and after surgery.\nEarly results suggest the diet reduced harmful activity among gut microorganisms, including production of collagenase, an enzyme that breaks down connective tissue. Researchers also tracked these changes in patients' blood, potentially providing a way to help surgeons assess when patients are ready for surgery.\n\"A future blood test could be developed to determine the readiness of the gut microbiome,\" Shogan said.\nMaking healthy meals appealing to patients\nShawanna Kennedy, lead chef for Culinary Medicine at UChicago Medicine, prepared fresh, high-fiber, low-fat meals, including coconut curry shrimp, oven-fried chicken and oatmeal. Meals were delivered to patients' homes twice a week.\nKennedy increased fiber by making substitutions, such as whole-wheat pasta for enriched pasta and plant-based proteins for animal-based ones. Patients could still eat their own food, and taste was a priority.\n\"One patient mentioned that we didn't have to send hummus because he was never going to eat it,\" Kennedy said, adding that the patient changed his mind after she convinced him to try it.\nPatients tracked their food intake by shading in a picture of each meal. On average, they ate about 71% of the meals provided.\nHelping patients take an active role in care\nShogan said the intervention helped patients feel more engaged in their treatment.\n\"The time between diagnosis and surgery is just idle waiting, and patients want to be proactive,\" he said. \"Now we can tell them what to do, and patients love it because they're actively taking part in their care.\"\nTammy Houston, a nursing manager at UChicago Medicine, participated in the program before Shogan removed a cancerous polyp and lymph nodes in March 2025. She appreciated the personalized meal plan, fresh food and flexibility to eat her own meals.\n\"Before I started the program, they asked me about the foods I typically ate, the types of meat I preferred and what I enjoyed eating,\" Houston said. \"They built my meal plan around those preferences, which I really appreciated. I honestly wished the program could have lasted longer.\"\nThe experience also encouraged her to try new foods.\n\"They incorporated foods I was familiar with but also asked if I was open to trying new things,\" Houston said. \"I wasn't someone who typically ate cold cereal, but they introduced me to a cereal that was so good I remember asking the dietitian for the name because I wanted to buy it myself.\"\nHouston had no surgical complications and is cancer-free.\n\"I feel absolutely amazing,\" she said.",
+    "autor_fonte": "Sarah Richards",
+    "site_fonte": "Medical Xpress",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/high-fiber-diet.jpg",
+    "imagem_arquivo": "imagens/medicina-healthy-diet-helps-patients-prepare-for.jpg",
+    "imagem_credito": "Medical Xpress",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://medicalxpress.com/news/2026-12-healthy-diet-patients-colorectal-cancer.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "biologia",
+    "candidato": {
+      "id": "935c278817f7",
+      "titulo": "An octopus-like enzyme uses 'tentacles' to capture hard-to-reach proteins",
+      "url": "https://phys.org/news/2026-12-octopus-enzyme-tentacles-capture-hard.html",
+      "resumo": "The targeted destruction of molecules plays an essential role in the proper functioning of our bodies. At the University of Lausanne (Unil), a research group from the Department of Immunobiology has uncovered a previously unknown protein-capture mechanism: to catch its targets, the protease MALT1 extends structures resembling tentacles, much like an octopus.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-07T22:50:08+00:00",
+      "coletado_em": "2026-12-07T22:52:52.592512+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-octopus-like-enzyme.jpg",
+      "score": 5.545,
+      "cobertura": []
+    },
+    "texto_fonte": "An octopus-like enzyme uses 'tentacles' to capture hard-to-reach proteins\nGet Instant Summarized Text (GIST)\nUbiquitin chains attached to the immune protease MALT1 recruit nearby proteins with weak cleavage motifs, enabling MALT1 to cleave them. Disrupting this recruitment could selectively block cleavage of these substrates while preserving activity toward others.\nThis summary was automatically generated using AI. Full disclaimer\nThe targeted destruction of molecules plays an essential role in the proper functioning of our bodies. At the University of Lausanne (Unil), a research group from the Department of Immunobiology has uncovered a previously unknown protein-capture mechanism: to catch its targets, the protease MALT1 extends structures resembling tentacles, much like an octopus.\nTentacles extending into space to catch prey: No, this is not the opening scene of a documentary about the deep sea, but rather the molecular mechanism uncovered by a study led by Margot Thome-Miazza, a full professor at Unil's Faculty of Biology and Medicine.\nPublished in the journal Cell Reports, the work by the biologist and her team reveals a previously unknown mode of action of MALT1. This enzyme, which belongs to the protease family, is involved in regulating the immune response by cleaving certain cellular proteins. Its activity is essential for the proper functioning of the immune system. However, when its activity becomes excessive, it can contribute to the development of autoimmune diseases or certain cancers, particularly lymphomas.\nA molecular net for capturing targets\n\"We have been studying MALT1 for a long time. Throughout all these years, we have wondered how this enzyme manages to cleave certain proteins that, as we knew, do not display the 'classical' characteristics,\" explains Thome-Miazza.\nMALT1 becomes active, among other situations, during the activation of T lymphocytes, immune cells that recognize antigens. These are foreign elements in the body, originating, for example, from pathogens. T-cell activation triggers a cascade of molecular reactions in which the protease participates. For several years, however, biologists have been intrigued by some of the proteins that MALT1 is expected to cleave: their structures do not display the \"classical\" motifs required for efficient cleavage.\nThrough various molecular analyses, the scientists discovered an unexpected strategy: MALT1 coats itself with ubiquitin chains. Ubiquitin is a small protein that normally attaches to other proteins to mark them for degradation. In this case, however, it forms chains on the surface of the enzyme, resembling tentacles. These structures then enable the protease to capture its targets. MALT1 thus creates a kind of molecular net to attract and capture the proteins it needs to cleave.\n\"This strategy enables MALT1 to cleave a group of proteins that do not display sufficiently strong molecular signals to be captured by the usual mechanism. Furthermore, it allows the protease, which is part of a large multimolecular complex, to act locally by capturing proteins that it would have difficulty reaching through simple diffusion within the cellular environment,\" explains Thome-Miazza. Ultimately, this mechanism also ensures fine-tuned regulation of MALT1 activity through the addition or removal of these tentacle-like ubiquitin chains.\nGreater efficiency, with therapeutic potential\nAccording to Dr. Marcus Long, an immunologist and the first author of the study, this discovery could open up new avenues for developing treatments that more precisely target MALT1 activity.\n\"In certain autoimmune diseases, as well as in the development of lymphomas, we know that this protease exhibits excessive activity. Reducing its activity using specific inhibitors could therefore represent a therapeutic strategy,\" explains Thome-Miazza.\nSeveral chemical compounds targeting MALT1 have been developed based on fundamental research conducted by her laboratory and are currently being evaluated in clinical trials. However, current approaches have certain limitations that it may now be possible to overcome.\n\"Existing inhibitors block the overall activity of the enzyme, which can lead to side effects. Our discovery allows us to envision a more selective approach: targeting the modification of MALT1 by ubiquitin chains in order to prevent the recruitment and cleavage of certain targets while preserving its action on others,\" emphasizes the professor.\nThe next step will be to test this mechanism in animal models to determine whether blocking it lives up to its promise and could indeed contribute to the development of better treatments for certain autoimmune diseases and lymphomas.\nPublication details\nThe protease MALT1 uses K63-linked and linear ubiquitin chains to recruit and cleave substrates containing ubiquitin binding domains, Cell Reports (2026). DOI: 10.1016/j.celrep.2026.11837. www.cell.com/cell-reports/full … 7(26)01458-0?rss=yes",
+    "autor_fonte": "University",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/an-octopus-like-enzyme.jpg",
+    "imagem_arquivo": "imagens/biologia-an-octopus-like-enzyme-uses-tentacles-to.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-octopus-enzyme-tentacles-capture-hard.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "robotica",
+    "candidato": {
+      "id": "4dc5c2d5dd6a",
+      "titulo": "Inside Motional’s road to driverless robotaxis with Uber",
+      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "resumo": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-07T18:53:47+00:00",
+      "coletado_em": "2026-12-07T22:52:52.594767+00:00",
+      "imagem_feed": null,
+      "score": 4.989,
+      "cobertura": []
+    },
+    "texto_fonte": "Motional launched its first fully driverless commercial robotaxi service on Uber in Las Vegas. Motional said it has logged more than 1 million miles of autonomous driving in Las Vegas, including some with safety operators aboard.\nUber riders can now be matched with Motional’s all-electric IONIQ 5 robotaxis for trips between hundreds of destinations. The service covers designated casino pickup zones along the Strip, curbside locations downtown, and other shopping, dining, and entertainment destinations.\n“Vegas is a great place for ride-hail service because there are so many tourists. A lot of people come to Vegas and don’t want to rent a car,” Laura Major, president and CEO of Motional, told The Robot Report. “For us, it made a great starting point to focus on an urban area that has a lot of density, a lot of traffic, and pedestrians.”\nMotional joins Zoox in offering fully driverless rides through Uber in Las Vegas. The Amazon subsidiary launched its public Las Vegas service through its own app in September 2025 and added its purpose-built robotaxis to Uber on Nov. 16, 2026.\nA four-year road to driverless service\nMotional and Uber began offering supervised robotaxi rides to the public in Las Vegas in December 2022. Motional had targeted 2023 for its first fully driverless commercial passenger service in the city. In May 2024, the company announced it would pause commercial deployments and focus on developing its autonomous driving technology.\n“We were running a supervised pilot previously, and we were building up to taking the safety driver out in that 2023 timeframe,” Major said. “We, at that point, made an active decision to actually pause the commercial activities and refocus on the technology because there were a tremendous amount of breakthroughs that were happening in the AI space.”\nMajor said advances in generative AI and large language models prompted Motional to rethink its autonomous driving architecture and adopt what she described as an AI-first approach.\n“We saw a really big opportunity to move from something that could achieve an initial safe driverless capability to something that could set us up to not just get that first step done, but also have a path to a scalable and profitable solution,” Major said.\nMotional and Uber resumed public robotaxi rides in Las Vegas in March 2026 with onboard safety drivers.\nWhy Motional is using Uber to reach riders\nCustomers who request UberX, Uber Electric, Uber Comfort, or Uber Comfort Electric within the service area may be matched with a Motional robotaxi at no extra charge. The Uber app notifies riders of the match and lets them accept it or switch to a ride with a human driver. Riders can increase their chances of a match through the app’s Ride Preferences settings.\n“We saw this opportunity to make an extraordinary ride available in a part of people’s ordinary lives,” Major said. “They just open the app that they’re using for ride-hail services. If our car can be matched to meet their needs, it’ll be matched.”\n“We don’t want to just target early adopters and people who seek this out. We want to make this available to mainstream users and really have people who might not know what a robotaxi is get that experience of a safe and comfortable ride where they’re in control,” Major said.\nHow do robotaxis earn public trust?\nMajor said Motional’s safety case rests on three priorities. The company must follow responsible practices across the organization, including in design and testing, build a resilient vehicle architecture, and ensure the robotaxi drives competently.\nAccording to Motional, independent assessor TÜV SÜD confirmed the company’s safety case program conforms to the Automated Vehicle Safety Consortium’s Best Practice for Safety Case Assessment (AVSC-D-04-2025). TÜV SÜD also reviewed the structure of Motional’s driverless safety case and its supporting evidence. Motional conducted separate readiness reviews with Hyundai Motor Group, which co-developed the robotaxi, and with Uber, its ride-hailing partner.\n“We feel that trust needs to be earned, so we really focus on that,” Major said. “That’s why we publish our safety framework white paper, why we share the TÜV SÜD assessment results, and why we work with them in the first place.”\nWhen a robotaxi encounters an unusual situation, remote assistance staff can provide guidance or confirm a route, according to Motional’s safety framework. The onboard driving system controls steering and braking, handles collision avoidance, and can reject the guidance.\n“We focus on not just creating a driverless capability, but really creating a driverless capability that achieves the safety standards and is set up to create a profitable service,” Major said.",
+    "autor_fonte": "Brianna Wessling",
+    "site_fonte": "The Robot Report",
+    "imagem_url": "https://www.therobotreport.com/wp-content/uploads/2026/12/motional-featured.jpg",
+    "imagem_arquivo": "imagens/robotica-inside-motionals-road-to-driverless-robo.jpg",
+    "imagem_credito": "The Robot Report",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "software",
+    "candidato": {
+      "id": "26c83b0d49a8",
+      "titulo": "The Roman space telescope has released astounding first images",
+      "url": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "The first science images from the Nancy Grace Roman Space Telescope reveal both the nearby and distant universe in unprecedented and stunning detail",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software",
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T20:51:08+00:00",
+      "coletado_em": "2026-12-07T22:52:52.641180+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
+      "score": 8.129,
+      "cobertura": [
+        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ]
+    },
+    "texto_fonte": "NASA’s Nancy Grace Roman Space Telescope has released its first full-scale images, and they are astonishing. The extraordinary breadth and depth of its observations have revealed some of the most fascinating areas of the universe in more detail than they have ever been seen before.\nThe observatory, which launched in August, is about the same size as the Hubble space telescope, but its field of view is about 100 times wider and it scans the sky about 1000 times faster. Images that would have taken Hubble weeks to capture take Roman only a matter of hours.\n“The data volume for a single snapshot from Roman that gets sent back to Earth is equivalent to about 1 million photos on your smartphone,” says Robert Hurt at the California Institute of Technology (Caltech), who was part of the team that created these first images. To make a complete image, several of these snapshots are combined into a mosaic. “If you wanted to set up an array of HD televisions so you got a one-for-one array of the pixels at scale, you would need 250 of them.”\nAdvertisement · Scroll to continue\n“We got the first dataset and we were all just in hog heaven, we were so delighted that the quality was so high and that the imagery was so compelling,” says Hurt.\nThe high quality is a promising sign that Roman is working as expected, and calculations completed after the launch found that it has enough fuel to last 22 years, far beyond its five-year primary mission, said Julie McEnery, NASA’s senior project scientist for Roman, during a 7 December press conference at the annual meeting of the American Geophysical Union (AGU) in California.\nThe largest of the new images is a mosaic of the centre of the Milky Way galaxy (above) that comprises more than 10 billion pixels, spanning 4600 light years of space and containing more than 300 million stars. “Even though the images you’re seeing today are gigantic compared to what people are used to, they’re small for Roman,” said McEnery.\nAmong the first images are also pictures of several of our neighbouring galaxies, including Fornax A (below) and the Large Magellanic Cloud. “Roman provides a city map for each galaxy with street-level detail,” said Josh Schlieder at the NASA Goddard Space Flight Center in Maryland at the AGU press conference.\nEven the largest mosaics are just the beginning – Roman is expected to revisit each area of the sky many times over, collecting a sort of movie of the universe. “We’re going to see how our neighbouring galaxies are alive, and watch as the objects within them change as we monitor the sky,” said Nicola Fox, head of NASA’s Science Mission Directorate, in the AGU press conference. “We’re uncovering stars that are being consumed by black holes, exploding supernovae and seismic stellar images, and we’ll discover just how dynamic our universe really is.”\nEach image contains an astounding amount of detail and vast potential for scientific research. “The beauty of these images is in the details,” says Hurt. “If you just stop when you see the image crunched down to something that sits on your phone, you haven’t seen the picture at all. The picture is hiding in the picture.”\nEven though the data has not yet been fully scientifically analysed, the images are already beginning to reveal the secrets of nearby stars and distant galaxies alike. Roman’s overarching science goal is to help researchers understand dark matter and dark energy, the two mysterious components of the universe that govern its structure on the largest scales. The size and detail of the telescope’s images will give researchers insight into how these strange forces shape the universe.\nRoman’s second instrument, its coronagraph, was designed to look at exoplanets by blocking out the glare of their stars. One series of images released during the AGU meeting demonstrated what researchers call “digging the dark hole”, the process by which the telescope analyses the starlight and subtly adjusts to block it out completely, revealing worlds that would otherwise be hidden – although for this first image, the team chose a star that does not seem to have any planets.\nAs Roman continues collecting more data, it will be released immediately to scientists around the world. “We can’t predict everything that will be found from all of these images that will be taken with Roman, but the science that comes from Roman, I believe it will last decades,” says Tiffany Meshkat at Caltech. From the distant universe to the heart of our own galaxy, Roman is poised to open a new door on the cosmos.",
+    "autor_fonte": "Leah Crane",
+    "site_fonte": "New Scientist",
+    "imagem_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
+    "imagem_arquivo": "imagens/software-the-roman-space-telescope-has-released-a.jpg",
+    "imagem_credito": "New Scientist",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "hardware",
+    "candidato": {
+      "id": "2f93473209f5",
+      "titulo": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+      "resumo": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-07T21:30:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.596463+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/d8Uh4fki8CmkomG5xKdSpF-1920-80.jpg",
+      "score": 6.547,
+      "cobertura": [
+        "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/"
+      ]
+    },
+    "texto_fonte": "Leaker jaykihn0 on X posted SKUs for Raptor Lake Next chips, comparing them to previous Raptor Lake chips across both desktop and mobile. According to the lists, Intel is set to offer four SKUs on desktop, which will be competing for a spot among the best CPU for gaming, and three SKUs for mobile. Although there may be more chips in the lineup, jaykihn0 says they don't expect anything higher than what's already been shared.\nRaptor Lake Next is said to be the third refresh on Intel's 10nm node, with Tom's Hardware first reporting about the chips earlier this year. Although Intel hasn't publicly confirmed the range, it has made reference to Raptor Lake Next in internal drivers. The company also issued a new cooler design for Raptor Lake CPUs, presumably ahead of the new range launching, which is set to arrive on January 22.\nOn the mobile side of things, the Core 9 2800HX is compared to the i9-14900HX and has the exact same clock speeds and cache. The lower-tier Core 7 2700HX and 2600HX, however, see slight clock boosts from the i7-14700HX and i5-14500HX, with a 200MHz jump across the boost ratings and a modest 100MHz increase for multi-core loads. It’s also an interesting choice for the i5-14500HX to be labeled as a Core 7 2600HX, increasing in tier while having a lower P- and E-core count compared to typical 7-tier CPUs.\nOn the flip side, a desktop Raptor Lake-S chip got demoted to the 5-tier; the i7-13700K came back as a Core 5 2650K; however, that’s more understandable as it’s a 13th gen chip. It’s the only 13th gen chip on Jaykihn’s list, and just like the mobile chips, the desktop chips also see modest boosts.\nWhat we can probably expect from this refresh is an improvement on the stability issues that hit both desktop and mobile Raptor Lake CPUs. Intel previously said that 13th- and 14th-gen mobile chips crashed for a different reason than desktop chips, but either way, it’s enough to worry about the refresh as the instability issues dropped but weren’t eliminated after the updates.\nRaptor Lake Next may be Intel’s solution to the semiconductor shortage, filling in the gaps for more affordable DDR4-compatible options over its upcoming Nova Lake chips. Intel continues to build on its 10nm-class Intel 7 node across several markets. For instance, Bartlett Lake CPUs are built on Intel 7 for embedded applications, such as healthcare.\nIntel told Tom's Hardware that these 10nm-class chips remain a critical part of its portfolio. That's true on the consumer desktop, but also in the data center, with Intel shifting some production away from fabs across the Pacific to Oregon, where it builds Granite Rapids-AP data center CPUs.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nJhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.",
+    "autor_fonte": "Jhet Borja",
+    "site_fonte": "Tom's Hardware",
+    "imagem_url": "https://cdn.mos.cms.futurecdn.net/d8Uh4fki8CmkomG5xKdSpF-2560-80.jpg",
+    "imagem_arquivo": "imagens/hardware-intel-core-2000-raptor-lake-next-desktop.jpg",
+    "imagem_credito": "Tom's Hardware",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "astrofisica",
+    "candidato": {
+      "id": "7772f62ad96d",
+      "titulo": "See the first images from NASA’s Roman space telescope",
+      "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+      "resumo": "The Nancy Grace Roman Space Telescope’s wide eye captures vast expanses in high detail at unprecedented speed, probing for dark energy, exoplanets and more.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T21:33:37+00:00",
+      "coletado_em": "2026-12-07T22:52:52.642458+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg?w=800",
+      "score": 8.853,
+      "cobertura": [
+        "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ]
+    },
+    "texto_fonte": "SAN FRANCISCO — A starry spectacle unfolded at the American Geophysical Union meeting as NASA revealed its first images from the Nancy Grace Roman Space Telescope. The enormous images showcase the telescope’s unprecedented field of view, which will allow the telescope to survey expanses of space thousands of times faster than the Hubble telescope.\n“Roman’s superpower is to do large, ambitious surveys, and we do that better than Hubble and Webb,” astrophysicist Julie McEnery, senior scientist for the Roman mission, said December 7 during a news briefing. And “even though the images you’re seeing today are gigantic compared to what people are used to, they’re small for Roman.”\nCosmic panoramas\nTake a look at the first expansive views of the universe from NASA’s Nancy Grace Roman Space Telescope, which will survey the cosmos in high resolution at unprecedented speed.\nThe new visuals usher in the much-anticipated next stage of what’s already been a roughly 20-year effort by scientists and engineers. Named for NASA’s first chief astronomer, the telescope launched on August 30. By early December, it reached its orbital destination roughly 1.5 million kilometers away from Earth.\nFrom that vantage point, the telescope will use its 12.7-meter-long primary mirror to survey billions of galaxies, tens of billions of stars and thousands of supernovas. With a field of view that is at least 100 times greater than that of Hubble, scientists plan to use the telescope to address fundamental questions about dark energy and dark matter, discover distant exoplanets, investigate the history of the universe and much more.\nIn large part, Roman’s panoramic views will supercharge the search for new clues. Other telescopes might produce images that are a few thousand pixels across. By comparison, Roman’s incredible field of view can generate an image that’s about 30,000 by 20,000 pixels across, says Robert Hurt, a visualization scientist at Caltech who helped process the images. “If you wanted to display every pixel on an array of HDTVs, you would need almost 300 of them.”\nMoreover, Roman’s ability to rapidly survey vast areas of space will allow researchers to repeatedly image the same regions multiple times, “basically giving us like cosmic movies,” said NASA Associate Administrator Nicky Fox during the briefing. “By going back to the same image time after time, we can actually see how it’s changing on cosmic timescales,” she said. “We’ll be able to see [our] galactic neighbors basically blink back at us.”",
+    "autor_fonte": "Nikk Ogasa",
+    "site_fonte": "Science News Magazine",
+    "imagem_url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg",
+    "imagem_arquivo": "imagens/astrofisica-see-the-first-images-from-nasas-roman-sp.jpg",
+    "imagem_credito": "Science News Magazine",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "quantica",
+    "candidato": {
+      "id": "0d5f52164f35",
+      "titulo": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
+      "url": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
+      "resumo": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-07T21:25:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.599206+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-PITCH-nano-2026-winners.jpg?itok=SXXdMi-S",
+      "score": 5.638,
+      "cobertura": []
+    },
+    "texto_fonte": "The grand prize winner of the 2026 PITCH.nano competition is building the critical hardware backbone of large-scale quantum computing.\nKaidong Peng PhD ’23, co-founder and CEO of MIT spinout AnharmoniQ, says his startup is transforming the quantum readout hardware stack into a single, integrated analog processor.\n“Today’s quantum readout hardware is built from discrete components that are difficult to integrate, and that has become a major bottleneck as superconducting quantum computers scale,” said Peng during his presentation to an audience of entrepreneurs, investors, startup incubators, and industry partners at PITCH.nano. “Built on technologies we developed at MIT, AnharmoniQ is tackling the scalability bottleneck with an integrated readout processor and is establishing domestic manufacturing to strengthen the quantum supply chain.”\nBridging the gap from lab to fab\nThe annual PITCH.nano competition is hosted by MIT.nano’s hard-tech startup accelerator START.nano, providing a platform for early-stage ventures to present their innovations to MIT and Boston’s deep-tech ecosystem. This year, the event was part of Boston’s Tough Tech Week, bringing PITCH.nano to a wider audience within the deep-tech community.\n“START.nano provides discounted access to MIT.nano’s state-of-the-art facilities, but that’s not the only benefit,” said Joyce Wu SM ’00, PhD ’07, who leads the program. “Participants gain access to MIT’s entrepreneurial network, and exposure to our venture capital and industry leaders through events like PITCH.nano.”\nOpportunities like this aim to help bridge the gap between academic lab and commercialization.\n“The innovation ecosystem of MIT is a key part of the larger Boston-Cambridge ecosystem,” noted MIT.nano Director Vladimir Bulović. “Within it, MIT.nano enthusiastically embraces the responsibility and opportunity to support the next generation of entrepreneurs as they turn their academic research into companies. START.nano is here to help those ideas flourish.”\nSupporting hard-tech, from quantum to health sciences\nAs the grand prize winner, AnharmoniQ was awarded 25,000 nanoBucks, currency that funds tool usage at MIT.nano. One nanoBuck is equivalent to one U.S. dollar. “These nanoBucks will have an outsized impact at this stage, accelerating our lab-to-fab transition and de-risking our process before foundry transfer,” said Peng.\nThe competition also awarded a runner-up prize of 10,000 nanoBucks to Rheyo, a startup working on a drill-free alternative to dental cavity repair that uses gentle, imperceptible electric fields to drive remineralization of the decayed tooth.\n“MIT.nano gives us world-class imaging and analysis equipment to study the nanostructure of teeth, and to see exactly how our electric fields carry agents through enamel and dentin,” explained co-founder and CEO Daniel Lundberg PhD ’23. “That science is the heart of Rheyo, and being named a PITCH.nano runner-up is tremendous validation. Continued access to MIT.nano will be central as we move from the benchtop toward the clinic.”\nA 5,000 nanoBucks audience choice prize went to nOhm Devices, a quantum interconnect startup developing highly efficient cryogenic electronics for quantum computers and sensors.\n“We’re building a processor that cuts the heat from qubit control and readout, allowing quantum computers to scale,” said co-founder and CEO Mani Morampudi. “It’s essentially a ‘hot tub on a chip,’ harnessing electrons flowing like a fluid in a two-dimensional semiconductor. MIT.nano and the START.nano program have been critical to de-risking our technology.”\nThe three PITCH.nano awards were provided by Stata Capital Partners, the venture fund founded by Ray Stata ’57, SM ’58 that focuses on backing founders developing disruptive technological solutions.\n“I was impressed by the quality, ambition, and diversity of the startups at PITCH.nano,” said Anupam Ghildyal, general partner at Stata Capital. “What makes START.nano particularly impactful is that it addresses one of the biggest challenges in commercializing deep tech: access to sophisticated infrastructure and resources without enormous upfront capital investment. By combining MIT.nano’s world-class facilities with technical expertise and connections to industry and investors, the program gives promising technologies a much better opportunity to become successful businesses.”\nTwelve startups delivered presentations at PITCH.nano 2026 spanning a wide range of focus areas. In the field of quantum, the audience heard from Icarus Quantum, nOhm Devices, and AnharmoniQ; in clean tech, Rock Zero, AshGen, and Metal Fuels; in medtech, Oxbridge Clinical and Rheyo; and in materials and photonics, Quantum Formatics, 2Pi Inc., Vertical Semiconductor, and VioNano Innovations.\nThe pitches were evaluated by a panel of four judges: Gina Aquilano, ADI Fellow and head of the Analog Garage at Analog Devices; Mark Halfman, director of the Northeast Microelectronics Coalition; John Kymissis PhD ’03, the Kenneth Brayer Professor of Electrical Engineering at Columbia University; and Vera Schroeder PhD ’19, partner at Safar Partners.\n“PITCH.nano literally gave me a front-row seat to learn about exactly the kind of university spinouts that Safar invests in,” said Schroeder. “Events like these are how university spinouts and university-developed IP find their way into the startup world. I expect to see these founders build exciting businesses.”\nTranslating research from academia to commercialization\nNew this year was an innovation panel led by John Ho PhD ’09, founder of venX. The panel comprised Anupam Ghildyal, general partner at Stata Capital; Stacy Swider ’89, VP of investments at MassVentures; Georgina Campbell Flatter SM ’11, CEO of Greentown Labs; and Israel Ruiz SM ’01, president and general partner of the Engine Ventures. Their insightful discussion included knowing when it’s time to leave the lab and start a company, the importance of market research, and assembling a supportive community.\n“Are you ready to jump into the deep end?” asked Ruiz. “It’s a tough journey; you need to be fully committed,” added Ghildyal. “Don’t fall in love with the solution or the technology, fall in love with the problem.”\nNow in its sixth year, START.nano has supported 55 companies spanning a diverse set of market areas — life sciences, clean tech, semiconductors, photonics, quantum, materials, and software. Sixteen START.nano companies have graduated from the program, demonstrating that START.nano is succeeding in its mission to help early-stage ventures advance from prototype to manufacturing. The program also does not require MIT affiliation — more than one-third of current participants are from outside of MIT.\nSTART.nano accepts applications on a monthly basis. The program is made possible through the generous support of FEMSA Foundation, with this year’s PITCH.nano event also supported by the Engine Ventures.",
+    "autor_fonte": "Amanda Stoll DiCristofaro; MIT nano",
+    "site_fonte": "MIT News | Massachusetts Institute of Technology",
+    "imagem_url": "https://news.mit.edu/sites/default/files/images/202611/mit-PITCH-nano-2026-winners.jpg",
+    "imagem_arquivo": "imagens/quantica-quantum-computing-startup-anharmoniq-win.jpg",
+    "imagem_credito": "MIT News | Massachusetts Institute of Technology",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "computadores_pessoais",
+    "candidato": {
+      "id": "3db1aeb9c736",
+      "titulo": "This near-mint HP desktop refurb was $829, but now it’s only $325",
+      "url": "https://www.pcworld.com/article/3305115/this-near-mint-hp-desktop-refurb-was-829-but-now-its-only-325.html",
+      "resumo": "TL;DR: Trade your tower for a refurbished HP EliteDesk 800 G5 Mini with a Core i7 and 16GB of RAM for $324.99 (reg. $829). A full tower PC can take over a small desk and leave little room for anything else. A smaller option is this refurbished HP EliteDesk 800 G5 Mini , and right now one costs $324.99 (reg. $829). At 6.97 by 6.89 inches and 34 ounces, this PC fits on a crowded desk, a reception counter, or a small shelf. Inside, an 8-core Intel Core i7-9700T runs demanding work apps side by side. With 16GB of DDR4 memory, you can keep browser tabs, spreadsheets, and video calls open at once, and you can add up to 64GB later as your workload grows. Boot-ups and file loading stay quick on the 256GB SSD. For a home office or front desk, you get six USB-A ports, a USB-C port, Gigabit Ethernet, Wi-Fi 6, and Bluetooth 5.0. You can run two monitors through DisplayPort, but there’s no HDMI port, so you’ll need a display with a DisplayPort input or an adapter. A keyboard and mouse come in the box, and a monitor doesn’t. Out of the box, Windows 11 Home is already installed. This unit has a Grade A rating, meaning near-mint condition with little to no scuffing on the case, plus a 90-day parts",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-07T08:00:20+00:00",
+      "coletado_em": "2026-12-07T22:52:52.600269+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3305115-0-80660900-1796630419-HP-EliteDesk-800.jpg?quality=50&strip=all",
+      "score": 5.547,
+      "cobertura": []
+    },
+    "texto_fonte": "TL;DR: Trade your tower for a refurbished HP EliteDesk 800 G5 Mini with a Core i7 and 16GB of RAM for $324.99 (reg. $829).\nA full tower PC can take over a small desk and leave little room for anything else. A smaller option is this refurbished HP EliteDesk 800 G5 Mini, and right now one costs $324.99 (reg. $829).\nAt 6.97 by 6.89 inches and 34 ounces, this PC fits on a crowded desk, a reception counter, or a small shelf. Inside, an 8-core Intel Core i7-9700T runs demanding work apps side by side. With 16GB of DDR4 memory, you can keep browser tabs, spreadsheets, and video calls open at once, and you can add up to 64GB later as your workload grows. Boot-ups and file loading stay quick on the 256GB SSD.\nFor a home office or front desk, you get six USB-A ports, a USB-C port, Gigabit Ethernet, Wi-Fi 6, and Bluetooth 5.0. You can run two monitors through DisplayPort, but there’s no HDMI port, so you’ll need a display with a DisplayPort input or an adapter. A keyboard and mouse come in the box, and a monitor doesn’t.\nOut of the box, Windows 11 Home is already installed. This unit has a Grade A rating, meaning near-mint condition with little to no scuffing on the case, plus a 90-day parts and labor warranty from a third party. If it doesn’t work out, orders within the contiguous US can be returned within 30 days of shipment.\nFree up desk space without giving up anything.\nOrder a refurbished HP EliteDesk 800 G5 Mini while they’re still $324.99.\nHP EliteDesk 800 G5 Mini (2019) i7 16GB RAM 256GB SSD Win11Home (Refurbished)See Deal",
+    "autor_fonte": "DealPost Team",
+    "site_fonte": "PCWorld",
+    "imagem_url": "https://www.pcworld.com/wp-content/uploads/2026/12/3305115-0-80660900-1796630419-HP-EliteDesk-800.jpg?quality=50&strip=all&w=1024",
+    "imagem_arquivo": "imagens/computadores_pessoais-this-near-mint-hp-desktop-refurb-was-829.jpg",
+    "imagem_credito": "PCWorld",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.pcworld.com/article/3305115/this-near-mint-hp-desktop-refurb-was-829-but-now-its-only-325.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "inteligencia_artificial",
+    "candidato": {
+      "id": "821d2ccf3ecf",
+      "titulo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam",
+      "url": "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/",
+      "resumo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam A indústria de hardware se prepara para receber novas gerações de processadores por parte das duas grandes players. A Intel já deixou claro que lançará a 4ª geração de CPUs Core Ultra durante a CES 2027 , mas rumores apontam também para a revelação de uma outra série de processadores, baseados na arquitetura que estreou na 13ª geração e chamada agora de Raptor Lake Next . O leaker Jaykihn divulgou o que ele alega serem as especificações de dois processadores Raptor Lake Next. O primeiro deles é o Core 5 2650K , que é basicamente um i7-13700K , mas com 100 MHz a mais em todos os boosts. Ele também oferece 30 MB de cache L3 e 16 núcleos divididos em 8 de performance e 8 eficientes, com TDP base de 125W. Já o outro SKU é uma Core 7 2700 que, apesar de quase ter o nome do clássico da geração Sandy Bridge, entrega 20 núcleos (8P + 12E), 33 MB de cache L3 e 65 W por não ser desbloqueado. Essa CPU é basicamente um i7-14700 também com 100 MHz a mais nos diferentes boosts. Esses processadores são uma tentativa da Intel de aumentar o suporte a plataforma LGA-1700 , oferecendo mais modelos, principalmente agora que a",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-07T22:05:03+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/dCtrzKsAuDNoe46ZFsuXq7Zovv0=/1200x675/smart/filters:format(webp):quality(85)/ef72b3c5-14cd-44ce-a386-ac5e8820ebe5.jpg",
+      "score": 5.51,
+      "cobertura": [
+        "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips"
+      ]
+    },
+    "texto_fonte": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam\nPor Raphael Giannotti |\nA indústria de hardware se prepara para receber novas gerações de processadores por parte das duas grandes players. A Intel já deixou claro que lançará a 4ª geração de CPUs Core Ultra durante a CES 2027, mas rumores apontam também para a revelação de uma outra série de processadores, baseados na arquitetura que estreou na 13ª geração e chamada agora de Raptor Lake Next.\nO leaker Jaykihn divulgou o que ele alega serem as especificações de dois processadores Raptor Lake Next. O primeiro deles é o Core 5 2650K, que é basicamente um i7-13700K, mas com 100 MHz a mais em todos os boosts. Ele também oferece 30 MB de cache L3 e 16 núcleos divididos em 8 de performance e 8 eficientes, com TDP base de 125W.\nJá o outro SKU é uma Core 7 2700 que, apesar de quase ter o nome do clássico da geração Sandy Bridge, entrega 20 núcleos (8P + 12E), 33 MB de cache L3 e 65 W por não ser desbloqueado. Essa CPU é basicamente um i7-14700 também com 100 MHz a mais nos diferentes boosts.\nEsses processadores são uma tentativa da Intel de aumentar o suporte a plataforma LGA-1700, oferecendo mais modelos, principalmente agora que a oferta de CPUs dessa plataforma tem diminuído, já que o foco da Intel está nas arquiteturas mais recentes, obviamente.\nRaptor Lake Next também chegará para notebooks\nAlém disso, o mesmo leaker vazou ainda modelos Core 2000HX, também baseados em Raptor Lake Next, que são os modelos de alto desempenho para notebooks. Nesse caso, são três SKUs: Core 7 2600HX, Core 7 2700HX e Core 9 2800HX. Todos são baseados nos modelos equivalentes i5-14500HX, i7-14700HX e i9-14900HX.\nNo caso do processador high-end, suas especificações são idênticas ao i9-14900HX. Já os Core 7 2700HX e 2600HX ganham 100 e 200 MHz a mais em alguns boosts, não todos. Ou seja, é uma total reciclagem de uma arquitetura de quatro anos de idade, mas que fez mais sucesso do que as mais recentes, principalmente em termos de desempenho, já que o foco maior da Intel agora está em eficiência energética.\nApesar dessa novidade baseada em tecnologia mais antiga, a indústria olha para os processadores Nova Lake, que são a grande investida da Intel contra a rival AMD para recuperar o espaço perdido no mercado de CPUs.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/dCtrzKsAuDNoe46ZFsuXq7Zovv0=/1200x675/smart/filters:format(webp):quality(85)/ef72b3c5-14cd-44ce-a386-ac5e8820ebe5.jpg",
+    "imagem_arquivo": "imagens/inteligencia_artificial-especificacoes-dos-intel-core-2000-rapto.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "energia_materiais",
+    "candidato": {
+      "id": "37f3e6cee38a",
+      "titulo": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7",
+      "url": "https://canaltech.com.br/games/byd-leva-o-recordista-yangwang-u9x-para-gran-turismo-7/",
+      "resumo": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7 A BYD anunciou nesta segunda-feira (7) a inclusão do veículo YANGWANG U9X em Gran Turismo 7. O superesportivo elétrico chinês já está disponível para as versões de PS4 e PlayStation 5 do título — basta atualizar o jogo para ter acesso ao conteúdo. Esta é a estreia de um carro recordista da montadora. Ele foi o primeiro modelo de sua categoria a alcançar o patamar de 503,17 km/h — um feito reconhecido pela Federação Internacional de Automobilismo (FIA) e que garantiu dois títulos no Guinness World Records . Agora, os fãs poderão usar toda a sua velocidade dentro do jogo, em modos como o Sport, Power Pack e no multiplayer online. É importante lembrar que o YANGWANG U9 já estava disponível no vasto catálogo , com aproximadamente 600 carros. Para enriquecer a experiência dos jogadores de Gran Turismo 7, ele traduz para os games suas maiores vantagens: a plataforma de ultra-alta tensão de 1.200 V, quatro motores elétricos (com 3.000 hp de potência) e uma relação de potência-peso de 1.217 hp por tonelada. Além disso, o YANGWANG U9X traz uma estrutura monocoque em fibras de carbono T700, com mais de 100 quilos do material, freios de c",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-07T18:38:15+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/NZXcaWlh9HLgSgAOrGkzV8BeZG8=/1200x675/smart/filters:format(webp):quality(85)/c2783a2a-a81b-41e9-ad88-d878930453ce.jpg",
+      "score": 5.165,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/07/games-e-consoles/yangwang-u9x-gran-turismo-7/"
+      ]
+    },
+    "texto_fonte": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7\nPor Diego Corumba |\nA BYD anunciou nesta segunda-feira (7) a inclusão do veículo YANGWANG U9X em Gran Turismo 7. O superesportivo elétrico chinês já está disponível para as versões de PS4 e PlayStation 5 do título — basta atualizar o jogo para ter acesso ao conteúdo.\nEsta é a estreia de um carro recordista da montadora. Ele foi o primeiro modelo de sua categoria a alcançar o patamar de 503,17 km/h — um feito reconhecido pela Federação Internacional de Automobilismo (FIA) e que garantiu dois títulos no Guinness World Records.\nAgora, os fãs poderão usar toda a sua velocidade dentro do jogo, em modos como o Sport, Power Pack e no multiplayer online. É importante lembrar que o YANGWANG U9 já estava disponível no vasto catálogo, com aproximadamente 600 carros.\nPara enriquecer a experiência dos jogadores de Gran Turismo 7, ele traduz para os games suas maiores vantagens: a plataforma de ultra-alta tensão de 1.200 V, quatro motores elétricos (com 3.000 hp de potência) e uma relação de potência-peso de 1.217 hp por tonelada.\nAlém disso, o YANGWANG U9X traz uma estrutura monocoque em fibras de carbono T700, com mais de 100 quilos do material, freios de carbono-cerâmica com pinças de liga de titânio, estratégia de frenagem otimizada, pneus de aramida e um sistema de refrigeração aprimorado para manter a sua estabilidade.\nO recorde do YANGWANG\nO veículo impressiona, mas seu recorde fala por conta própria. Em um desafio no dia 1 de novembro de 2026, o piloto Marc Basseng conduziu o carro na rodovia E11, em Abu Dhabi, e foi responsável por elevar ainda mais o nível do superesportivo elétrico da BYD.\nOs 503,17 km/h que o YANGWANG U9X atingiu superaram a sua marca anterior, que era de 496,22 km/h, e o modelo ainda foi homenageado no Burj Khalifa — o edifício mais alto do mundo, com uma iluminação especial para celebrar a conquista.",
+    "autor_fonte": "Diego Corumba",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/NZXcaWlh9HLgSgAOrGkzV8BeZG8=/1200x675/smart/filters:format(webp):quality(85)/c2783a2a-a81b-41e9-ad88-d878930453ce.jpg",
+    "imagem_arquivo": "imagens/energia_materiais-byd-leva-o-recordista-yangwang-u9x-para.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/games/byd-leva-o-recordista-yangwang-u9x-para-gran-turismo-7/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "ciberseguranca",
+    "candidato": {
+      "id": "2b7dac4a4a65",
+      "titulo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido",
+      "url": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
+      "resumo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido A Corsair anunciou a suspensão imediata de remessas de sua linha de water coolers AIO Nautilus II após confirmar relatos de vazamento do fluido de refrigeração em algumas unidades . Em comunicado oficial publicado no Reddit, a fabricante informou que o problema foi identificado em aproximadamente 1 a cada 2.000 unidades vendidas , mas decidiu interromper a distribuição preventivamente enquanto investiga a causa e aplica correções na linha de produção. Segundo a empresa, a falha está relacionada a uma vedação específica no conjunto do bloco da bomba, o que pode permitir o gotejamento lento do líquido ao longo do tempo, representando risco direto para placas-mãe, placas de vídeo e outros componentes internos instalados no gabinete. A Corsair ressaltou que o defeito não afeta a primeira geração da linha Nautilus nem outros modelos de refrigeração líquida do seu catálogo atual, como a popular série H100. Troca gratuita e cobertura para danos em outros componentes Para os consumidores que já adquiriram o Nautilus II (em qualquer tamanho de radiador, seja de 240 mm ou 360 mm), a Corsair iniciou um programa global",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-07T20:04:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/xAKCH_MHyHl2v-Iy9rc2nP5lhBA=/1200x675/smart/filters:format(webp):quality(85)/147799d9-0d6d-494b-bbcf-cc32cf7a0a0c.jpg",
+      "score": 4.3,
+      "cobertura": []
+    },
+    "texto_fonte": "Corsair interrompe venda de water coolers por risco de vazamento de líquido\nPor Raphael Giannotti |\nA Corsair anunciou a suspensão imediata de remessas de sua linha de water coolers AIO Nautilus II após confirmar relatos de vazamento do fluido de refrigeração em algumas unidades. Em comunicado oficial publicado no Reddit, a fabricante informou que o problema foi identificado em aproximadamente 1 a cada 2.000 unidades vendidas, mas decidiu interromper a distribuição preventivamente enquanto investiga a causa e aplica correções na linha de produção.\nSegundo a empresa, a falha está relacionada a uma vedação específica no conjunto do bloco da bomba, o que pode permitir o gotejamento lento do líquido ao longo do tempo, representando risco direto para placas-mãe, placas de vídeo e outros componentes internos instalados no gabinete. A Corsair ressaltou que o defeito não afeta a primeira geração da linha Nautilus nem outros modelos de refrigeração líquida do seu catálogo atual, como a popular série H100.\nTroca gratuita e cobertura para danos em outros componentes\nPara os consumidores que já adquiriram o Nautilus II (em qualquer tamanho de radiador, seja de 240 mm ou 360 mm), a Corsair iniciou um programa global de substituição gratuita e antecipada, sem exigir que o cliente aguarde a ocorrência de falha. Os usuários podem solicitar uma unidade revisada diretamente pelo portal de suporte da Corsair mediante apresentação da nota fiscal e do número de série do produto, contando inclusive com envio expresso antes mesmo da devolução do cooler antigo.\nA companhia também reforçou que, caso o vazamento tenha causado danos a outras peças do computador, como GPU, placa-mãe ou fonte, sua política de garantia cobrirá o reembolso ou a substituição dos componentes afetados após análise técnica. A recomendação imediata para quem possui o modelo instalado é inspecionar visualmente a região ao redor da bomba e das mangueiras em busca de umidade ou resíduos e acionar o suporte oficial para agendar a troca preventiva.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/xAKCH_MHyHl2v-Iy9rc2nP5lhBA=/1200x675/smart/filters:format(webp):quality(85)/147799d9-0d6d-494b-bbcf-cc32cf7a0a0c.jpg",
+    "imagem_arquivo": "imagens/ciberseguranca-corsair-interrompe-venda-de-water-cooler.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  }
+]

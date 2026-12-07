@@ -1,0 +1,38 @@
+# Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition
+
+- Editoria: Engenharia e Computação Quântica (`quantica`)
+- Fonte: MIT News — https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207
+- Autor: Amanda Stoll DiCristofaro; MIT nano
+- Publicado: 2026-12-07T21:25:00+00:00
+- Score: 5.638
+- Imagem: imagens/quantica-quantum-computing-startup-anharmoniq-win.jpg | crédito: MIT News | Massachusetts Institute of Technology | licença: © do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)
+
+## Outras coberturas
+- nenhuma
+
+## Texto extraído
+
+The grand prize winner of the 2026 PITCH.nano competition is building the critical hardware backbone of large-scale quantum computing.
+Kaidong Peng PhD ’23, co-founder and CEO of MIT spinout AnharmoniQ, says his startup is transforming the quantum readout hardware stack into a single, integrated analog processor.
+“Today’s quantum readout hardware is built from discrete components that are difficult to integrate, and that has become a major bottleneck as superconducting quantum computers scale,” said Peng during his presentation to an audience of entrepreneurs, investors, startup incubators, and industry partners at PITCH.nano. “Built on technologies we developed at MIT, AnharmoniQ is tackling the scalability bottleneck with an integrated readout processor and is establishing domestic manufacturing to strengthen the quantum supply chain.”
+Bridging the gap from lab to fab
+The annual PITCH.nano competition is hosted by MIT.nano’s hard-tech startup accelerator START.nano, providing a platform for early-stage ventures to present their innovations to MIT and Boston’s deep-tech ecosystem. This year, the event was part of Boston’s Tough Tech Week, bringing PITCH.nano to a wider audience within the deep-tech community.
+“START.nano provides discounted access to MIT.nano’s state-of-the-art facilities, but that’s not the only benefit,” said Joyce Wu SM ’00, PhD ’07, who leads the program. “Participants gain access to MIT’s entrepreneurial network, and exposure to our venture capital and industry leaders through events like PITCH.nano.”
+Opportunities like this aim to help bridge the gap between academic lab and commercialization.
+“The innovation ecosystem of MIT is a key part of the larger Boston-Cambridge ecosystem,” noted MIT.nano Director Vladimir Bulović. “Within it, MIT.nano enthusiastically embraces the responsibility and opportunity to support the next generation of entrepreneurs as they turn their academic research into companies. START.nano is here to help those ideas flourish.”
+Supporting hard-tech, from quantum to health sciences
+As the grand prize winner, AnharmoniQ was awarded 25,000 nanoBucks, currency that funds tool usage at MIT.nano. One nanoBuck is equivalent to one U.S. dollar. “These nanoBucks will have an outsized impact at this stage, accelerating our lab-to-fab transition and de-risking our process before foundry transfer,” said Peng.
+The competition also awarded a runner-up prize of 10,000 nanoBucks to Rheyo, a startup working on a drill-free alternative to dental cavity repair that uses gentle, imperceptible electric fields to drive remineralization of the decayed tooth.
+“MIT.nano gives us world-class imaging and analysis equipment to study the nanostructure of teeth, and to see exactly how our electric fields carry agents through enamel and dentin,” explained co-founder and CEO Daniel Lundberg PhD ’23. “That science is the heart of Rheyo, and being named a PITCH.nano runner-up is tremendous validation. Continued access to MIT.nano will be central as we move from the benchtop toward the clinic.”
+A 5,000 nanoBucks audience choice prize went to nOhm Devices, a quantum interconnect startup developing highly efficient cryogenic electronics for quantum computers and sensors.
+“We’re building a processor that cuts the heat from qubit control and readout, allowing quantum computers to scale,” said co-founder and CEO Mani Morampudi. “It’s essentially a ‘hot tub on a chip,’ harnessing electrons flowing like a fluid in a two-dimensional semiconductor. MIT.nano and the START.nano program have been critical to de-risking our technology.”
+The three PITCH.nano awards were provided by Stata Capital Partners, the venture fund founded by Ray Stata ’57, SM ’58 that focuses on backing founders developing disruptive technological solutions.
+“I was impressed by the quality, ambition, and diversity of the startups at PITCH.nano,” said Anupam Ghildyal, general partner at Stata Capital. “What makes START.nano particularly impactful is that it addresses one of the biggest challenges in commercializing deep tech: access to sophisticated infrastructure and resources without enormous upfront capital investment. By combining MIT.nano’s world-class facilities with technical expertise and connections to industry and investors, the program gives promising technologies a much better opportunity to become successful businesses.”
+Twelve startups delivered presentations at PITCH.nano 2026 spanning a wide range of focus areas. In the field of quantum, the audience heard from Icarus Quantum, nOhm Devices, and AnharmoniQ; in clean tech, Rock Zero, AshGen, and Metal Fuels; in medtech, Oxbridge Clinical and Rheyo; and in materials and photonics, Quantum Formatics, 2Pi Inc., Vertical Semiconductor, and VioNano Innovations.
+The pitches were evaluated by a panel of four judges: Gina Aquilano, ADI Fellow and head of the Analog Garage at Analog Devices; Mark Halfman, director of the Northeast Microelectronics Coalition; John Kymissis PhD ’03, the Kenneth Brayer Professor of Electrical Engineering at Columbia University; and Vera Schroeder PhD ’19, partner at Safar Partners.
+“PITCH.nano literally gave me a front-row seat to learn about exactly the kind of university spinouts that Safar invests in,” said Schroeder. “Events like these are how university spinouts and university-developed IP find their way into the startup world. I expect to see these founders build exciting businesses.”
+Translating research from academia to commercialization
+New this year was an innovation panel led by John Ho PhD ’09, founder of venX. The panel comprised Anupam Ghildyal, general partner at Stata Capital; Stacy Swider ’89, VP of investments at MassVentures; Georgina Campbell Flatter SM ’11, CEO of Greentown Labs; and Israel Ruiz SM ’01, president and general partner of the Engine Ventures. Their insightful discussion included knowing when it’s time to leave the lab and start a company, the importance of market research, and assembling a supportive community.
+“Are you ready to jump into the deep end?” asked Ruiz. “It’s a tough journey; you need to be fully committed,” added Ghildyal. “Don’t fall in love with the solution or the technology, fall in love with the problem.”
+Now in its sixth year, START.nano has supported 55 companies spanning a diverse set of market areas — life sciences, clean tech, semiconductors, photonics, quantum, materials, and software. Sixteen START.nano companies have graduated from the program, demonstrating that START.nano is succeeding in its mission to help early-stage ventures advance from prototype to manufacturing. The program also does not require MIT affiliation — more than one-third of current participants are from outside of MIT.
+START.nano accepts applications on a monthly basis. The program is made possible through the generous support of FEMSA Foundation, with this year’s PITCH.nano event also supported by the Engine Ventures.

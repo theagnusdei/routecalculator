@@ -1,0 +1,750 @@
+{
+  "medicina": [
+    {
+      "id": "4e0fe4170ef5",
+      "titulo": "Healthy diet helps patients prepare for colorectal cancer surgery",
+      "url": "https://medicalxpress.com/news/2026-12-healthy-diet-patients-colorectal-cancer.html",
+      "resumo": "University of Chicago Medicine researchers have developed a low-fat, high-fiber diet for patients awaiting colorectal cancer surgery. The diet changed gut bacteria in ways that could reduce the risk of complications and cancer recurrence.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-07T21:00:06+00:00",
+      "coletado_em": "2026-12-07T22:52:52.591291+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-fiber-diet.jpg",
+      "score": 6.344,
+      "cobertura": []
+    },
+    {
+      "id": "438fc6f04b43",
+      "titulo": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
+      "url": "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
+      "resumo": "The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has revealed in its latest prospective study that patients with \"idiopathic/isolated rapid eye movement sleep behavior disorder\" (iRBD) face a nearly 10-fold higher risk of developing neurodegenerative diseases—such as Parkinson's disease (PD) and dementia. Nearly 80% of iRBD patients developed a neurodegenerative disease after 13 years of follow-up. Further research also found that changes in the gut microbiome and dietary habits in iRBD patients are associated with neurodegenerative disease progression.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-07T22:40:04+00:00",
+      "coletado_em": "2026-12-07T22:52:52.591291+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/neurodegenerative-diso-1.jpg",
+      "score": 6.025,
+      "cobertura": []
+    },
+    {
+      "id": "193ec0503cd6",
+      "titulo": "Three-part treatment strengthens tumor-fighting T cells and weakens suppressor cells in lab tests",
+      "url": "https://medicalxpress.com/news/2026-12-treatment-tumor-cells-weakens-suppressor.html",
+      "resumo": "Although cancer immunotherapy can be highly effective, a patient's own tumor often acts as a brake on the immune system, making the treatment less successful. Now, immunology experts from Roswell Park Comprehensive Cancer Center have developed a way to coax the immune system to overcome tumor escape strategies, improving immunotherapy outcomes.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-07T20:40:02+00:00",
+      "coletado_em": "2026-12-07T22:52:52.591291+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/cancer-therapy-strateg.jpg",
+      "score": 5.81,
+      "cobertura": []
+    },
+    {
+      "id": "ec0b14845c3a",
+      "titulo": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+      "url": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+      "resumo": "The healthy brain is home to very few T cells—immune cells that play a central role in protecting the body from disease. Scientists long assumed these cells were being kept out by the protective blood-brain barrier. But a landmark study by researchers at Gladstone Institutes and UC San Francisco reveals a different explanation: T cells enter easily, but most can't survive there for long.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-07T22:50:04+00:00",
+      "coletado_em": "2026-12-07T22:52:52.591291+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/engineered-immune-cell-3.jpg",
+      "score": 5.545,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "935c278817f7",
+      "titulo": "An octopus-like enzyme uses 'tentacles' to capture hard-to-reach proteins",
+      "url": "https://phys.org/news/2026-12-octopus-enzyme-tentacles-capture-hard.html",
+      "resumo": "The targeted destruction of molecules plays an essential role in the proper functioning of our bodies. At the University of Lausanne (Unil), a research group from the Department of Immunobiology has uncovered a previously unknown protein-capture mechanism: to catch its targets, the protease MALT1 extends structures resembling tentacles, much like an octopus.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-07T22:50:08+00:00",
+      "coletado_em": "2026-12-07T22:52:52.592512+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-octopus-like-enzyme.jpg",
+      "score": 5.545,
+      "cobertura": []
+    },
+    {
+      "id": "4996ace5e81b",
+      "titulo": "Pollen tubes use a protein anchor to deliver building materials right where they grow",
+      "url": "https://phys.org/news/2026-12-pollen-tubes-protein-anchor-materials.html",
+      "resumo": "Pollen tubes play a vital role in plant reproduction and are true growth experts. Consisting of only a single cell, they can grow several centimeters in length. They are the only way for male gametes to reach and fertilize the female egg cell.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-07T22:20:06+00:00",
+      "coletado_em": "2026-12-07T22:52:52.592512+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/plants-how-a-protein-h.jpg",
+      "score": 5.488,
+      "cobertura": []
+    },
+    {
+      "id": "1afb3aea240a",
+      "titulo": "Little loops show big promise for protein engineering",
+      "url": "https://phys.org/news/2026-12-loops-big-protein.html",
+      "resumo": "Death, division or differentiation. The fate and function of our cells depend on information received from a complex network of signaling pathways, powered by the interactions of many different proteins and other molecules. Examining these pathways can offer fundamental insights into our biology, as well as opportunities for biotechnology and medical development.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-07T16:40:01+00:00",
+      "coletado_em": "2026-12-07T22:52:52.592512+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/little-loops-show-big.jpg",
+      "score": 5.447,
+      "cobertura": []
+    },
+    {
+      "id": "ef27209ac57f",
+      "titulo": "Study provides first high-density genotyping resource for Southeast Asian pines",
+      "url": "https://phys.org/news/2026-12-high-density-genotyping-resource-southeast.html",
+      "resumo": "Pines are important timber trees, but their enormous, repetitive genomes make genetic analysis challenging. Although single nucleotide polymorphism (SNP) panels have been developed for Mediterranean and North American pines, there has been a lack of dedicated panels for Southeast Asian species.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-07T15:20:03+00:00",
+      "coletado_em": "2026-12-07T22:52:52.592512+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-provides-first-h.jpg",
+      "score": 5.343,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "4dc5c2d5dd6a",
+      "titulo": "Inside Motional’s road to driverless robotaxis with Uber",
+      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "resumo": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-07T18:53:47+00:00",
+      "coletado_em": "2026-12-07T22:52:52.594767+00:00",
+      "imagem_feed": null,
+      "score": 4.989,
+      "cobertura": []
+    },
+    {
+      "id": "bbf824fd256b",
+      "titulo": "AMD acquires robotics simulation developer Robotec.ai",
+      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "resumo": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-07T22:08:42+00:00",
+      "coletado_em": "2026-12-07T22:52:52.594767+00:00",
+      "imagem_feed": null,
+      "score": 2.317,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "26c83b0d49a8",
+      "titulo": "The Roman space telescope has released astounding first images",
+      "url": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "The first science images from the Nancy Grace Roman Space Telescope reveal both the nearby and distant universe in unprecedented and stunning detail",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software",
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T20:51:08+00:00",
+      "coletado_em": "2026-12-07T22:52:52.641180+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
+      "score": 8.129,
+      "cobertura": [
+        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ]
+    },
+    {
+      "id": "028955c0d5b4",
+      "titulo": "Yangwang U9X, o elétrico de 503 km/h, chega ao Gran Turismo 7 em 10 de dezembro",
+      "url": "https://olhardigital.com.br/2026/12/07/games-e-consoles/yangwang-u9x-gran-turismo-7/",
+      "resumo": "Primeiro carro de produção a passar dos 500 km/h, o superesportivo da BYD ganha versão virtual na segunda parte da atualização Spec IV, gratuita para PlayStation 4 e PlayStation 5. O post Yangwang U9X, o elétrico de 503 km/h, chega ao Gran Turismo 7 em 10 de dezembro apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-07T19:03:38+00:00",
+      "coletado_em": "2026-12-07T22:52:52.611175+00:00",
+      "imagem_feed": null,
+      "score": 6.054,
+      "cobertura": [
+        "https://canaltech.com.br/games/byd-leva-o-recordista-yangwang-u9x-para-gran-turismo-7/",
+        "https://tecnoblog.net/noticias/gran-turismo-7-ganha-supercarro-eletrico-da-byd/"
+      ]
+    },
+    {
+      "id": "1a212db22907",
+      "titulo": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+      "url": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+      "resumo": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
+      "fonte": "The Register",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-07T19:30:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.595702+00:00",
+      "imagem_feed": "https://image.theregister.com/?imageId=252462&width=800",
+      "score": 5.195,
+      "cobertura": []
+    },
+    {
+      "id": "c305eb4142de",
+      "titulo": "[$] A native API for Linux configuration: varlink + systemd",
+      "url": "https://lwn.net/Articles/1107815/",
+      "resumo": "At Open Source Summit Europe 2026, held in Prague, Czechia in October, Lennart Poettering gave a presentation on the varlink interprocess-communication mechanism and how systemd is using it to provide remote-access APIs for controlling Linux systems. Varlink is fairly minimal, unlike D-Bus , which is effectively being replaced in systemd; existing D-Bus functionality is being maintained, but new features are likely to be varlink-only. Overall, he believes that more projects should be considering a move to varlink.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-07T17:36:05+00:00",
+      "coletado_em": "2026-12-07T22:52:52.595980+00:00",
+      "imagem_feed": null,
+      "score": 5.024,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "2f93473209f5",
+      "titulo": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
+      "resumo": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-07T21:30:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.596463+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/d8Uh4fki8CmkomG5xKdSpF-1920-80.jpg",
+      "score": 6.547,
+      "cobertura": [
+        "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/"
+      ]
+    },
+    {
+      "id": "c1016c4c6e45",
+      "titulo": "Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
+      "resumo": "This pre-built ABS rig comes with a ten-core Intel Core i5-14400F CPU, an Nvidia GeForce RTX 5060 GPU, a 1TB SSD, and 32GB of RAM for $1,187.49.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-07T11:47:05+00:00",
+      "coletado_em": "2026-12-07T22:52:52.596463+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/dGZ6Amp6pn9e7bWheD9Uo6-1920-80.png",
+      "score": 5.754,
+      "cobertura": []
+    },
+    {
+      "id": "b8cb997f52c5",
+      "titulo": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
+      "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+      "resumo": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-07T22:00:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.596463+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/ajLq8YhNkDrgTxqbf8XSbV-1920-80.jpg",
+      "score": 5.101,
+      "cobertura": []
+    },
+    {
+      "id": "0ea8f623b9d8",
+      "titulo": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "resumo": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rival models on Nvidia’s GB300 at 1,589 tokens per second per chip.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-07T15:00:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.596463+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/S2iikxTnUBKHPQ9PKQrPs6-1920-80.jpg",
+      "score": 4.969,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "7772f62ad96d",
+      "titulo": "See the first images from NASA’s Roman space telescope",
+      "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+      "resumo": "The Nancy Grace Roman Space Telescope’s wide eye captures vast expanses in high detail at unprecedented speed, probing for dark energy, exoplanets and more.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T21:33:37+00:00",
+      "coletado_em": "2026-12-07T22:52:52.642458+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg?w=800",
+      "score": 8.853,
+      "cobertura": [
+        "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ]
+    },
+    {
+      "id": "db9b358c5144",
+      "titulo": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "resumo": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+      "fonte": "NASA",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T20:37:09+00:00",
+      "coletado_em": "2026-12-07T22:52:52.597075+00:00",
+      "imagem_feed": null,
+      "score": 8.255,
+      "cobertura": [
+        "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      ]
+    },
+    {
+      "id": "7e8b1295bbb7",
+      "titulo": "NASA to unveil first images from new wide-eyed space telescope",
+      "url": "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+      "resumo": "NASA is set to open a new, extra-wide window into the universe Monday when it releases the first images from the Nancy Grace Roman Space Telescope.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T09:28:55+00:00",
+      "coletado_em": "2026-12-07T22:52:52.597450+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-a-pioneeri.jpg",
+      "score": 6.972,
+      "cobertura": [
+        "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ]
+    },
+    {
+      "id": "bc7508a74acb",
+      "titulo": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
+      "url": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+      "resumo": "A new era of astronomy is set to begin today (Dec. 7), as NASA reveals the first images from its powerful Nancy Grace Roman Space Telescope.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T11:00:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.598015+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/aQQkTC5BPJTwMjCaTCD3r6-1920-80.jpg",
+      "score": 6.907,
+      "cobertura": [
+        "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+        "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      ]
+    }
+  ],
+  "quantica": [
+    {
+      "id": "0d5f52164f35",
+      "titulo": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
+      "url": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
+      "resumo": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-07T21:25:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.599206+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-PITCH-nano-2026-winners.jpg?itok=SXXdMi-S",
+      "score": 5.638,
+      "cobertura": []
+    },
+    {
+      "id": "9205c1fc61fe",
+      "titulo": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
+      "url": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
+      "resumo": "Insider Brief PRESS RELEASE — Anderon, a pure-play quantum foundry, today announced a manufacturing agreement with Rigetti Computing, a leader in superconducting quantum computing systems. The agreement provides Rigetti Computing with access to Anderon’s quantum wafer manufacturing platform, bringing together process technologies, manufacturing capabilities, and supply chain resources to accelerate the commercialization of Rigetti Computing’s […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-07T13:05:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.598435+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Anderon_Albany_Fab-1.jpg",
+      "score": 4.836,
+      "cobertura": []
+    },
+    {
+      "id": "9629999ee95f",
+      "titulo": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+      "url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+      "resumo": "Insider Brief PRESS RELEASE — ORCA Computing, the company pioneering commercial photonic quantum computers, today announced it has won a contract under ProQure, the UK government’s quantum computing procurement programme, delivered by Innovate UK, to accelerate the development, validation and future deployment of quantum computing technologies in the UK. The £11.8m contract will fund the […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-07T13:00:45+00:00",
+      "coletado_em": "2026-12-07T22:52:52.598435+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-07_17-58.png",
+      "score": 4.831,
+      "cobertura": []
+    },
+    {
+      "id": "b1f2ba25e77f",
+      "titulo": "Inside Texas A&M’s Quantum Revolution",
+      "url": "https://thequantuminsider.com/2026/12/07/inside-texas-ams-quantum-revolution/",
+      "resumo": "Insider Brief PRESS RELEASE — A technological race is underway — and Texas A&M University aims to put Texas and the nation at its forefront. Across the globe, scientists and engineers are racing to transform a once-theoretical frontier into technologies that could redefine how we compute, communicate, secure information and even understand the universe itself. […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-07T17:28:14+00:00",
+      "coletado_em": "2026-12-07T22:52:52.598435+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Quantum-Graphics_Header_1920x1080-1_16x9-1-1408x792-1.png",
+      "score": 4.663,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "3db1aeb9c736",
+      "titulo": "This near-mint HP desktop refurb was $829, but now it’s only $325",
+      "url": "https://www.pcworld.com/article/3305115/this-near-mint-hp-desktop-refurb-was-829-but-now-its-only-325.html",
+      "resumo": "TL;DR: Trade your tower for a refurbished HP EliteDesk 800 G5 Mini with a Core i7 and 16GB of RAM for $324.99 (reg. $829). A full tower PC can take over a small desk and leave little room for anything else. A smaller option is this refurbished HP EliteDesk 800 G5 Mini , and right now one costs $324.99 (reg. $829). At 6.97 by 6.89 inches and 34 ounces, this PC fits on a crowded desk, a reception counter, or a small shelf. Inside, an 8-core Intel Core i7-9700T runs demanding work apps side by side. With 16GB of DDR4 memory, you can keep browser tabs, spreadsheets, and video calls open at once, and you can add up to 64GB later as your workload grows. Boot-ups and file loading stay quick on the 256GB SSD. For a home office or front desk, you get six USB-A ports, a USB-C port, Gigabit Ethernet, Wi-Fi 6, and Bluetooth 5.0. You can run two monitors through DisplayPort, but there’s no HDMI port, so you’ll need a display with a DisplayPort input or an adapter. A keyboard and mouse come in the box, and a monitor doesn’t. Out of the box, Windows 11 Home is already installed. This unit has a Grade A rating, meaning near-mint condition with little to no scuffing on the case, plus a 90-day parts",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-07T08:00:20+00:00",
+      "coletado_em": "2026-12-07T22:52:52.600269+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3305115-0-80660900-1796630419-HP-EliteDesk-800.jpg?quality=50&strip=all",
+      "score": 5.547,
+      "cobertura": []
+    },
+    {
+      "id": "6f62733a2621",
+      "titulo": "Microsoft quietly drops mystery Windows 11 setup update",
+      "url": "https://www.pcworld.com/article/3307677/unexpected-update-for-windows-11-improves-the-initial-installation.html",
+      "resumo": "Microsoft released an unscheduled update for Windows 11 on November 30. According to Microsoft , patch KB5130475 improves the out-of-box experience (OOBE), which is the initial setup process you go through when installing Windows or booting up a new PC for the first time. The update applies to Windows 11 24H2 , 25H2 , and 26H2. The patch installs automatically during setup as long as the device has an internet connection. Microsoft says this update exclusively affects the OOBE process, so it’s not meant for Windows PCs that are already set up. Microsoft hasn’t shared which specific bugs KB5130475 resolves or what changes users will notice. An unscheduled release could point to an urgent fix, though. Microsoft also released a separate, unscheduled OOBE update for Windows 11 26H1 (KB5137610). Like update KB5130475, no specific changes are listed.",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-07T17:08:18+00:00",
+      "coletado_em": "2026-12-07T22:52:52.600269+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/11/3279037-0-65328700-1794322851-Windows11Logo.jpg?quality=50&strip=all",
+      "score": 5.135,
+      "cobertura": []
+    },
+    {
+      "id": "c1016c4c6e45",
+      "titulo": "Save $412 on an 1080p gaming PC with a RTX 5060 and 32GB RAM, now $1,187",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
+      "resumo": "This pre-built ABS rig comes with a ten-core Intel Core i5-14400F CPU, an Nvidia GeForce RTX 5060 GPU, a 1TB SSD, and 32GB of RAM for $1,187.49.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-07T11:47:05+00:00",
+      "coletado_em": "2026-12-07T22:52:52.596463+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/dGZ6Amp6pn9e7bWheD9Uo6-1920-80.png",
+      "score": 4.754,
+      "cobertura": []
+    },
+    {
+      "id": "09ca9d6b298d",
+      "titulo": "Laptop dying before lunch? Run this hidden Windows battery check",
+      "url": "https://www.pcworld.com/article/3303356/windows-has-a-hidden-report-that-shows-how-your-battery-has-aged.html",
+      "resumo": "Remember when your brand-new laptop would get through a whole day on a single charge? Now you find yourself reaching for the charger before lunch. If you’re wondering how much your battery has degraded, Windows has a built-in command tool that tells you. Open the Start menu and search for Command Prompt . Right-click it, select Run as administrator , and click Yes . Type “powercfg /batteryreport” and hit Enter . Windows will generate a report and tell you where it saved the file. Find the file in File Explorer and double-click it to open it. Notice the difference between Design Capacity and Full Charge Capacity. This difference is how much your battery has degraded since it was new. Foundry Near the top, look for Installed batteries . Design capacity is how much charge the battery was built to hold. Full charge capacity is how much Windows thinks it can hold now. For example, if those numbers are 50,000 and 40,000 mWh, respectively, your battery only holds about 80 percent of its original capacity—that’s a loss of about 20 percent. So even though your laptop says you’re at 100 percent, a full charge now gets you less than it used to. I would highly recommend doing this, especially ",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-07T11:30:37+00:00",
+      "coletado_em": "2026-12-07T22:52:52.600269+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/10/3245886-0-40139700-1790856026-Laptop-on-wooden-desk-with-empty-battery-icon-indicator.jpg?quality=50&strip=all",
+      "score": 4.737,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "821d2ccf3ecf",
+      "titulo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam",
+      "url": "https://canaltech.com.br/hardware/especificacoes-dos-intel-core-2000-raptor-lake-next-desktop-e-mobile-vazam/",
+      "resumo": "Especificações dos Intel Core 2000 \"Raptor Lake Next\" desktop e mobile vazam A indústria de hardware se prepara para receber novas gerações de processadores por parte das duas grandes players. A Intel já deixou claro que lançará a 4ª geração de CPUs Core Ultra durante a CES 2027 , mas rumores apontam também para a revelação de uma outra série de processadores, baseados na arquitetura que estreou na 13ª geração e chamada agora de Raptor Lake Next . O leaker Jaykihn divulgou o que ele alega serem as especificações de dois processadores Raptor Lake Next. O primeiro deles é o Core 5 2650K , que é basicamente um i7-13700K , mas com 100 MHz a mais em todos os boosts. Ele também oferece 30 MB de cache L3 e 16 núcleos divididos em 8 de performance e 8 eficientes, com TDP base de 125W. Já o outro SKU é uma Core 7 2700 que, apesar de quase ter o nome do clássico da geração Sandy Bridge, entrega 20 núcleos (8P + 12E), 33 MB de cache L3 e 65 W por não ser desbloqueado. Essa CPU é basicamente um i7-14700 também com 100 MHz a mais nos diferentes boosts. Esses processadores são uma tentativa da Intel de aumentar o suporte a plataforma LGA-1700 , oferecendo mais modelos, principalmente agora que a",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-07T22:05:03+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/dCtrzKsAuDNoe46ZFsuXq7Zovv0=/1200x675/smart/filters:format(webp):quality(85)/ef72b3c5-14cd-44ce-a386-ac5e8820ebe5.jpg",
+      "score": 5.51,
+      "cobertura": [
+        "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips"
+      ]
+    },
+    {
+      "id": "b13c9990c1a1",
+      "titulo": "Brazil Bets on Building Its Own AI Capabilities",
+      "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+      "resumo": "Brazil has announced it would invest 2.3 billion reals (about US $410 million) into two projects to expand its computing capacity with the goal of training and running its own AI systems. Brazil is the leader in Latin America when it comes to AI computing capacity. And while these investments further cement the country’s position regionally, Latin America falls behind the rest of the world on this front. According to a recently published study by the UN Economic Commission for Latin America and the Caribbean and Chile’s National Center for Artificial Intelligence (CENIA), even before these new projects, Brazil holds 92 percent of the computing capacity in Latin America and the Caribbean. But countries in other parts of the world, such as Germany, Portugal, and Singapore, which the study included as points of comparison, have on average approximately 29 times as many GPUs per million inhabitants as all of Latin America combined. While other countries in the region are also working on their own projects to expand computing capacity—Mexico, for instance, has announced plans for a 314-petaflop supercomputer in Mexico City—neither the scale nor the speed is enough to make the region tru",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-12-07T14:00:01+00:00",
+      "coletado_em": "2026-12-07T22:52:52.599493+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=980",
+      "score": 5.347,
+      "cobertura": []
+    },
+    {
+      "id": "f0334ad085b6",
+      "titulo": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus",
+      "url": "https://canaltech.com.br/inteligencia-artificial/chrome-libera-recurso-de-navegacao-autonoma-com-ia-no-plano-mais-barato-google-ai-plus/",
+      "resumo": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus O Google anunciou a chegada do recurso Auto Browse para assinantes do plano AI Plus , o nível mais barato da empresa. A função usa agentes de IA para navegar de forma autônoma na web, preencher formulários e reservar compras pelo Chrome. O Auto Browse chegou em janeiro nos planos AI Pro e AI Ultra, mas agora a empresa insere o benefício em mais uma alternativa de assinatura. A novidade no AI Plus está disponível apenas na Índia e nos Estados Unidos , sem previsão de expansão para mais países. A navegação automática permite simplificar jornadas longas online, como completar um cadastro ou comparar preços antes de comprar. O modo consegue usar dados salvos na conta, como informações pessoais e endereços, mas sempre exige uma confirmação final por parte do usuário. Para acessar, é necessário abrir o painel do Gemini no Chrome para computadores e dispositivos móveis. Variedade de agentes de IA disponíveis Agentes de IA com navegação autônoma na web já existem há algum tempo, mas estão em alta na reta final de 2026. A onda é impulsionada por assistentes pessoais , como o Dot da OpenAI e o Muse da Meta",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "computadores_pessoais",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-07T12:35:12+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/Ol7NTboX_3qWL-DbvuQWh9RNjjQ=/1200x675/smart/filters:format(webp):quality(85)/95f3d8f0-7955-4831-a626-abcdbe6b2600.jpeg",
+      "score": 5.204,
+      "cobertura": []
+    },
+    {
+      "id": "d553dcb74d95",
+      "titulo": "Publicação oferece mapas de biodiversidade para gestão de políticas ambientais",
+      "url": "https://jornal.usp.br/universidade/publicacao-oferece-mapas-de-biodiversidade-para-gestao-de-politicas-ambientais/",
+      "resumo": "A nota integra a série Biota Síntese e apresenta metodologias, evidências e estratégias aplicáveis de produção, sistematização e utilização de Modelos de Distribuição de Espécies como subsídio à gestão pública",
+      "fonte": "Jornal da USP",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "biologia",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-07T20:36:11+00:00",
+      "coletado_em": "2026-12-07T22:52:52.608588+00:00",
+      "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_00_mapeamento_biodiversidade_biota_sintese.jpg",
+      "score": 5.103,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "37f3e6cee38a",
+      "titulo": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7",
+      "url": "https://canaltech.com.br/games/byd-leva-o-recordista-yangwang-u9x-para-gran-turismo-7/",
+      "resumo": "BYD leva o recordista YANGWANG U9X para Gran Turismo 7 A BYD anunciou nesta segunda-feira (7) a inclusão do veículo YANGWANG U9X em Gran Turismo 7. O superesportivo elétrico chinês já está disponível para as versões de PS4 e PlayStation 5 do título — basta atualizar o jogo para ter acesso ao conteúdo. Esta é a estreia de um carro recordista da montadora. Ele foi o primeiro modelo de sua categoria a alcançar o patamar de 503,17 km/h — um feito reconhecido pela Federação Internacional de Automobilismo (FIA) e que garantiu dois títulos no Guinness World Records . Agora, os fãs poderão usar toda a sua velocidade dentro do jogo, em modos como o Sport, Power Pack e no multiplayer online. É importante lembrar que o YANGWANG U9 já estava disponível no vasto catálogo , com aproximadamente 600 carros. Para enriquecer a experiência dos jogadores de Gran Turismo 7, ele traduz para os games suas maiores vantagens: a plataforma de ultra-alta tensão de 1.200 V, quatro motores elétricos (com 3.000 hp de potência) e uma relação de potência-peso de 1.217 hp por tonelada. Além disso, o YANGWANG U9X traz uma estrutura monocoque em fibras de carbono T700, com mais de 100 quilos do material, freios de c",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-07T18:38:15+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/NZXcaWlh9HLgSgAOrGkzV8BeZG8=/1200x675/smart/filters:format(webp):quality(85)/c2783a2a-a81b-41e9-ad88-d878930453ce.jpg",
+      "score": 5.165,
+      "cobertura": [
+        "https://olhardigital.com.br/2026/12/07/games-e-consoles/yangwang-u9x-gran-turismo-7/"
+      ]
+    },
+    {
+      "id": "a35c3e958892",
+      "titulo": "Two low-cost salts once ruled out for battery electrodes can store energy together",
+      "url": "https://techxplore.com/news/2026-12-salts-battery-electrodes-energy.html",
+      "resumo": "Researchers have found a way to turn common industrial chemicals into high-energy battery materials, opening the door to batteries for grid storage, renewable energy integration and electric vehicles that are less expensive and less reliant on specialty materials.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-07T18:20:01+00:00",
+      "coletado_em": "2026-12-07T22:52:52.606789+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/battery-scientists-unl.jpg",
+      "score": 5.088,
+      "cobertura": []
+    },
+    {
+      "id": "284a0cb03ff5",
+      "titulo": "UN documents huge surge in waste batteries as EVs, renewables, digital technologies boom",
+      "url": "https://techxplore.com/news/2026-12-documents-huge-surge-batteries-evs.html",
+      "resumo": "The global transition to electric vehicles, renewable energy and digital technologies is fueling an unprecedented boom in batteries, but the world is struggling to keep pace with the mounting wave of battery waste, according to the U.N.'s first Global Batteries Monitor.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-07T17:20:10+00:00",
+      "coletado_em": "2026-12-07T22:52:52.606789+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2022/ev-battery.jpg",
+      "score": 4.502,
+      "cobertura": []
+    },
+    {
+      "id": "528c649709f6",
+      "titulo": "'Electrode-omics' reveals a hidden pathway to higher-capacity batteries",
+      "url": "https://techxplore.com/news/2026-12-electrode-omics-reveals-hidden-pathway.html",
+      "resumo": "Higher-capacity lithium-ion (Li-ion) batteries can extend the range of electric vehicles and aircraft and the runtime of consumer and medical devices. They can also support a more flexible and reliable power grid. Silicon anodes can increase energy capacity and enable faster charging in Li-ion batteries, but electrodes incorporating silicon tend to crack and degrade over time.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-07T20:40:09+00:00",
+      "coletado_em": "2026-12-07T22:52:52.606789+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-identify-ne-1.jpg",
+      "score": 4.31,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "2b7dac4a4a65",
+      "titulo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido",
+      "url": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
+      "resumo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido A Corsair anunciou a suspensão imediata de remessas de sua linha de water coolers AIO Nautilus II após confirmar relatos de vazamento do fluido de refrigeração em algumas unidades . Em comunicado oficial publicado no Reddit, a fabricante informou que o problema foi identificado em aproximadamente 1 a cada 2.000 unidades vendidas , mas decidiu interromper a distribuição preventivamente enquanto investiga a causa e aplica correções na linha de produção. Segundo a empresa, a falha está relacionada a uma vedação específica no conjunto do bloco da bomba, o que pode permitir o gotejamento lento do líquido ao longo do tempo, representando risco direto para placas-mãe, placas de vídeo e outros componentes internos instalados no gabinete. A Corsair ressaltou que o defeito não afeta a primeira geração da linha Nautilus nem outros modelos de refrigeração líquida do seu catálogo atual, como a popular série H100. Troca gratuita e cobertura para danos em outros componentes Para os consumidores que já adquiriram o Nautilus II (em qualquer tamanho de radiador, seja de 240 mm ou 360 mm), a Corsair iniciou um programa global",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-07T20:04:00+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/xAKCH_MHyHl2v-Iy9rc2nP5lhBA=/1200x675/smart/filters:format(webp):quality(85)/147799d9-0d6d-494b-bbcf-cc32cf7a0a0c.jpg",
+      "score": 4.3,
+      "cobertura": []
+    },
+    {
+      "id": "1fc07f14092f",
+      "titulo": "LG retoma produção de baterias após ataque hacker",
+      "url": "https://tecnoblog.net/noticias/lg-retoma-producao-de-baterias-apos-ataque-hacker/",
+      "resumo": "A LG Energy Solution desativou seus sistemas preventivamente em 15 fábricas para evitar a expansão do incidente. LG retoma produção de baterias após ataque hacker",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "energia_materiais",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-07T13:13:45+00:00",
+      "coletado_em": "2026-12-07T22:52:52.612991+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2023/01/seguranca-capa-6.png",
+      "score": 3.895,
+      "cobertura": []
+    },
+    {
+      "id": "718641d0857e",
+      "titulo": "Batman Arkham e Superman podem retornar aos videogames em breve",
+      "url": "https://canaltech.com.br/games/batman-arkham-e-superman-podem-retornar-aos-videogames-em-breve/",
+      "resumo": "Batman Arkham e Superman podem retornar aos videogames em breve Um novo rumor aponta que a Rocksteady trabalha em um sucessor para a franquia Batman Arkham . O projeto supostamente deu seus primeiros passos em 2025 e trará Gotham ainda mais explorável do que nos títulos antecessores — contudo, não foi revelado se a história será continuação de Arkham Knight (2015) ou prequel. A informação foi divulgada por Zay, que já possui um bom histórico de vazamentos confirmados. De acordo com o leaker nas redes sociais, a previsão é que a jornada do Homem-Morcego seja lançada em 2028 , porém sem plataformas detalhadas. Possivelmente o game do super-herói chegará para o PlayStation 6 e XBOX Helix , que podem estar no mercado nessa época. Além disso, ele revelou que a WB Games Montreal trabalha em um jogo do Superman . O estúdio foi responsável por Batman Arkham Origins (2013) e Gotham Knights (2022), ambos com uma recepção mista em seus respectivos lançamentos. Somando esse histórico à infâmia do herói nos videogames — graças a Superman 64 (1999) —, as expectativas não são boas. A Warner Bros. Games não confirmou nenhuma das informações, mas não é a primeira vez que projetos do gênero vazam. O",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-07T14:45:03+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/8r-JWtu3pZzsYBTdjpFi2Qs3Vu4=/1200x675/smart/filters:format(webp):quality(85)/089d6c25-9d46-4504-9a3d-d67323759157.jpg",
+      "score": 3.85,
+      "cobertura": []
+    },
+    {
+      "id": "df3bb1b3ab42",
+      "titulo": "Site da G.SKILL é hackeado e compromete um aplicativo da marca; entenda",
+      "url": "https://canaltech.com.br/hardware/site-da-gskill-e-hackeado-e-compromete-drivers-entenda/",
+      "resumo": "Site da G.SKILL é hackeado e compromete um aplicativo da marca; entenda O site oficial da G.SKILL , fabricante de memórias e periféricos, foi invadido por hackers, que alteraram os links de download de softwares oficiais para distribuir um backdoor voltado para PCs com Windows . A falha foi descoberta após a extensão de navegador uBlock Origin bloquear um redirecionamento suspeito na página da empresa para o domínio externo, registrado em 1º de dezembro de 2026 e hospedado em um servidor na Hungria. Ao clicar nos links adulterados para aplicações como o Trident Z Lighting Control (usado para gerenciar a iluminação RGB dos módulos de memória da marca), o usuário baixa um arquivo ZIP contendo um instalador MSI sem assinatura digital. Segundo o site BleepingComputer, o pacote extrai arquivos para uma pasta chamada TechMaxliteTechSoft e abusa de um executável legítimo e assinado digitalmente do aplicativo de sincronização em nuvem Twake Desktop. No entanto, os invasores modificaram o arquivo interno do programa para injetar um código JavaScript malicioso que é carregado automaticamente. Recomendações de segurança Uma vez executado, o malware é configurado para iniciar junto com o login",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-07T13:05:04+00:00",
+      "coletado_em": "2026-12-07T22:52:52.615831+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/AJlT2FBCUQL9d-NHys2rvdAZpZY=/1200x675/smart/filters:format(webp):quality(85)/1b6e3f88-aee5-4aa0-b5ed-5801461cbfdf.jpg",
+      "score": 3.736,
+      "cobertura": []
+    }
+  ]
+}
