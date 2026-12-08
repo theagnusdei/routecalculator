@@ -1,0 +1,397 @@
+[
+  {
+    "categoria": "medicina",
+    "candidato": {
+      "id": "4968769d45f5",
+      "titulo": "An enzyme drug could stave off a deadly brain disease in children",
+      "url": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
+      "resumo": "Aicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10. In a study published recently in Molecular Therapy, researchers at Yale School of Medicine found a potential treatment that could stave off the disease.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-08T20:40:01+00:00",
+      "coletado_em": "2026-12-08T21:23:15.573196+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-enzyme-drug-could-s.jpg",
+      "score": 6.468,
+      "cobertura": []
+    },
+    "texto_fonte": "An enzyme drug could stave off a deadly brain disease in children\nGet Instant Summarized Text (GIST)\nIn a mouse model of Aicardi–Goutières syndrome, 52% of mice treated with an enzyme drug that degrades extracellular DNA survived to 250 days, compared with 19% of untreated mice. The results suggest extracellular DNA contributes to disease progression, but safety and efficacy in humans remain unestablished.\nThis summary was automatically generated using AI. Full disclaimer\nAicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10. In a study published recently in Molecular Therapy, researchers at Yale School of Medicine found a potential treatment that could stave off the disease.\n\"The unmet need for this disease is severe,\" says Demetrios Braddock, M.D., Ph.D., a professor of pathology at Yale School of Medicine and senior author of the new study. \"There's currently nothing that can really help these kids.\"\nAicardi-Goutières syndrome is caused by mutations in a group of genes that control how cells process nucleic acids such as DNA and RNA. These mutations trigger an overactive autoimmune response.\n\"The bodies of these children are sensing that they're infected with a virus or bacteria, and so they must produce immune proteins to fight it off,\" Braddock explains, \"when in fact it's just their own nucleic acids.\"\nIn 2024, Braddock and his team developed an enzyme drug called \"1687\" to treat the autoimmune disease systemic lupus erythematosus. The drug is made of two enzymes—DNase1 and DNase1L3—that help remove extracellular DNA.\nShortly after they published the results, Ethan Lester, then an undergraduate in Braddock's lab, proposed testing the drug in Aicardi-Goutières syndrome, with fellow undergraduate Sam Lopez in his corner. \"Honestly, I wasn't sure it would work,\" Braddock recalls saying to his students, \"but I told them we could give it a go.\"\nSimilarities with lupus offer clues\nThere are a few overlapping features between lupus and Aicardi-Goutières syndrome, which are both autoimmune diseases, Braddock explains. The blood of patients with lupus and Aicardi-Goutières syndrome typically contains similar antibodies and extracellular chromatin—a mixture of DNA, proteins and RNA—that cells release due to their defective recycling machinery.\nPatients with the two diseases also share similar symptoms, including skin rash, mouth ulcers, low white blood cell counts and arthritis, which all point to potentially overlapping disease mechanisms.\nBut there are also clear distinctions, Braddock says. \"In lupus, the disease is driven by inflammation outside of the cells, whereas in Aicardi-Goutières, the inflammatory problems are from within the cells.\"\nThe enzyme drug that Braddock and his team developed for lupus cannot get into a cell. But because of the similarities between the two diseases, Braddock thought that perhaps there are extracellular inflammatory pathways that are affecting the intracellular problems in Aicardi-Goutières syndrome.\n\"This extracellular inflammatory environment, if you will, could pour gasoline on a fire of an intracellularly driven process, which could be fueling this very aggressive neurologic problem,\" he says.\nDrug extends survival in model of Aicardi-Goutières syndrome\nThe team tested this hypothesis in a mouse model of Aicardi-Goutières syndrome. Consistent with other research groups' findings, most untreated mice with the syndrome lived less than 100 days—much shorter than the life span of typical mice. Only 19% survived to 250 days.\nMeanwhile, 52% of the mice treated with the enzyme drug survived to 250 days, when the experiment ended. \"This was a dramatic effect,\" Braddock says.\nWhile he and his colleagues had hoped that more mice would survive to the 250-day mark, the preliminary results suggest that targeting the extracellular inflammatory pathway is indeed beneficial.\n\"In a developing brain of a child, that first year is so important,\" Braddock says. \"If you can just push that inflammation back into later in development, you could significantly impact the neurologic development of these children and prevent them from having such severe phenotypes.\"\nPatients with Aicardi-Goutières syndrome are often prescribed two medications off-label. These drugs, known as Janus kinase (JAK) inhibitors, have been shown to slow the effects of skin inflammation and neurologic damage.\nThe enzyme drug is nontoxic and acts on a completely different pathway, Braddock says. \"We think that it could be added on top of the existing treatment, which would be quite effective in sort of cooling off the disease.\"\nBraddock and his team are actively looking for ways to deliver the enzyme drug into the cell to address intracellular inflammation. Dominique Sims, a doctoral student in the Braddock lab and the first author of the paper, is spearheading the effort.\n\"She's actually identified some good lead compounds that are getting into the cell and are not toxic. So, we have to see how they do in the model,\" Braddock says.\nIn the meantime, he hopes that the current version of the drug will be offered to patients who urgently need it—either as a second indication in its ongoing development for lupus or through the U.S. Food and Drug Administration's Expanded Access pathway once safety has been established in humans.\n\"We can only hope that it will make a difference in these kids' lives, and it will provide hope to the parents caring for these children,\" Braddock says.\nPublication details\nDominique Sims et al., Extracellular DNA amplifies autoimmunity in Aicardi-Goutières syndrome, Molecular Therapy (2026). DOI: 10.1016/j.ymthe.2026.11.006\nJournal information: Molecular Therapy",
+    "autor_fonte": "Kristel Tjandra",
+    "site_fonte": "Medical Xpress",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/an-enzyme-drug-could-s.jpg",
+    "imagem_arquivo": "imagens/medicina-an-enzyme-drug-could-stave-off-a-deadly.jpg",
+    "imagem_credito": "Medical Xpress",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "biologia",
+    "candidato": {
+      "id": "aa7214c6f597",
+      "titulo": "In the 'tree of life,' some branches might be impossible to untangle",
+      "url": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+      "resumo": "A new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called \"tree of life,\" the conceptual framework that maps the ancestry of all living and extinct organisms, may remain forever shrouded in mystery.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-08T20:00:07+00:00",
+      "coletado_em": "2026-12-08T21:23:15.574387+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/in-the-tree-of-life-so.jpg",
+      "score": 5.396,
+      "cobertura": []
+    },
+    "texto_fonte": "In the 'tree of life,' some branches might be impossible to untangle\nGet Instant Summarized Text (GIST)\nRapid diversification after the Cretaceous–Paleogene mass extinction weakened genomic signals of relationships among jawed vertebrates. Excluding slow-evolving fish lineages from molecular-clock models yielded divergence estimates 29–65 million years younger. More genetic data alone may not resolve some branches or reliably date their origins.\nThis summary was automatically generated using AI. Full disclaimer\nA new Yale study into the evolutionary lineage of the world's vertebrate species finds that some branches of the so-called \"tree of life,\" the conceptual framework that maps the ancestry of all living and extinct organisms, may remain forever shrouded in mystery.\nIn an analysis of the evolutionary histories of more than 500 jawed vertebrate species, the researchers identified two significant hurdles to accurately mapping how species relate to each other. First, rapid species diversification following mass extinctions, such as the one triggered by the asteroid strike 66 million years ago that killed off 75% of plant and animal life, can obscure relationships among lineages. Second, the varied rates at which species' DNA evolves complicate estimates of when certain lineages originated.\n\"We found that uncertainty across the tree of life is a prevailing pattern that we can't assume is going to be fixed with more data,\" said Chase D. Brownstein, a doctoral student in ecology and evolutionary biology in Yale's Graduate School of Arts and Sciences and the study's lead author. \"This pattern is informed by biology and the nature of the genome as well as historical events like rapid diversification following mass extinctions.\n\"Our philosophical approach here is not to treat this uncertainty as a bug, but as something we can study and learn from.\"\nThe findings were published in the journal Molecular Biology and Evolution. Thomas Near, professor of ecology and evolutionary biology in Yale's Faculty of Arts and Sciences (FAS), is the senior author.\nFor the study, the researchers assembled an unprecedented dataset composed of 1,105 exons—coding regions of DNA—from 540 species spanning nearly all major vertebrate lineages, including amphibians, fishes, reptiles, birds and mammals. By combining the genetic data with evidence from the fossil record, the researchers constructed an evolutionary tree showing the relationships among species and the timing of their divergences from each other.\nA mass extinction's genomic signature\nThey found that uncertainties in the evolutionary tree were concentrated around the Cretaceous–Paleogene (K-Pg) mass extinction that wiped out nonavian dinosaurs and unleashed environmental upheaval across the planet.\n\"The world's ecosystems were reconstructed after the mass extinction,\" Brownstein said. \"Extremely rapid diversification during this period resulted in the wide diversity of jawed vertebrates that we see today on the land, in the air and in the sea. But it happened so rapidly that species' genetic histories may not have had sufficient time to differentiate before new lineages emerged, creating the uncertainty we see in the evolutionary tree.\"\nThe new findings show that all jawed vertebrate groups had similar reductions in the presence of genomic evidence for their evolutionary relationships following the mass extinction, suggesting that the asteroid strike left a common signature on the genomes of organisms that have differing evolutionary histories, the researchers said.\n\"It appears that mass extinction events are being recorded in the genomic signals of living species,\" Near said. \"It's similar to how our genomes carry the signature from early human migrations out of Africa. Archaeologists can date and substantiate those migrations by studying artifacts and genomics. In the same way, evolutionary biologists can use fossils and genomics to reconstruct the tree of life.\n\"But while humans' low genetic diversity is indicative of relatively small numbers of people leaving Africa, here we see that the rapid species diversification that followed the mass extinction makes the genetic data less informative, constraining our ability to identify when all these lineages diverged.\"\nUneven rates skew molecular clocks\nDifferences in molecular evolution rates among organisms can also make it harder to estimate the ages of evolutionary lineages, the study found. For example, some ancient lineages of ray-finned fishes, such as gars and bowfins, have extremely slow rates of molecular evolution, but sister lineages have among the fastest evolutionary rates, the researchers said.\nExcluding slow-evolving lineages from molecular-clock models—frameworks often used by researchers to estimate lineage splits—lowered estimates for origins of major ray-finned fish groups by 29 to 65 million years, according to the study. Conversely, including the slow-evolving lineages in the models pushed divergence estimates so far into the deep past that they predate the fossil record by tens of millions of years.\n\"The basic point is that our estimates of divergence times might be entirely misled by molecular-rate variation,\" Brownstein said. \"In lieu of a strong fossil record to set solid boundaries on our estimates, we might never be able to accurately or justifiably establish the ages of major lineages on a tree of life.\"\nThe study was coauthored by Liandong Yang of the Chinese Academy of Sciences in Beijing and Alex Dornburg of the College of Computing and Informatics at the University of North Carolina at Charlotte.\nPublication details\nChase D Brownstein et al., Genomic distortion of jawed vertebrate phylogeny, Molecular Biology and Evolution (2026). DOI: 10.1093/molbev/msag259",
+    "autor_fonte": "Mike Cummings",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/in-the-tree-of-life-so.jpg",
+    "imagem_arquivo": "imagens/biologia-in-the-tree-of-life-some-branches-might.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-tree-life-impossible-untangle.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "robotica",
+    "candidato": {
+      "id": "2837e1088548",
+      "titulo": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+      "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+      "resumo": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks . According to the Russian newspaper Kommersant , the Ministry of Digital Development’s measures include “physical protection of facilities, data backup and business coordination with law enforcement” at all planned and operating data centers across the country. The new plan divides data centers into three categories: data centers that support key state functions, data centers that support critical infrastructure, and corporate data centers. Each category will have its own protection criteria. IEEE Spectrum asked the Ministry for a copy of the rules but received no reply. But experts consulted by IEEE Spectrum say Russia’s ambitious plan poses significant engineering challenges and could take longer than anticipated. The Challenges of ",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "quantica",
+        "robotica"
+      ],
+      "publicado": "2026-12-08T13:00:01+00:00",
+      "coletado_em": "2026-12-08T21:23:15.575839+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=980",
+      "score": 4.882,
+      "cobertura": []
+    },
+    "texto_fonte": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers. Under the new rules, all data center operators have up to a year to either go underground or build reinforced structures that safeguard their power and cooling infrastructure from drone attacks.\nAccording to the Russian newspaper Kommersant, the Ministry of Digital Development’s measures include “physical protection of facilities, data backup and business coordination with law enforcement” at all planned and operating data centers across the country.\nThe new plan divides data centers into three categories: data centers that support key state functions, data centers that support critical infrastructure, and corporate data centers. Each category will have its own protection criteria. IEEE Spectrum asked the Ministry for a copy of the rules but received no reply.\nBut experts consulted by IEEE Spectrum say Russia’s ambitious plan poses significant engineering challenges and could take longer than anticipated.\nThe Challenges of Protecting Data Centers\nThe most practical option for data center operators in Russia would be to retrofit existing aboveground facilities.\nThe most vulnerable part of a data center is the essential infrastructure found on the roof, such as cooling equipment, electrical installations, and backup power systems, according to Alex Remennikov, professor of civil engineering at the University of Wollongong in Australia. “Even relatively limited physical damage can cause major operational disruption if critical power or cooling services are interrupted,” he says.\nIn a September 2026 paper published in the International Journal of Protective Structures, Remennikov argues that a drone armed with an explosive can directly strike roof slabs and openings, which is a structural threat most buildings are not designed for.\nOne option is to install cable or steel nets above or around the data centers to create a protective buffer, Remennikov says. According to a technical paper from the European Commission’s Joint Research Center, such flexible nets can take the energy from a drone attack and distribute it across a greater area, minimizing the damage to the building,\nBuildings might also need “additional protection against blast and fragmentation” to withstand a detonation even if drone nets are in place, Remennikov says.\nA lattice of steel and concrete could be integrated into a data center’s structure, according to Joseph Jarnecki, senior research fellow at the Royal United Services Institute, a defense and security think tank in the United Kingdom. One recent study in the journal Thin-Walled Structures found that combining steel plates with high-performance concrete significantly improved a structure’s ability to withstand explosions. Conventional concrete is relatively brittle and known to crack under tension, while high-performance concrete distributes the energy of an explosion into many small cracks.\nRussia’s plan also calls for “electronic countermeasures and air threat countermeasure systems” to protect data centers from drones. The military could use its existing capabilities to disrupt drones’ radio signals before they reach a facility, Jarnecki says.\n“[Data centers] are so critical that it will be seen as strategically necessary to deploy certain amounts of counter-drone capabilities to protect them,” he says. Counter-drone teams are in high demand on the frontlines of the war with Ukraine, he adds, but Russia will likely find a way to bring electronic warfare capabilities to its data centers.\nEngineering Underground Data Centers\nMoving a data center underground could protect it from drone strikes, but also comes with its own engineering problems. Chief among them is figuring out how to cool the server racks, experts say.\nData centers have traditionally relied on air cooling, in which air circulates around servers and absorbs their heat. In a typical cooling system, air-conditioning units transfer that heat to a chilled water system. The heat then passes to another water loop, which carries it to a cooling tower. There, evaporation extracts the heat and dissipates it into the surrounding environment, according to the U.S. Department of Energy.\nUnderground facilities cannot rely on surrounding rock and soil to absorb the heat because they’re usually poor conductors, says Shalabh Maroo, professor of mechanical engineering at Syracuse University in New York. So subterranean data centers need active cooling systems.\nThe most effective approach is liquid cooling, Maroo says, which carries heat away from the server racks and transfers it to an external water source for cooling. Operators could also consider cooling data centers with air, but Maroo says it’s less efficient underground.\n“You would need like 3,000 times more volume in air compared to water to remove the same amount of heat [at a 10-megawatt underground data center],” he says.\nSome data center operators, like Bahnhof in Sweden, have found a way to use air cooling in underground spaces. At one site, the company draws air in through one side of the mountain and releases it at the other. It has also installed heat pumps that recover thermal energy from the data center and use it to heat nearby homes through the district-heating network.\n“The hardest part is cooling,” Per Olovson, infrastructure engineer at Bahnhof, says of the company’s underground operations. One of this system’s risks is that someone could obstruct the air flow of a tunnel used for cooling, he adds.\nBoth aboveground and underground data centers will also have to increasingly design for redundancy, which could include backup power generators. And one generator can cost millions, Jarnecki notes.\nRussian operators may also have to contend with long wait times for parts, Olovson says. “Today, if you want to buy a decent generator, which is three megawatts, you have somewhere between 15 and 25 months to wait for the production,” he says, which he noted could make Russia’s 12-month target difficult to meet.\nBoth Olovson and Jarnecki suggest that Russian operators could better distribute risk by replacing hyperscale data centers with multiple smaller, interconnected data centers. The Russians could build smaller data centers at existing underground facilities, like bunkers or caves, in approximately six months, Olovson says. “If you lose one data center, it’s not good, of course, but it’s not a big deal compared to you losing a hyperscaler,” he says.\nAnna Desmarais is an award-winning Canadian journalist based in France with a decade of experience writing, filming and broadcasting on both sides of the Atlantic. She covers artificial intelligence, emerging technologies, space, and disinformation. She has reported everywhere from the high Arctic to the hills of Rwanda for outlets including WIRED, Euronews, France 24, and the Canadian Broadcasting Corporation (CBC).",
+    "autor_fonte": "Anna Desmarais",
+    "site_fonte": "IEEE Spectrum",
+    "imagem_url": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=1200&height=600&coordinates=0%2C46%2C0%2C554",
+    "imagem_arquivo": "imagens/robotica-russia-wants-to-protect-its-data-centers.jpg",
+    "imagem_credito": "IEEE Spectrum",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "software",
+    "candidato": {
+      "id": "93a66c3432f3",
+      "titulo": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung",
+      "url": "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung/",
+      "resumo": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung A CEO do XBOX, Asha Sharma, anunciou nesta terça-feira (8) que jogadores com Smart TVs Samsung compatíveis poderão transmitir GTA 6 via XBOX Cloud Gaming . Isso significa que será necessário apenas um controle XBOX para jogar o título da Rockstar diretamente da nuvem, nada de consoles. \"Sem console. Sem downloads de jogos. Apenas a sua TV, um controle e uma conexão de internet de alta velocidade\", escreveu a marca em um comunicado no blog XBOX Wire. Para aproveitar GTA 6, os jogadores precisarão comprar o jogo na Microsoft Store e acessar o app do Cloud Gaming . Vale lembrar que é possível jogar via nuvem com uma assinatura do XBOX Game Pass, embora a Microsoft limite o tempo de jogo mensal a até 15 horas , dependendo do plano. Também é possível aproveitar o Cloud Gaming gratuitamente, seja comprando horas avulsas, seja com anúncios . O XBOX Cloud Gaming está disponível em Smart TVs Samsung selecionadas e lançadas a partir de 2021 . A Microsoft recomenda uma conexão de internet de 20 Mbps ou superior via cabo ou Wi-Fi 5 GHz. Para jogar GTA 6 em uma Smart TV Samsung, basta seguir os seguintes passos: Compre GTA",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "astrofisica"
+      ],
+      "publicado": "2026-12-08T21:13:04+00:00",
+      "coletado_em": "2026-12-08T21:23:15.597386+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/1WaX7jSMHdkY9SfZ4T1YnXeLsVU=/1200x675/smart/filters:format(webp):quality(85)/fc29f9aa-e977-4c87-abd3-d4eb0b78efa2.png",
+      "score": 7.08,
+      "cobertura": [
+        "https://tecnoblog.net/noticias/gta-6-agora-roda-em-smart-tvs-da-samsung-sem-console/",
+        "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
+      ]
+    },
+    "texto_fonte": "Como jogar GTA 6 sem console: XBOX libera streaming em Smart TVs Samsung\nPor Gabriel Cavalheiro |\nA CEO do XBOX, Asha Sharma, anunciou nesta terça-feira (8) que jogadores com Smart TVs Samsung compatíveis poderão transmitir GTA 6 via XBOX Cloud Gaming. Isso significa que será necessário apenas um controle XBOX para jogar o título da Rockstar diretamente da nuvem, nada de consoles.\n\"Sem console. Sem downloads de jogos. Apenas a sua TV, um controle e uma conexão de internet de alta velocidade\", escreveu a marca em um comunicado no blog XBOX Wire. Para aproveitar GTA 6, os jogadores precisarão comprar o jogo na Microsoft Store e acessar o app do Cloud Gaming.\nVale lembrar que é possível jogar via nuvem com uma assinatura do XBOX Game Pass, embora a Microsoft limite o tempo de jogo mensal a até 15 horas, dependendo do plano. Também é possível aproveitar o Cloud Gaming gratuitamente, seja comprando horas avulsas, seja com anúncios.\nO XBOX Cloud Gaming está disponível em Smart TVs Samsung selecionadas e lançadas a partir de 2021. A Microsoft recomenda uma conexão de internet de 20 Mbps ou superior via cabo ou Wi-Fi 5 GHz.\nPara jogar GTA 6 em uma Smart TV Samsung, basta seguir os seguintes passos:\n- Compre GTA 6 na Microsoft Store;\n- Abra o aplicativo do XBOX na sua Smart TV Samsung compatível;\n- Faça login na sua conta XBOX;\n- Conecte um controle Bluetooth compatível;\n- Utilize uma das alternativas para transmitir jogos via nuvem (assinatura ou streaming com anúncios);\n- Aproveite Jason e Lucia em Leonida.\nAté o momento, plataformas como PC, web browser e dispositivos móveis não permitem rodar GTA 6 via XBOX Cloud Gaming. É importante ressaltar que o XBOX One virou o console mais barato para jogar GTA 6, mas há um grande porém.\nGTA 6 jogável sem console?\nAlém da alternativa apresentada pelo XBOX, ainda é possível jogar o game da Rockstar de outra forma e sem console. Um site chamado PlayMyPS5 permite jogar GTA 6 de graça pelo navegador sem precisar de PS5 ou assinatura.",
+    "autor_fonte": "Gabriel Cavalheiro",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/1WaX7jSMHdkY9SfZ4T1YnXeLsVU=/1200x675/smart/filters:format(webp):quality(85)/fc29f9aa-e977-4c87-abd3-d4eb0b78efa2.png",
+    "imagem_arquivo": "imagens/software-como-jogar-gta-6-sem-console-xbox-libera.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "hardware",
+    "candidato": {
+      "id": "7ef2a203fd5a",
+      "titulo": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+      "resumo": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-08T17:00:07+00:00",
+      "coletado_em": "2026-12-08T21:23:15.577762+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg",
+      "score": 5.252,
+      "cobertura": []
+    },
+    "texto_fonte": "Open source software legend Eric S. Raymond (ESR) has penned a lengthy social media post asserting that the very public takedown of Jensen Huang “wasn't about national security or chips smuggling at all.” Rather, the Nvidia CEO has been targeted by parties from the commercial closed-weight proprietary model developers, like OpenAI and Anthropic, aided and abetted by AI doomsters.\nThe rise and fall, and phoenix-like resurgence of Nvidia co-founder Jensen Huang has provided quite the media spectacle. Moreover, the fallout from Huang’s extra-marital actions has resulted in incredible turbulence and swings of fortunes for some of the world’s biggest companies and their shareholders. But ESR reckons the fuss is all over a personal sex scandal which should be “between him and his family,” with the rest made up of “mostly vapor and propaganda.”\nESR seems to strongly suspect that “Taking down Huang was actually about his support for open-weight and open-source AI.” Of course, Nvidia’s open models could indeed be a serious threat to the money-spinning business models upon which the future of the likes of OpenAI and Anthropic depends. “Lots of decentralized AI running on local, customer-owned hardware is their worst nightmare,” says ESR.\nRecently, the open source software pioneer also retweeted documents that appeared to reveal that the majority of the US Senators who grilled Nvidia CEO Jensen Huang at the Senate Banking Committee hearing had previously taken considerable political donations tied to Anthropic. (You can read the full statement by expanding the Tweet below.)\nThat seems enough smoke to raise suspicions. But ESR goes on to highlight another set of powerful motives behind the anti-Huang movement. He asserts that there is a “quasi-religious cult of AI doom that believes once AI gets to a certain point in its development it will likely spiral out of control and destroy humanity.” These folks and some ‘Effective Altruists’ worked in concert with the likes of OpenAI and Anthropic, “to whip up into a media frenzy,” which is the second big theme of ESR’s post about the Huang hit job.\nHuang survived, though, and ESR indicates that the forces conspiring against the Nvidia CEO were overpowered by the weight of Nvidia employees behind Huang, public statements of intent by Elon Musk, and President Trump’s support.\nThat’s a lot to take in, but ESR’s conclusion that “I'm prepared to change my mind about that if there's an actual criminal referral from the Department of Justice against him [Jensen Huang]” seems grounded enough. Whether there will be criminality established and legal consequences coming for the Nvidia CEO remains to be seen.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nMark Tyson is a news editor at Tom's Hardware. He enjoys covering the full breadth of PC tech; from business and semiconductor design to products approaching the edge of reason.\n- \nYeah, I'm not buying this for one second. Huang would have never stepped down in the first place if there was nothing to this other than some consensual affairs.\nNo doubt some Congressmen/women are on the take from AI companies, but to get such bipartisan outrage over this suggests something other than just simping for Anthropic or Sam Altman. Reply\n- \nUser of Computers said:This Eric S. Raymond guy needs to calm down, look around, and stop with the conspiracy theories.You mean conspiracy theories like the CCP devoting massive resources to target US AI tech leaders with honeypot secret agents, while simultaneously funding anti-AI and anti-datacenter propaganda and \"grassroot\" groups in the US, all in order to help them gain a lead on this crucial technology?\nCrazy idea, eh? Reply\n- \nI won't click on any link to Xitter to read the original post, and XCancel is down, so I'll only comment from what's in this article:\nI'd regard that as just a theory. We should not jump to conclusions.\nHowever, I too think that the timing around this affair blowing up looks suspicious.\nI'd think that some people probably had known about these affairs all along.\nI recall there had been signs of AI stocks falling before the Huang affair, and before the US midterm elections even. But afterwards I've only seen blame for that dip to be attributed to the Huang affair and the midterms.\nI suspect that the real reason for the initial dip had that some had woken up to the fact that the underlying business model behind Big AI is fundamentally unsustainable. The Huang affair therefore seemed like a well-timed misdirection.\nThese past weeks we've also seen some AI leaders pushing for regulation of big AI.\nThat would be a nice excuse to stop spending on the frontier, and it might also dampen their competitors -- and I don't see it being inconsistent with my suspicions. Reply",
+    "autor_fonte": "Mark Tyson",
+    "site_fonte": "Tom's Hardware",
+    "imagem_url": "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg",
+    "imagem_arquivo": "imagens/hardware-nvidia-ceo-jensen-huang-s-open-weight-ai.jpg",
+    "imagem_credito": "Tom's Hardware",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "astrofisica",
+    "candidato": {
+      "id": "7772f62ad96d",
+      "titulo": "See the first images from NASA’s Roman space telescope",
+      "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+      "resumo": "The Nancy Grace Roman Space Telescope’s wide eye captures vast expanses in high detail at unprecedented speed, probing for dark energy, exoplanets and more.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-07T21:33:37+00:00",
+      "coletado_em": "2026-12-08T21:23:15.617495+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg?w=800",
+      "score": 7.505,
+      "cobertura": [
+        "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+        "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
+        "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+        "https://phys.org/news/2026-12-nasa-unveil-images-wide-eyed.html",
+        "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+        "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
+        "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html",
+        "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+        "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
+      ]
+    },
+    "texto_fonte": "SAN FRANCISCO — A starry spectacle unfolded at the American Geophysical Union meeting as NASA revealed its first images from the Nancy Grace Roman Space Telescope. The enormous images showcase the telescope’s unprecedented field of view, which will allow the telescope to survey expanses of space thousands of times faster than the Hubble telescope.\n“Roman’s superpower is to do large, ambitious surveys, and we do that better than Hubble and Webb,” astrophysicist Julie McEnery, senior scientist for the Roman mission, said December 7 during a news briefing. And “even though the images you’re seeing today are gigantic compared to what people are used to, they’re small for Roman.”\nCosmic panoramas\nTake a look at the first expansive views of the universe from NASA’s Nancy Grace Roman Space Telescope, which will survey the cosmos in high resolution at unprecedented speed.\nThe new visuals usher in the much-anticipated next stage of what’s already been a roughly 20-year effort by scientists and engineers. Named for NASA’s first chief astronomer, the telescope launched on August 30. By early December, it reached its orbital destination roughly 1.5 million kilometers away from Earth.\nFrom that vantage point, the telescope will use its 12.7-meter-long primary mirror to survey billions of galaxies, tens of billions of stars and thousands of supernovas. With a field of view that is at least 100 times greater than that of Hubble, scientists plan to use the telescope to address fundamental questions about dark energy and dark matter, discover distant exoplanets, investigate the history of the universe and much more.\nIn large part, Roman’s panoramic views will supercharge the search for new clues. Other telescopes might produce images that are a few thousand pixels across. By comparison, Roman’s incredible field of view can generate an image that’s about 30,000 by 20,000 pixels across, says Robert Hurt, a visualization scientist at Caltech who helped process the images. “If you wanted to display every pixel on an array of HDTVs, you would need almost 300 of them.”\nMoreover, Roman’s ability to rapidly survey vast areas of space will allow researchers to repeatedly image the same regions multiple times, “basically giving us like cosmic movies,” said NASA Associate Administrator Nicky Fox during the briefing. “By going back to the same image time after time, we can actually see how it’s changing on cosmic timescales,” she said. “We’ll be able to see [our] galactic neighbors basically blink back at us.”",
+    "autor_fonte": "Nikk Ogasa",
+    "site_fonte": "Science News Magazine",
+    "imagem_url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg",
+    "imagem_arquivo": "imagens/astrofisica-see-the-first-images-from-nasas-roman-sp.jpg",
+    "imagem_credito": "Science News Magazine",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "quantica",
+    "candidato": {
+      "id": "a4c6f8a8f8d5",
+      "titulo": "EeroQ Announces 2026 Tapeout of Largest Quantum Computing Architecture",
+      "url": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/",
+      "resumo": "Insider Brief PRESS RELEASE — EeroQ, the developer of scalable quantum computers, today announced the December 2026 tapeout of its new chip Maple Lake, representing the largest scaling architecture developed for a quantum computer. The chip is scheduled to be produced using CMOS fabrication techniques at Sandia National Laboratories, a world leader in quantum technologies. […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-08T19:02:18+00:00",
+      "coletado_em": "2026-12-08T21:23:15.579812+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/EeroQ-quantum-forms-and-waves.png",
+      "score": 5.446,
+      "cobertura": []
+    },
+    "texto_fonte": "Insider Brief\n- EeroQ announced it completed the design of its Maple Lake quantum chip in December, with fabrication planned at Sandia National Laboratories using standard CMOS processes.\n- Maple Lake is designed to control more than 16,000 individual electrons and incorporates microwave circuitry to read out future qubit states.\n- Its predecessor, Wonder Lake, controlled 4,096 electrons, and peer-reviewed tests showed electrons could be moved billions of times across the chip without losing any.\nPRESS RELEASE — EeroQ, the developer of scalable quantum computers, today announced the December 2026 tapeout of its new chip Maple Lake, representing the largest scaling architecture developed for a quantum computer. The chip is scheduled to be produced using CMOS fabrication techniques at Sandia National Laboratories, a world leader in quantum technologies.\nQuantum computers hold tremendous potential in areas from drug discovery to materials science to finance. Yet scaling quantum processors (QPUs) remains the single greatest obstacle to realizing that promise because the most valuable applications of quantum computing will require 10,000 or more qubits. Today’s largest QPUs contain fewer than 1,000.\nWith Maple Lake, EeroQ has demonstrated its highest degree of scalability yet: a chip designed to control more than 16,000 individual electrons, with feature sizes down to 200 nm. Unlike its predecessor, Maple Lake will incorporate the microwave circuitry required to perform quantum readout, enabling its future usage as a QPU.\nToday’s largest processors have been designed “qubit-first”: engineers perfect two-qubit gates, then attempt to brute-force their way to scale. EeroQ has taken the opposite path: a “scale-first” approach that treats scalability as the foundational challenge, not an afterthought. Qubit quality is important, and EeroQ’s qubits themselves have already been validated this year in Nature Physics, but in parallel, the company has tackled scalability as the first core challenge in bringing a large-scale QPU to market.\nMaple Lake builds on previous record-setting architectures from EeroQ. In 2025, EeroQ unveiled Wonder Lake, a CMOS-fabricated chip that controls 4,096 electrons across zones designed for future qubit operations. Peer-reviewed results in Physical Review Applied showed electrons could be moved around the chip billions of times, over kilometers in total distance, without losing a single one — a fundamental requirement for large-scale quantum computation.\n“The future of quantum computing belongs to systems that can scale,” said Nick Farina, CEO of EeroQ. “Together with Sandia National Laboratories, EeroQ is proud to be leading that future with the development of a QPU that can scale using standard CMOS fabrication, while being fully compatible with EeroQ’s approach of using electrons on ultrapure superfluid helium as qubits.”\n“Sandia brings more than 20 years of quantum computing research and sustained internal investment to the challenge of advancing quantum technologies,” said Reno Sanchez, MESA director at Sandia National Laboratories. “MESA’s CMOS manufacturing capabilities, together with the quantum foundry we launched in 2025, provide a domestic resource for prototype quantum device development. Through agreements like this one with EeroQ, Sandia can make its specialized capabilities available to U.S. industry, supporting advances in quantum research and development and strengthening the nation’s quantum technology ecosystem.”\nMatt Swayne\nGet the latest research, company news, and market intelligence every week.\nMENTIONED IN THE ARTICLE\nEeroQ uses pools of superfluid helium to trap and control individually floating electrons.\nThe Sandia National Laboratories is one of three National Nuclear Security Administration research and development laboratories in the United States, managed and operated by the National Technology and Engineering Solutions of Sandia.",
+    "autor_fonte": "Matt Swayne",
+    "site_fonte": "The Quantum Insider",
+    "imagem_url": "https://thequantuminsider.com/wp-content/uploads/2026/12/EeroQ-quantum-forms-and-waves.png",
+    "imagem_arquivo": "imagens/quantica-eeroq-announces-2026-tapeout-of-largest.jpg",
+    "imagem_credito": "The Quantum Insider",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "computadores_pessoais",
+    "candidato": {
+      "id": "cb2805b3c93e",
+      "titulo": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "resumo": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
+      "fonte": "The Verge",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-08T18:14:38+00:00",
+      "coletado_em": "2026-12-08T21:23:15.586799+00:00",
+      "imagem_feed": null,
+      "score": 5.918,
+      "cobertura": [
+        "https://tecnoblog.net/noticias/gta-6-agora-roda-em-smart-tvs-da-samsung-sem-console/",
+        "https://canaltech.com.br/games/como-jogar-gta-6-sem-console-xbox-libera-streaming-em-smart-tvs-samsung/"
+      ]
+    },
+    "texto_fonte": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console.\nXbox brings GTA VI to Samsung’s smart TVs, no console required\nYou can now stream GTA VI through Xbox Cloud Gaming without needing to own an Xbox.\n“Samsung is expanding access to GTA VI on select Samsung Smart TVs via Xbox Cloud Gaming, marking the first time the game can be played directly on a Smart TV without a console,” says Samsung. “With a copy of the game, a compatible Bluetooth controller and a high-speed internet connection, players can choose how they stream GTA VI: through their Game Pass subscription, by purchasing cloud playtime as needed or at no additional cost with ads.“\nThe expansion to streaming GTA VI to Samsung smart TVs comes less than a month since Rockstar Games’ popular title debuted on Xbox Cloud Gaming. Microsoft secured streaming rights for GTA VI, but in an unusual move it was limited to just Xbox Series S / X and Xbox One consoles, instead of phones, PCs, TVs, and the web.\nSamsung smart TV owners will be able to take advantage of Microsoft’s new pay-as-you-go option for Xbox Cloud Gaming, which starts at $3.99 for 10 hours of access. You’ll even be able to purchase the game and stream it through ad-supported Xbox Cloud Gaming, with sessions limited to just 30 minutes of playtime — enough to decide whether you want to opt to pay for hours of access.",
+    "autor_fonte": "Tom Warren",
+    "site_fonte": "The Verge",
+    "imagem_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "imagem_arquivo": "imagens/computadores_pessoais-xbox-brings-gta-vi-to-samsungs-smart-tvs.jpg",
+    "imagem_credito": "The Verge",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "inteligencia_artificial",
+    "candidato": {
+      "id": "69a84a5dcf5c",
+      "titulo": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos",
+      "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
+      "resumo": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos O Google lançou nesta terça-feira (8) o Nano Banana 3 , seu novo modelo de inteligência artificial (IA) para geração e edição de imagens. A tecnologia permite selecionar, mover, redimensionar e modificar elementos específicos de uma imagem sem alterar o restante da composição. O lançamento é acompanhado de uma reformulação da interface de criação de imagens do Gemini, que passa a contar com uma galeria de inspiração, estilos personalizados e a possibilidade de gerar até dez imagens simultaneamente. O Nano Banana 3 começa a ser disponibilizado globalmente nesta terça-feira para todos os usuários do Gemini maiores de 18 anos, incluindo aqueles que utilizam a versão gratuita do chatbot. Os limites de utilização variam de acordo com o plano de assinatura. O que há de novo no Nano Banana 3? O novo modelo de IA do Google possui uma maior compreensão espacial dos elementos presentes em uma imagem. A tecnologia consegue identificar os contornos de objetos, pessoas e textos, permitindo que o usuário selecione exatamente aquilo que deseja modificar. É possível, por exemplo, alterar a cor de uma camiseta sem modifi",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-08T17:00:05+00:00",
+      "coletado_em": "2026-12-08T21:23:15.597386+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/0wA8EQU2WPUD32Uk3N_PMWbgsiU=/1200x675/smart/filters:format(webp):quality(85)/036f0383-4583-4de9-a1bc-552c4f927f5a.png",
+      "score": 5.652,
+      "cobertura": []
+    },
+    "texto_fonte": "Google lança Nano Banana 3 com edição de imagens mais precisa e novos recursos\nPor Marcelo Fischer |\nO Google lançou nesta terça-feira (8) o Nano Banana 3, seu novo modelo de inteligência artificial (IA) para geração e edição de imagens. A tecnologia permite selecionar, mover, redimensionar e modificar elementos específicos de uma imagem sem alterar o restante da composição.\nO lançamento é acompanhado de uma reformulação da interface de criação de imagens do Gemini, que passa a contar com uma galeria de inspiração, estilos personalizados e a possibilidade de gerar até dez imagens simultaneamente.\nO Nano Banana 3 começa a ser disponibilizado globalmente nesta terça-feira para todos os usuários do Gemini maiores de 18 anos, incluindo aqueles que utilizam a versão gratuita do chatbot. Os limites de utilização variam de acordo com o plano de assinatura.\nO que há de novo no Nano Banana 3?\nO novo modelo de IA do Google possui uma maior compreensão espacial dos elementos presentes em uma imagem. A tecnologia consegue identificar os contornos de objetos, pessoas e textos, permitindo que o usuário selecione exatamente aquilo que deseja modificar.\nÉ possível, por exemplo, alterar a cor de uma camiseta sem modificar o rosto da pessoa que a veste ou mudar a posição de um produto em uma fotografia.\nEntre os novos recursos do Nano Banana 3 estão:\n- Edição por objeto: selecione elementos específicos de uma imagem para modificá-los ou removê-los;\n- Separação em camadas: divida uma imagem em diferentes componentes, como fundo, objetos e textos, para editá-los individualmente;\n- Fundo transparente: crie figurinhas, logotipos e ícones ou remova o fundo de imagens existentes;\n- Controle de cores: utilize códigos hexadecimais para determinar a cor exata de um elemento;\n- Controle de fontes: informe o nome de uma fonte para alterar a tipografia de um texto.\nO modelo também permite gerar arquivos no formato SVG com textos editáveis pelo Google Flow e pela API do Gemini. Dessa forma, é possível modificar palavras, fontes e posições dos textos diretamente no arquivo, sem solicitar uma nova geração à IA.\nA disponibilidade de cada funcionalidade varia de acordo com a plataforma utilizada.\nGemini ganha nova interface para criar imagens\nO Google também reformulou a experiência de geração e edição de imagens no Gemini. O chatbot passa a oferecer uma galeria com modelos e estilos que podem servir como ponto de partida para novas criações.\nOutra novidade é a possibilidade de gerar até quatro imagens simultaneamente com um único comando. Assinantes dos planos Google AI Pro e Ultra podem gerar até dez, o que permite comparar diferentes estilos, enquadramentos e composições antes de escolher uma imagem.\nO Gemini também permite criar e salvar estilos personalizados a partir de imagens de referência, cores e fontes. Para aplicá-los a uma nova criação, basta mencionar o nome do estilo no prompt com o símbolo “@”.\nQuem administra uma página no Instagram, por exemplo, pode salvar a identidade visual do perfil e utilizar uma menção como “@minhamarca” sempre que precisar criar uma publicação. Também é possível compartilhar os estilos personalizados com outros usuários.\nO que o Nano Banana 3 faz melhor?\nAlém dos novos recursos, o Google afirma ter aprimorado funcionalidades já presentes nas gerações anteriores do Nano Banana, como:\n- Consistência de personagens: maior fidelidade à aparência de pessoas, personagens e produtos em diferentes imagens;\n- Edições sucessivas: maior preservação da composição original após várias solicitações de ajustes;\n- Geração de textos: palavras mais legíveis e maior precisão na tradução de textos dentro de imagens;\n- Qualidade visual: melhorias na iluminação, nas texturas e na reprodução de detalhes;\n- Conhecimento do mundo real: maior precisão na representação de objetos e lugares com auxílio da busca na internet.\nA tecnologia gera imagens nativamente nas resoluções 1K e 2K, com a possibilidade de ampliá-las até 8K em plataformas compatíveis, como o Google Flow.\nTodas as imagens criadas ou editadas pelo Nano Banana 3 possuem a marca d'água digital imperceptível SynthID e as credenciais de conteúdo C2PA, tecnologias que auxiliam na identificação da origem dos arquivos.\nOnde usar o Nano Banana 3?\nO novo modelo de geração de imagens do Google está sendo disponibilizado nas seguintes plataformas:\n- Gemini;\n- Busca do Google;\n- Google Flow;\n- Google Pics;\n- Google Docs, Slides e Drive;\n- Google Antigravity;\n- Gemini Notebook;\n- Google AI Studio .\nO Google também anunciou integrações do modelo com ferramentas de criação de outras empresas, como Adobe e Figma.\nO acesso pelo Google Pics e pelos aplicativos de produtividade do Google Workspace exige uma assinatura elegível. Já no Gemini, é possível utilizar o modelo gratuitamente pela área de criação de imagens do chatbot.",
+    "autor_fonte": "Marcelo Fischer",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/0wA8EQU2WPUD32Uk3N_PMWbgsiU=/1200x675/smart/filters:format(webp):quality(85)/036f0383-4583-4de9-a1bc-552c4f927f5a.png",
+    "imagem_arquivo": "imagens/inteligencia_artificial-google-lanca-nano-banana-3-com-edicao-de.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "energia_materiais",
+    "candidato": {
+      "id": "9b61ce03c4bf",
+      "titulo": "Realistic testing improves outlook for manganese-based batteries",
+      "url": "https://techxplore.com/news/2026-12-realistic-outlook-manganese-based-batteries.html",
+      "resumo": "Battery researchers at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Argonne National Laboratory have overturned a common misconception about the internal reactions powering manganese-based lithium-ion batteries. The finding could redirect efforts to develop these batteries as an affordable alternative that reduces reliance on critical minerals.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-08T18:00:11+00:00",
+      "coletado_em": "2026-12-08T21:23:15.588676+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/realistic-testing-impr.jpg",
+      "score": 4.695,
+      "cobertura": []
+    },
+    "texto_fonte": "Realistic testing improves outlook for manganese-based batteries\nGet Instant Summarized Text (GIST)\nIn manganese-rich lithium-ion batteries, oxygen redox remained stable over hundreds of cycles in full cells, unlike the decline observed in lithium-metal half cells. The results suggest that extending battery life should prioritize suppressing side reactions that consume cyclable lithium.\nThis summary was automatically generated using AI. Full disclaimer\nBattery researchers at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Argonne National Laboratory have overturned a common misconception about the internal reactions powering manganese-based lithium-ion batteries. The finding could redirect efforts to develop these batteries as an affordable alternative that reduces reliance on critical minerals.\nManganese-rich batteries have long been considered a promising option for batteries that can help power the electric grid, vehicles and large energy users like artificial intelligence data centers. They are an attractive alternative because they cost less, pack a lot of energy and don't need cobalt, a critical mineral. However, previous studies suggested battery life would be shortened by gradual shifts in the chemical reactions that happen as the battery is repeatedly used and recharged.\nResearchers from ORNL, Argonne, the University of Chicago and Cornell University report in the journal Energy & Environmental Science that they did not observe those problematic changes in battery chemistry when testing the materials in realistic full cells rather than the \"half cells\" used in previous studies.\nThe limits of half-cell tests\nFor simplicity in a lab setting, half cells often use a lithium-containing material as the positive side of the battery, called the cathode, and lithium metal for the negative side, called the anode. But a normal, technologically relevant battery—a full cell—uses a different material, usually graphite, for the anode.\nThis difference turned out to be important: The apparent shift from one reaction to another disappeared when a practical battery configuration was used.\nAs a battery charges and discharges, lithium ions—atoms with an electrical charge—travel between battery electrodes, triggering chemical reactions. In this case, researchers focused on an oxygen reaction that moves electrons to an external circuit, producing electrical current. Charging reverses the process.\nORNL researcher and lead author C.Y. Kwok said previous studies with half-cell batteries showed that the oxygen reaction weakened over time. \"It appeared that the manganese, which is normally a bystander in this reaction, essentially stepped up to help when the oxygen got tired,\" he said. This was understood to cause degraded battery performance, reducing the energy available and shortening battery life.\nThe oxygen reaction holds up in full cells\nArgonne researchers built and tested several full-cell designs, including either graphite or fast-cycling lithium titanium oxide anodes and, in some cases, coated cathodes. The batteries were cycled hundreds of times.\nORNL researchers then studied them with advanced instruments including powerful synchrotrons: the Advanced Photon Source (a DOE Office of Science user facility at Argonne) and the Center for High-Energy X-ray Sciences (CHEXS) at Cornell. Synchrotrons generate high-energy X-ray beams, which can reveal changes inside materials at extremely small scales.\nWhen ORNL researchers analyzed the data, they found that none of these tests revealed emerging problems with the oxygen reaction.\nPreserving lithium becomes the priority\nInstead, this study points to a different target for developing an affordable, cobalt-free storage system: reducing side reactions in the battery that consume lithium over time. These side reactions, a challenge in all lithium-ion battery types, reduce the lithium available to store and release energy.\n\"People have spent 25 years studying how to make this system work. But research to extend the life of lithium-manganese batteries has been focused on the wrong challenge. Stabilizing lithium should be the priority to enable these cobalt-free batteries to compete with established systems such as those that use lithium-iron phosphate cathodes,\" said Mali Balasubramanian, researcher and leader of ORNL's Emerging and Solid-State Batteries Group.\n\"These manganese-rich systems can deliver approximately 30% more energy than current earth-abundant options,\" said Jason Croy, a co-author and Argonne materials scientist. \"If active lithium ions can be preserved in the cell, the techno-economic benefits could be substantial.\"\nPublication details\nChun Yuen Kwok et al., The effect of negative electrodes and cyclable lithium on the bulk redox mechanisms of lithium- and manganese-rich positive electrodes, Energy & Environmental Science (2026). DOI: 10.1039/d6ee04706h",
+    "autor_fonte": "S Heather Duncan",
+    "site_fonte": "Tech Xplore",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/realistic-testing-impr.jpg",
+    "imagem_arquivo": "imagens/energia_materiais-realistic-testing-improves-outlook-for-m.jpg",
+    "imagem_credito": "Tech Xplore",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://techxplore.com/news/2026-12-realistic-outlook-manganese-based-batteries.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "ciberseguranca",
+    "candidato": {
+      "id": "2b7dac4a4a65",
+      "titulo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido",
+      "url": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
+      "resumo": "Corsair interrompe venda de water coolers por risco de vazamento de líquido A Corsair anunciou a suspensão imediata de remessas de sua linha de water coolers AIO Nautilus II após confirmar relatos de vazamento do fluido de refrigeração em algumas unidades . Em comunicado oficial publicado no Reddit, a fabricante informou que o problema foi identificado em aproximadamente 1 a cada 2.000 unidades vendidas , mas decidiu interromper a distribuição preventivamente enquanto investiga a causa e aplica correções na linha de produção. Segundo a empresa, a falha está relacionada a uma vedação específica no conjunto do bloco da bomba, o que pode permitir o gotejamento lento do líquido ao longo do tempo, representando risco direto para placas-mãe, placas de vídeo e outros componentes internos instalados no gabinete. A Corsair ressaltou que o defeito não afeta a primeira geração da linha Nautilus nem outros modelos de refrigeração líquida do seu catálogo atual, como a popular série H100. Troca gratuita e cobertura para danos em outros componentes Para os consumidores que já adquiriram o Nautilus II (em qualquer tamanho de radiador, seja de 240 mm ou 360 mm), a Corsair iniciou um programa global",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-07T20:04:00+00:00",
+      "coletado_em": "2026-12-08T21:23:15.597386+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/xAKCH_MHyHl2v-Iy9rc2nP5lhBA=/1200x675/smart/filters:format(webp):quality(85)/147799d9-0d6d-494b-bbcf-cc32cf7a0a0c.jpg",
+      "score": 3.063,
+      "cobertura": []
+    },
+    "texto_fonte": "Corsair interrompe venda de water coolers por risco de vazamento de líquido\nPor Raphael Giannotti |\nA Corsair anunciou a suspensão imediata de remessas de sua linha de water coolers AIO Nautilus II após confirmar relatos de vazamento do fluido de refrigeração em algumas unidades. Em comunicado oficial publicado no Reddit, a fabricante informou que o problema foi identificado em aproximadamente 1 a cada 2.000 unidades vendidas, mas decidiu interromper a distribuição preventivamente enquanto investiga a causa e aplica correções na linha de produção.\nSegundo a empresa, a falha está relacionada a uma vedação específica no conjunto do bloco da bomba, o que pode permitir o gotejamento lento do líquido ao longo do tempo, representando risco direto para placas-mãe, placas de vídeo e outros componentes internos instalados no gabinete. A Corsair ressaltou que o defeito não afeta a primeira geração da linha Nautilus nem outros modelos de refrigeração líquida do seu catálogo atual, como a popular série H100.\nTroca gratuita e cobertura para danos em outros componentes\nPara os consumidores que já adquiriram o Nautilus II (em qualquer tamanho de radiador, seja de 240 mm ou 360 mm), a Corsair iniciou um programa global de substituição gratuita e antecipada, sem exigir que o cliente aguarde a ocorrência de falha. Os usuários podem solicitar uma unidade revisada diretamente pelo portal de suporte da Corsair mediante apresentação da nota fiscal e do número de série do produto, contando inclusive com envio expresso antes mesmo da devolução do cooler antigo.\nA companhia também reforçou que, caso o vazamento tenha causado danos a outras peças do computador, como GPU, placa-mãe ou fonte, sua política de garantia cobrirá o reembolso ou a substituição dos componentes afetados após análise técnica. A recomendação imediata para quem possui o modelo instalado é inspecionar visualmente a região ao redor da bomba e das mangueiras em busca de umidade ou resíduos e acionar o suporte oficial para agendar a troca preventiva.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/xAKCH_MHyHl2v-Iy9rc2nP5lhBA=/1200x675/smart/filters:format(webp):quality(85)/147799d9-0d6d-494b-bbcf-cc32cf7a0a0c.jpg",
+    "imagem_arquivo": "imagens/ciberseguranca-corsair-interrompe-venda-de-water-cooler.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/corsair-interrompe-venda-de-water-coolers-por-risco-de-vazamento-de-liquido/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  }
+]
