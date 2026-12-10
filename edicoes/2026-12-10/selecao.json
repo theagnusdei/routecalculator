@@ -1,0 +1,736 @@
+{
+  "medicina": [
+    {
+      "id": "c0f0849315a8",
+      "titulo": "Imaging study reveals insights into the biology of newly diagnosed metastatic ER+ breast cancer",
+      "url": "https://medicalxpress.com/news/2026-12-imaging-reveals-insights-biology-newly.html",
+      "resumo": "Surprising results have emerged from a breast cancer clinical trial exploring a specialized imaging method (FES-PET/CT) that can map estrogen receptor (ER) expression in cancer throughout the body. Researchers studying patients with newly diagnosed ER+ metastatic breast cancer expected to find a range of ER expression across tumors, including ones with little or no ER expression.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-10T00:00:01+00:00",
+      "coletado_em": "2026-12-10T00:05:54.430361+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2022/pet-scan.jpg",
+      "score": 6.539,
+      "cobertura": []
+    },
+    {
+      "id": "9431c40a5219",
+      "titulo": "Most consent forms give patients false hope in cancer drug trials, investigation finds",
+      "url": "https://medicalxpress.com/news/2026-12-consent-patients-false-cancer-drug.html",
+      "resumo": "Most new and experimental cancer drugs extend life by just weeks or months, but an investigation of clinical trial consent forms by The BMJ finds that these sobering facts are rarely disclosed to patients.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-09T23:30:04+00:00",
+      "coletado_em": "2026-12-10T00:05:54.430361+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/sign-form.jpg",
+      "score": 6.482,
+      "cobertura": []
+    },
+    {
+      "id": "01d7b42df7ba",
+      "titulo": "Sugar molecule improves quality of 'living drugs' in models of infections and cancers",
+      "url": "https://medicalxpress.com/news/2026-12-sugar-molecule-quality-drugs-infections.html",
+      "resumo": "To fight infections and cancers, the immune system relies on specialized cells called T cells. A promising treatment approach, known as adoptive cell therapy, involves growing large numbers of T cells in the laboratory and then infusing them into patients as \"living drugs\" to fight disease. But T cells can become exhausted over time, losing their ability to combat infections and tumors.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-09T23:00:01+00:00",
+      "coletado_em": "2026-12-10T00:05:54.430361+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/sugar-molecule-improve.jpg",
+      "score": 6.427,
+      "cobertura": []
+    },
+    {
+      "id": "770614d147b6",
+      "titulo": "'Rewired' immunity may raise heart disease risk even after treatment of hypertension",
+      "url": "https://medicalxpress.com/news/2026-12-rewired-immunity-heart-disease-treatment.html",
+      "resumo": "Researchers at Vanderbilt Health and Indiana University may have solved a long-standing medical mystery—why patients with hypertension are at an elevated risk of heart disease, even after medication has lowered their blood pressure to normal.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-09T20:20:27+00:00",
+      "coletado_em": "2026-12-10T00:05:54.430361+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/rewired-immunity-raise.jpg",
+      "score": 6.16,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "52ead317dbe1",
+      "titulo": "How proteins know where to land on DNA, from viruses to human cells",
+      "url": "https://phys.org/news/2026-12-proteins-dna-viruses-human-cells.html",
+      "resumo": "How do cells know which genes to turn on, and how do viruses find and recognize their own genetic material inside a host? Is the key information embedded in the genome? While these questions lie at the heart of biology, scientists still do not fully understand the rules that govern how proteins interact with deoxyribonucleic acid (DNA). Two studies conducted by researchers at City University of Hong Kong (CityUHK) have unveiled new mechanisms that shape these interactions, providing fresh insights into genome regulation, cellular development and virus-host dynamics.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-09T20:20:17+00:00",
+      "coletado_em": "2026-12-10T00:05:54.431480+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/cityuhk-studies-uncove.jpg",
+      "score": 6.16,
+      "cobertura": []
+    },
+    {
+      "id": "e6d3d508f065",
+      "titulo": "How chemistry learns, competes and passes ideas on",
+      "url": "https://phys.org/news/2026-12-chemistry-ideas.html",
+      "resumo": "Even before cells evolved, early chemical systems on Earth had a basic test to pass—keeping a beneficial chemical reaction going from one \"generation\" to the next without losing out to the chaos happening around them or being hijacked by other molecules. That simple challenge forms the foundation of a new framework about life and intelligence from Slava Turyshev, a scientist at NASA's Jet Propulsion Laboratory. Turyshev provided Universe Today with a series of three papers detailing frameworks to think about evolution, intelligence and how we might manage the coming transition from biological to technological evolution. Over the course of a series of articles, we'll take a look at some of the details of the papers and explore some of the opportunities and pitfalls of the current point in human history.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-09T22:40:08+00:00",
+      "coletado_em": "2026-12-10T00:05:54.431480+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-chemistry-learns-c.jpg",
+      "score": 5.891,
+      "cobertura": []
+    },
+    {
+      "id": "f4b2d422c1ed",
+      "titulo": "Doubling the genome can help animals survive extreme environmental stress",
+      "url": "https://phys.org/news/2026-12-genome-animals-survive-extreme-environmental.html",
+      "resumo": "Doubling an animal's entire genome generally comes at a huge cost, but new research has found that, under certain conditions, it may also offer a remarkable survival advantage. The study, published in Nature Communications by researchers from Trinity's School of Genetics and Microbiology, found that microscopic worms with four sets of chromosomes were dramatically more likely to survive severe cold exposure than their counterparts with the usual two sets.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-09T20:50:04+00:00",
+      "coletado_em": "2026-12-10T00:05:54.431480+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-shows-doubling-t-1.jpg",
+      "score": 5.706,
+      "cobertura": []
+    },
+    {
+      "id": "07c1b639e89f",
+      "titulo": "Genes move into position before switching on during brain development",
+      "url": "https://phys.org/news/2026-12-genes-position-brain.html",
+      "resumo": "An international team of researchers led by Jop Kind at the Hubrecht Institute has discovered that genes change position inside the cell nucleus before they become active during brain development. The protein MeCP2 plays an important role in this process. Changes affecting MeCP2 can cause Rett syndrome.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-09T18:20:01+00:00",
+      "coletado_em": "2026-12-10T00:05:54.431480+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/genes-move-into-positi.jpg",
+      "score": 5.484,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "bd143497f8ef",
+      "titulo": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+      "resumo": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-09T23:29:14+00:00",
+      "coletado_em": "2026-12-10T00:05:54.433295+00:00",
+      "imagem_feed": null,
+      "score": 4.831,
+      "cobertura": []
+    },
+    {
+      "id": "e4b8f503667d",
+      "titulo": "Simple cone geometry lets a robot and an eye scanner sync in 28 seconds",
+      "url": "https://techxplore.com/news/2026-12-simple-cone-geometry-robot-eye.html",
+      "resumo": "A robot makes a precise movement. Where will it appear in an image of the eye? Researchers at ICTER showed how to align the robotic arm with an OCT scanner in 28 seconds. A shape reminiscent of a rose thorn helped them do it. Thanks to the simple geometry of a cone, two quick cross-sectional scans were enough to replace a full 3D scan.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-09T19:40:08+00:00",
+      "coletado_em": "2026-12-10T00:05:54.433428+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/one-point-two-addresse.jpg",
+      "score": 4.598,
+      "cobertura": []
+    },
+    {
+      "id": "a8cad9fa18d7",
+      "titulo": "Inside Neuralink’s brain-controlled robot arm",
+      "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+      "resumo": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-09T19:41:35+00:00",
+      "coletado_em": "2026-12-10T00:05:54.433295+00:00",
+      "imagem_feed": null,
+      "score": 4.451,
+      "cobertura": []
+    },
+    {
+      "id": "4412ed8ebfa0",
+      "titulo": "A rolling edible robot could feed disaster survivors",
+      "url": "https://techxplore.com/news/2026-12-edible-robot-disaster-survivors.html",
+      "resumo": "When natural disasters or other emergencies occur and people become trapped, time is of the essence. The longer they go without food and water, the slimmer their chances of survival. While search-and-rescue robots can help deliver emergency supplies, their bulky mechanical and electronic components limit how much they can carry.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-09T16:20:09+00:00",
+      "coletado_em": "2026-12-10T00:05:54.433428+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-cook-up-an.jpg",
+      "score": 4.327,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "82af0a5a1830",
+      "titulo": "AI found a weakness in internet security. Here’s what that could mean",
+      "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+      "resumo": "AI companies found a weakness in encryption. Few details are public, but suspicion is aimed at elliptic curve cryptography.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "software",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-09T18:13:48+00:00",
+      "coletado_em": "2026-12-10T00:05:54.469745+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_EC_ellipticcurve_main.jpg?w=800",
+      "score": 4.925,
+      "cobertura": []
+    },
+    {
+      "id": "a128a6e40500",
+      "titulo": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "resumo": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-08T19:44:47+00:00",
+      "coletado_em": "2026-12-10T00:05:54.433917+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+      "score": 4.739,
+      "cobertura": [
+        "https://www.techspot.com/news/114885-ai-systems-communicating-secret-language-humans-cant-understand.html"
+      ]
+    },
+    {
+      "id": "0cebbe79c69a",
+      "titulo": "[$] More debate around the hierarchical bandwidth server",
+      "url": "https://lwn.net/Articles/1110599/",
+      "resumo": "The Linux kernel has supported realtime process scheduling since 1995, but it has not been easy to configure realtime processes correctly. The existing settings, while functional, make it possible to destabilize a system and add undue complexity to the scheduler code. The hierarchical constant bandwidth server is designed to address that problem. The patch series was posted by Yuri Andriaccio, although it contains work from Luca Abeni as well, and is now in its seventh revision . It has prompted a lengthy discussion about what the user-visible interface for the bandwidth server should look like. There is a tradeoff to make between precise control and intuitive clarity; the scheduling developers seem to have decided on the former.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-09T14:53:50+00:00",
+      "coletado_em": "2026-12-10T00:05:54.434174+00:00",
+      "imagem_feed": null,
+      "score": 4.725,
+      "cobertura": []
+    },
+    {
+      "id": "d300d5977763",
+      "titulo": "Security updates for Wednesday",
+      "url": "https://lwn.net/Articles/1112672/",
+      "resumo": "Security updates have been issued by Debian (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), Fedora (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, jfrog-cli, kdelibs, kdelibs3, libcupsfilters, libppd, libreoffice, libtevent, lprint, netatalk, nodejs22, nodejs26, open-vm-tools, pappl, pappl-retrofit, paps, perl-JSON-PP, perl-Net-CUPS, plasma-print-manager, printer-driver-brlaser, prosody, ptouch-driver, python-aiohttp, python-cups, python-pycryptodomex, python-pysequoia, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-sequoia-keystore-server, rust-sequoia-policy-config, rust-sequoia-sop, rust-sequoia-sqv, samba, scribus, splix, sstp-client, sudo-rs, system-config-printer, unrealircd, wine, x2goclient, and xpdf), Oracle (bind, gcc, glib2, haproxy, iscsi-initiator-utils, json-glib, kernel, mstflint, openssl, osbuild-composer, qt5-qtbase, spice, tigervnc, valkey, and zstd), Slackware (cups",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-09T14:31:53+00:00",
+      "coletado_em": "2026-12-10T00:05:54.434174+00:00",
+      "imagem_feed": null,
+      "score": 4.701,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "752ddfc3e2e9",
+      "titulo": "Nvidia entrega relatório atrasado e fixa salário de Jensen Huang em R$ 5,50",
+      "url": "https://olhardigital.com.br/2026/12/09/pro/nvidia-entrega-relatorio-atrasado-e-fixa-salario-de-jensen-huang-em-r-5-50/",
+      "resumo": "Companhia mencionou apurações conduzidas pela própria agência, pelo Departamento de Justiça e pelo Departamento de Comércio, além de autoridades estaduais O post Nvidia entrega relatório atrasado e fixa salário de Jensen Huang em R$ 5,50 apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "hardware"
+      ],
+      "publicado": "2026-12-09T22:51:21+00:00",
+      "coletado_em": "2026-12-10T00:05:54.447306+00:00",
+      "imagem_feed": null,
+      "score": 5.311,
+      "cobertura": [
+        "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+      ]
+    },
+    {
+      "id": "d28abbc5cfe6",
+      "titulo": "Intel revela falha no Hyper-Threading de CPUs Core de 12ª a 14ª geração; entenda",
+      "url": "https://canaltech.com.br/hardware/intel-revela-falha-no-hyper-threading-de-cpus-core-de-12-a-14-geracao-entenda/",
+      "resumo": "Intel revela falha no Hyper-Threading de CPUs Core de 12ª a 14ª geração; entenda As gerações mais recentes de processadores da Intel não contam com a tecnologia Hyper-Threading , mas as últimas que oferecem o recurso não estão funcionando direito. A própria empresa reconheceu que as suas CPUs de 12ª, 13ª e 14ª gerações estão com um problema ao executar o HT e ainda não existe uma correção . Segundo a Intel, o problema afeta processadores Alder Lake e Raptor Lake da plataforma LGA-1700 , ou seja, as gerações anteriores aos Core Ultra 200 e o LGA-1851 para desktop. Além disso, o bug só acontece sob circunstâncias específicas que nem sequer foram detalhadas. O problema que ainda não tem solução O Hyper-Threading (de forma muito simplificada) nada mais é que dois núcleos lógicos dentro de um núcleo físico da CPU. O problema acontece porque um desses núcleos virtuais pode atrasar o outro, prejudicando o desempenho geral. Porém o maior problema mesmo é o fato de a Intel reconhecer a questão desde 2024, já que ele acontecia com as CPUs Xeon de data center . Os documentos sobre os processadores Intel Core foram atualizados somente em novembro e nenhuma menção sobre uma resolução foi feita ",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-09T21:06:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.452221+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/H-zGj_XP0YOCV1Eu1CWtK29xtl8=/1200x675/smart/filters:format(webp):quality(85)/33f62657-530b-4826-b00c-107125ebccf1.jpg",
+      "score": 5.282,
+      "cobertura": []
+    },
+    {
+      "id": "e04087f0b764",
+      "titulo": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+      "url": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+      "resumo": "Intelligence analysts are also trying to figure out if Megaspeed was established for the sole purpose of smuggling AI chips into China.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-09T12:00:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.434540+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/QeUducZRUTFYEwAF4fhX8m-1920-80.jpg",
+      "score": 5.194,
+      "cobertura": []
+    },
+    {
+      "id": "849791d6358d",
+      "titulo": "Educar na era da inteligência artificial: estamos formando pessoas para pensar ou apenas para obter respostas?",
+      "url": "https://jornal.usp.br/artigos/educar-na-era-da-inteligencia-artificial-estamos-formando-pessoas-para-pensar-ou-apenas-para-obter-respostas/",
+      "resumo": "Por Eduardo Ferro dos Santos, professor da Escola de Engenharia de Lorena da USP",
+      "fonte": "Jornal da USP",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-09T22:14:11+00:00",
+      "coletado_em": "2026-12-10T00:05:54.445599+00:00",
+      "imagem_feed": "https://jornal.usp.br/wp-content/uploads/2026/12/20261219_prof2-1024x538.jpg",
+      "score": 5.146,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "472a7ef3b214",
+      "titulo": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "resumo": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]",
+      "fonte": "NASA",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-09T19:46:11+00:00",
+      "coletado_em": "2026-12-10T00:05:54.434948+00:00",
+      "imagem_feed": null,
+      "score": 6.058,
+      "cobertura": [
+        "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+      ]
+    },
+    {
+      "id": "4598cf75ddd3",
+      "titulo": "Chandra confirms record-breaking black hole pair",
+      "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
+      "resumo": "Astronomers found direct evidence for the closest confirmed pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory, according to newly published research. These cosmic giants appear to be only 570 light-years apart, the smallest separation of any confirmed black hole pair at that distance, which corresponds to a time when the universe was about 2 billion years old. The system containing these close black holes is called MG B2016+112.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-09T23:00:11+00:00",
+      "coletado_em": "2026-12-10T00:05:54.435195+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-mg-b20.jpg",
+      "score": 5.927,
+      "cobertura": [
+        "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+      ]
+    },
+    {
+      "id": "3e24ec02f306",
+      "titulo": "Radio telescopes catch plasma clumps colliding in a black hole jet",
+      "url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html",
+      "resumo": "An international research team from Japan, South Korea, China, Russia, and Italy has observed a faster clump of plasma catching up with a slower one in the jet of the active galaxy 3C 111, accompanied by an increase in radio brightness. Collisions of this kind have long been predicted theoretically, but observing them near black holes has been difficult because of limits on image resolution and observing frequency. The findings, reported in The Astrophysical Journal, provide observational evidence for such collisions and an important clue to how active galaxies produce powerful electromagnetic radiation.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-09T21:40:01+00:00",
+      "coletado_em": "2026-12-10T00:05:54.435195+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-cosmic-collision-in.jpg",
+      "score": 5.788,
+      "cobertura": []
+    },
+    {
+      "id": "a50e9dcaf1eb",
+      "titulo": "SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video)",
+      "url": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video",
+      "resumo": "\"If this is what I fear it is, nothing will survive\"",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-09T20:07:34+00:00",
+      "coletado_em": "2026-12-10T00:05:54.435866+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/ja5yWqpkgELn8xphXVestc-1920-80.png",
+      "score": 5.49,
+      "cobertura": [
+        "https://canaltech.com.br/entretenimento/godzilla-x-kong-supernova-ganha-1-trailer-e-provoca-estreia-de-spacegodzilla/"
+      ]
+    }
+  ],
+  "quantica": [
+    {
+      "id": "44aed5a88bdf",
+      "titulo": "Google will spin up quantum computer at MIT in 2028",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "resumo": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-09T20:36:12+00:00",
+      "coletado_em": "2026-12-10T00:05:54.470107+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png",
+      "score": 7.484,
+      "cobertura": [
+        "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+        "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+      ]
+    },
+    {
+      "id": "aa34c30b27d2",
+      "titulo": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "resumo": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-12-09T11:30:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.436758+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
+      "score": 7.266,
+      "cobertura": [
+        "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+        "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+      ]
+    },
+    {
+      "id": "40db3669e226",
+      "titulo": "Google Quantum Computer to be Installed at MIT’s New Quantum Systems Laboratory",
+      "url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+      "resumo": "Insider Brief Google Quantum AI plans to install its first on-premises quantum computer at MIT, where it is expected to be available when the university’s Quantum Systems Laboratory opens in 2028. The shared facility will give MIT researchers, students and eligible outside collaborators access to specialized quantum hardware. Google and MIT researchers will work together […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-09T11:50:06+00:00",
+      "coletado_em": "2026-12-10T00:05:54.436181+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-6.48.39-AM.png",
+      "score": 6.685,
+      "cobertura": [
+        "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+        "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+      ]
+    },
+    {
+      "id": "fff78b3596a3",
+      "titulo": "A new protocol “purifies” qubits to preserve their fragile states",
+      "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+      "resumo": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-09T17:00:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.436758+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT_Quantum-Purity-01-press.jpg?itok=uMAWTSr8",
+      "score": 6.627,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "c676196d541e",
+      "titulo": "Windows 11 fica mais \"inteligente\" e decide sozinho entre hibernar e suspensão; veja motivo",
+      "url": "https://canaltech.com.br/software/windows-11-fica-mais-inteligente-e-decide-sozinho-entre-hibernar-e-suspensao-veja-motivo/",
+      "resumo": "Windows 11 fica mais \"inteligente\" e decide sozinho entre hibernar e suspensão; veja motivo A Microsoft aprimorou o sistema de gerenciamento de energia do Windows 11 para reduzir o tempo de espera dos usuários ao abrir a tampa do notebook e evitar o consumo excessivo de bateria enquanto o computador está em suspensão. O sistema operacional passou a adotar novos critérios para determinar automaticamente quando o dispositivo deve entrar em hibernação, com base na quantidade de bateria disponível. A mudança é fruto de uma análise da Microsoft que revelou que 45,4% das sessões de suspensão iniciadas com mais de 90% de bateria terminaram em hibernação, o que aumentava desnecessariamente o tempo de retomada das atividades. A empresa também identificou casos em que notebooks ficavam completamente descarregados durante o período de suspensão. Qual é a diferença entre suspensão e hibernação? Os dois modos permitem interromper as atividades no computador sem precisar fechar os programas em execução. A principal diferença está no consumo de energia e na velocidade de retomada do sistema: Suspensão: mantém os dados na memória RAM, o que permite retomar as atividades quase instantaneamente, mas",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-09T19:04:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.452221+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/kT6tS1LXHQOREJpMB-LI4tWkzFc=/1200x675/smart/filters:format(webp):quality(85)/041408fe-e93a-4397-9c33-1caa36ce52d4.png",
+      "score": 5.596,
+      "cobertura": []
+    },
+    {
+      "id": "22f56f9b9179",
+      "titulo": "Dell 14S DS14260 vs DS14270: Which fits your everyday needs?",
+      "url": "https://www.pcworld.com/article/3306351/dell-14s-ds14260-vs-ds14270-which-fits-your-everyday-needs.html",
+      "resumo": "Dell 14S laptops from $649.99 ($549.99 for students) Options for everyday work and heavier multitasking SHOP DELL 14S The Dell 14S DS14260 and DS14270 are two distinct models of 14S laptops with their own hardware configurations, target performance, and price tags. For buyers prioritizing fast connectivity and Copilot+ certification, the 14S DS14260 is the right choice. If you’re on a tighter budget, the DS14270 is a great everyday laptop. Starting at $1,149.99, the Dell 14S DS14260 delivers Thunderbolt 4 connectivity and Copilot+ support, an OLED display option. The Dell 14S DS14270 starts at just $649.99 ($549.99 for students), with a lightweight build aimed at lighter everyday workloads. Quick Summary The Dell 14S DS14260 and DS14270 are different versions of the 14S with distinct hardware configurations and price tags. The 14S DS14260 is Copilot+ certified and comes with two high-speed Thunderbolt 4 ports and an optional OLED display, starting at $1,149.99. The Dell 14S DS14270 is available from just $649.99 ($549.99 for students) and is well suited to everyday tasks like web browsing, essay writing, and streaming. What is different between the two Dell 14S models? Dell The Del",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-09T18:07:15+00:00",
+      "coletado_em": "2026-12-10T00:05:54.437242+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3306351-0-64311500-1796397183-ds14260-1280x1280-1.jpeg?quality=50&strip=all",
+      "score": 5.116,
+      "cobertura": []
+    },
+    {
+      "id": "b2dd52ef679c",
+      "titulo": "What Matters in a Thin and Light Dell Laptop Under $1,000?",
+      "url": "https://www.pcworld.com/article/3305940/what-matters-in-a-thin-and-light-dell-laptop-under-1000.html",
+      "resumo": "Dell XPS 13 from $749 Just 2.2 pounds and half an inch thin SHOP XPS 13 For thin and light Dell laptops under $1,000, it’s performance, efficiency, and a sturdy design that matter most. The Dell XPS 13 DX13260 is built with premium CNC machined aluminium for a strong, lightweight chassis, weighing just 2.2 pounds and measuring 0.5-inches thin. Starting at just $749, the Dell XPS 13 is equipped with one of the latest Intel Core series 3 processors and up 16GB of low-power memory for efficient everyday performance, and up to 17 hours of streaming battery life [1] . Quick Summary The Dell XPS 13 is the thinnest and lightest XPS laptop yet, weighing just 2.2 pounds and measuring 0.5-inches thin. Equipped with an Intel Core 5 320 6-core processor, the XPS 13 delivers efficient everyday performance and up to 17 hours of battery life when streaming [1] . Premium CNC machined aluminium delivers a quality feel and a sturdy chassis that’s tested for up to 1,200 drop tests. What Should You Look for in a Thin and Light Laptop? For thin and light Windows 11 laptops, it’s important to find one like the XPS 13 that also delivers everyday performance and long battery life. With its six-core, Intel",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-09T18:06:35+00:00",
+      "coletado_em": "2026-12-10T00:05:54.437242+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3305940-0-01917300-1796389732-Dell-XPS-13-lifestyle-1.png",
+      "score": 5.115,
+      "cobertura": []
+    },
+    {
+      "id": "8884b3072c33",
+      "titulo": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+      "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+      "resumo": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-09T22:30:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.434540+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/fSrZPxQkU9RejoGbyzzFAd-1920-80.jpg",
+      "score": 5.024,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "aa34c30b27d2",
+      "titulo": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "resumo": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial",
+        "quantica"
+      ],
+      "publicado": "2026-12-09T11:30:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.436758+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
+      "score": 6.266,
+      "cobertura": [
+        "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+        "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+      ]
+    },
+    {
+      "id": "ede7fc8631d5",
+      "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "resumo": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "fonte": "Google Blog",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-09T22:30:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.443564+00:00",
+      "imagem_feed": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+      "score": 6.174,
+      "cobertura": []
+    },
+    {
+      "id": "2466cfc30e40",
+      "titulo": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "resumo": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "fonte": "MIT News",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-09T16:25:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.442892+00:00",
+      "imagem_feed": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
+      "score": 5.583,
+      "cobertura": []
+    },
+    {
+      "id": "8592aafb4558",
+      "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+      "url": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+      "resumo": "Assistentes de IA personalizáveis podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas no Google Workspace. Google entra na onda de agentes fofinhos e lança Gemini Minis",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-09T19:14:05+00:00",
+      "coletado_em": "2026-12-10T00:05:54.448455+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/12/gemini-mini.jpeg",
+      "score": 5.26,
+      "cobertura": []
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "3cc5f5d53ca1",
+      "titulo": "First look inside discharging lithium-metal batteries reveals a shrinking protective layer",
+      "url": "https://techxplore.com/news/2026-12-discharging-lithium-metal-batteries-reveals.html",
+      "resumo": "The lithium-ion battery that is likely powering the device you're using to read this story has a longer-lived cousin waiting in the wings. Lithium-metal battery technology, still under development, holds double the energy. Such a dramatic increase in energy density could extend the range of electric vehicles, allow drones to remain aloft longer between charges and even enable electric-powered aviation.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-09T21:10:03+00:00",
+      "coletado_em": "2026-12-10T00:05:54.444476+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/ucla-led-study-uncover.jpg",
+      "score": 4.739,
+      "cobertura": []
+    },
+    {
+      "id": "c676196d541e",
+      "titulo": "Windows 11 fica mais \"inteligente\" e decide sozinho entre hibernar e suspensão; veja motivo",
+      "url": "https://canaltech.com.br/software/windows-11-fica-mais-inteligente-e-decide-sozinho-entre-hibernar-e-suspensao-veja-motivo/",
+      "resumo": "Windows 11 fica mais \"inteligente\" e decide sozinho entre hibernar e suspensão; veja motivo A Microsoft aprimorou o sistema de gerenciamento de energia do Windows 11 para reduzir o tempo de espera dos usuários ao abrir a tampa do notebook e evitar o consumo excessivo de bateria enquanto o computador está em suspensão. O sistema operacional passou a adotar novos critérios para determinar automaticamente quando o dispositivo deve entrar em hibernação, com base na quantidade de bateria disponível. A mudança é fruto de uma análise da Microsoft que revelou que 45,4% das sessões de suspensão iniciadas com mais de 90% de bateria terminaram em hibernação, o que aumentava desnecessariamente o tempo de retomada das atividades. A empresa também identificou casos em que notebooks ficavam completamente descarregados durante o período de suspensão. Qual é a diferença entre suspensão e hibernação? Os dois modos permitem interromper as atividades no computador sem precisar fechar os programas em execução. A principal diferença está no consumo de energia e na velocidade de retomada do sistema: Suspensão: mantém os dados na memória RAM, o que permite retomar as atividades quase instantaneamente, mas",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-09T19:04:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.452221+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/kT6tS1LXHQOREJpMB-LI4tWkzFc=/1200x675/smart/filters:format(webp):quality(85)/041408fe-e93a-4397-9c33-1caa36ce52d4.png",
+      "score": 4.096,
+      "cobertura": []
+    },
+    {
+      "id": "042ad2074c67",
+      "titulo": "Por que lançar o “rei da bateria” no Brasil? Gigante chinesa explica",
+      "url": "https://tecnoblog.net/noticias/por-que-fazer-um-celular-de-10-000-mah-gigante-chinesa-explica/",
+      "resumo": "Em entrevista exclusiva, executivo da Jovi comenta a chegada Por que lançar o “rei da bateria” no Brasil? Gigante chinesa explica",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-09T14:40:22+00:00",
+      "coletado_em": "2026-12-10T00:05:54.448455+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/12/ray-yang-jovi-edited.jpeg",
+      "score": 3.91,
+      "cobertura": []
+    },
+    {
+      "id": "62b4d599e363",
+      "titulo": "Rival da BYD prepara SUV com extensor de autonomia para o Brasil",
+      "url": "https://canaltech.com.br/carros/rival-da-byd-prepara-suv-com-extensor-de-autonomia-para-o-brasil/",
+      "resumo": "Rival da BYD prepara SUV com extensor de autonomia para o Brasil A GAC pode ampliar sua atuação no mercado brasileiro com uma nova configuração de um dos seus SUVs elétricos. A fabricante chinesa registrou o nome Aion V REV no Brasil, movimento que indica a possibilidade de trazer ao país uma versão equipada com extensor de autonomia. A novidade seria especialmente interessante para quem ainda tem receio de depender exclusivamente de pontos de recarga . Em vez de movimentar diretamente as rodas, um motor a combustão funcionaria como gerador de energia , alimentando a bateria que abastece o conjunto elétrico. O registro, por si só, não confirma lançamento nem data de chegada às concessionárias. Ainda assim, a movimentação mostra que a GAC avalia ampliar as possibilidades do Aion V, modelo que já faz parte de sua linha brasileira e disputa espaço com SUVs eletrificados de marcas como BYD. O que o registro do Aion V REV indica? O pedido de registro do nome Aion V REV foi publicado no sistema do Instituto Nacional da Propriedade Industrial (INPI) em novembro de 2026. A sigla REV é associada a veículos elétricos com extensor de autonomia , tecnologia que combina propulsão elétrica com u",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "medicina",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-09T15:53:00+00:00",
+      "coletado_em": "2026-12-10T00:05:54.452221+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/qLWlC7g8oxCLMz3U5EnBjb69p7s=/1200x675/smart/filters:format(webp):quality(85)/267d2b7f-a86e-49aa-b651-40e1e925e6d9.jpg",
+      "score": 3.844,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "a1a2256693ca",
+      "titulo": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "resumo": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "fonte": "Krebs on Security",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-09T00:42:14+00:00",
+      "coletado_em": "2026-12-10T00:05:54.444691+00:00",
+      "imagem_feed": null,
+      "score": 3.568,
+      "cobertura": []
+    },
+    {
+      "id": "ba9f43125a4b",
+      "titulo": "Samsung nem lançou Galaxy S27, mas S28 Ultra já começou a vazar",
+      "url": "https://canaltech.com.br/smartphone/samsung-nem-lancou-galaxy-s27-mas-s28-ultra-ja-comecou-a-vazar/",
+      "resumo": "Samsung nem lançou Galaxy S27, mas S28 Ultra já começou a vazar A Samsung ainda nem apresentou a linha Galaxy S27 , mas os primeiros rumores sobre a geração seguinte já começaram a circular. Um novo vazamento indica que o Galaxy S28 Ultra pode ganhar uma bateria de aproximadamente 5.800 mAh . É um avanço pequeno em relação ao antecessor, que deve chegar ao mercado com 5.700 mAh. A Samsung está testando baterias com essa capacidade para a família Galaxy S28 , segundo os rumores. A empresa também poderia divulgar o componente como uma unidade de 6.000 mAh, embora ainda não exista confirmação sobre qual modelo receberá a novidade. 📱 Veja as melhores promoções de hoje no WhatsApp do CT Ofertas Ainda não está claro se a bateria de 5.800 mAh será destinada ao Galaxy S28 básico ou ao modelo Ultra. Caso a capacidade apareça na versão mais avançada, o aumento será de apenas 100 mAh em comparação com o Galaxy S27 Ultra. A diferença seria relativamente pequena, especialmente considerando que a Samsung manteve baterias de 5.000 mAh em seus celulares Ultra durante vários anos. Por outro lado, existe a possibilidade de a capacidade ser destinada ao Galaxy S28 . Nesse cenário, o salto seria muito",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "inteligencia_artificial",
+        "energia_materiais",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-09T15:06:29+00:00",
+      "coletado_em": "2026-12-10T00:05:54.452221+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/dH946r-EQ2Z_1_RTKyNWXSeS8sg=/1200x675/smart/filters:format(webp):quality(85)/c7a91c8d-82fc-4f4c-8dd9-c254e9941cc8.png",
+      "score": 0.79,
+      "cobertura": []
+    }
+  ]
+}
