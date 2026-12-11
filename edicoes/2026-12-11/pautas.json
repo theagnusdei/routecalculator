@@ -1,0 +1,390 @@
+[
+  {
+    "categoria": "medicina",
+    "candidato": {
+      "id": "404c1c1d3489",
+      "titulo": "Common drugs promote cell death pathway that could be utilized to overcome radiation resistance",
+      "url": "https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html",
+      "resumo": "New findings from researchers at The University of Texas MD Anderson Cancer Center reveal a strategy to overcome resistance to radiation therapy using medications already approved by the Food and Drug Administration (FDA) for other conditions.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-10T23:20:01+00:00",
+      "coletado_em": "2026-12-11T02:38:29.024323+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-understanding-of-c.jpg",
+      "score": 6.202,
+      "cobertura": []
+    },
+    "texto_fonte": "Common drugs promote cell death pathway that could be utilized to overcome radiation resistance\nGet Instant Summarized Text (GIST)\nCatecholamines promote cuproptosis by converting intracellular copper to a form that drives cell death. L-DOPA and beta blockers enhanced radiation responses in preclinical models of radioresistant tumors, with L-DOPA plus propranolol inducing complete regression in one model. Clinical safety and efficacy remain untested.\nThis summary was automatically generated using AI. Full disclaimer\nNew findings from researchers at The University of Texas MD Anderson Cancer Center reveal a strategy to overcome resistance to radiation therapy using medications already approved by the Food and Drug Administration (FDA) for other conditions.\nThe study, published in Cell, reports a previously unrecognized link between catecholamine metabolism and a form of copper-dependent cell death known as cuproptosis.\nCatecholamines, such as dopamine, epinephrine and norepinephrine, are naturally occurring chemicals that regulate important physiological functions, including those of the nervous and cardiovascular systems. The researchers discovered that these chemicals can increase the amount of a specific form of copper within cells that promotes cuproptosis, thereby making cancer cells more susceptible to radiation-induced cell death.\nThe research was led by Boyi Gan, Ph.D., professor of experimental radiation oncology, in collaboration with Yi Lu, Ph.D., professor at The University of Texas at Austin, as part of the Metal Intervention Network and Therapy (MINT) Program.\n\"What is particularly exciting about this discovery is that it connects two seemingly unrelated biological processes—catecholamine metabolism and copper-dependent cell death,\" Gan said. \"Beyond advancing our understanding of how cell death is regulated, this discovery provides a new opportunity to improve cancer treatment using medications that are already available in the clinic.\"\nHow existing drugs promote cuproptosis\nTherapies used in this study included L-DOPA, a medication widely used to treat Parkinson's disease, and beta blockers, which are commonly used to treat cardiovascular conditions such as high blood pressure.\nL-DOPA, dopamine, norepinephrine and epinephrine all share a chemical structure that enables them to convert copper into a form that promotes cuproptosis. Beta blockers work in part through an indirect mechanism, increasing levels of naturally occurring catecholamines and thereby enhancing copper-dependent cell death.\nStronger radiation responses in preclinical models\nThe researchers also found that these compounds preferentially enhanced radiation-induced cell death in radioresistant cancer cells compared with noncancerous cells, suggesting a potential opportunity to improve tumor responses while limiting damage to normal tissues.\nIn preclinical models of radioresistant tumors, combining either L-DOPA or beta blockers with radiation therapy improved treatment responses. The combination of L-DOPA, the beta blocker propranolol and radiation therapy produced the strongest antitumor effects, achieving complete tumor regression in one preclinical model. Importantly, adding these medications to radiation therapy did not substantially increase treatment-related toxicity in the study.\nThe need for early clinical trials\nFurther studies, including early-phase clinical trials, will be needed to evaluate the safety and effectiveness of combining these medications with radiation therapy in patients with cancer. Because L-DOPA and beta blockers are orally administered medications with well-established safety profiles and decades of clinical experience, their repurposing could accelerate the translation of these findings into clinical practice.\n\"This study illustrates how a fundamental discovery in cell biology can lead to new therapeutic opportunities,\" Gan said. \"We hope to translate these findings into clinical strategies that improve treatment outcomes for patients whose tumors are resistant to radiation therapy.\"\nPublication details\nZhihao Xu et al., Catecholamines confer cuproptosis susceptibility for cancer therapy, Cell (2026). DOI: 10.1016/j.cell.2026.11.024\nJournal information: Cell",
+    "autor_fonte": "University",
+    "site_fonte": "Medical Xpress",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/2026/new-understanding-of-c.jpg",
+    "imagem_arquivo": "imagens/medicina-common-drugs-promote-cell-death-pathway.jpg",
+    "imagem_credito": "Medical Xpress",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "biologia",
+    "candidato": {
+      "id": "a0791534dc0a",
+      "titulo": "Fish fins offer clues to how limbs got distinct upper and lower sides",
+      "url": "https://phys.org/news/2026-12-fish-fins-clues-limbs-distinct.html",
+      "resumo": "Whether they use fins to swim, legs to run or wings to fly, animals with backbones share ancient genetic instructions that help build these structures. New research published in PLOS Biology, co-authored by Marcus Davis, dean of the College of Arts and Sciences at Western New England University, helps explain how some of those instructions evolved to give fins—and later limbs—distinct upper and lower sides. Understanding how changes in these instructions shaped evolution also helps researchers investigate how disruptions in the same developmental systems can cause human birth defects.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-10T19:20:10+00:00",
+      "coletado_em": "2026-12-11T02:38:29.025979+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/from-fish-fins-to-huma.jpg",
+      "score": 5.362,
+      "cobertura": []
+    },
+    "texto_fonte": "Fish fins offer clues to how limbs got distinct upper and lower sides\nGet Instant Summarized Text (GIST)\nRemoving DNA switches that activate a zebrafish counterpart of LMX1B caused parts of the upper skeleton of paired fins to develop features normally found on the underside, with no comparable changes in midline fins. Comparisons across fish lineages suggest that part of the system that gives vertebrate limbs distinct upper and lower sides evolved in paired fins before limbs arose.\nThis summary was automatically generated using AI. Full disclaimer\nWhether they use fins to swim, legs to run or wings to fly, animals with backbones share ancient genetic instructions that help build these structures. New research published in PLOS Biology, co-authored by Marcus Davis, dean of the College of Arts and Sciences at Western New England University, helps explain how some of those instructions evolved to give fins—and later limbs—distinct upper and lower sides. Understanding how changes in these instructions shaped evolution also helps researchers investigate how disruptions in the same developmental systems can cause human birth defects.\nThe team compared developing fins in zebrafish, paddlefish, epaulette sharks and elephant fish—species representing branches of the fish family tree that separated hundreds of millions of years ago. These comparisons, combined with genetic experiments in zebrafish, allowed researchers to investigate how a gene called LMX1B and the DNA switches controlling it help establish distinct upper and lower sides in developing fins.\n\"Research like this helps us understand not only how limbs evolved, but also what can happen when the developmental processes that build them go wrong,\" said Davis. \"Because many of the same genetic pathways are shared between fish fins and human limbs, studies in fish can provide important clues about the origins of certain birth defects and identify new questions for future medical research.\"\nWorking with collaborators including joint lead authors Rebecca Dale and Frank Tulenko at Monash University in Australia, the team found evidence that part of the system that distinguishes the two sides of our limbs was already operating in the paired fins of fish before limbs evolved. The results suggest that changes in how existing genes were controlled helped fins acquire distinct upper and lower sides.\nHow paired fins get distinct sides\nThe findings help answer a longstanding evolutionary question: How did the genetic mechanisms that pattern modern limbs originate?\nLong before birth, a developing hand must establish which side will become the palm and which will become the back. The evolutionary roots of that distinction reach back to fish. Fins along a fish's midline, such as the fin on a shark's back, have largely matching left and right sides. Paired fins extend from the sides of the body and can have different upper and lower surfaces. The researchers investigated how the genetic instructions for building those different surfaces arose.\nUsing genetic tools in zebrafish, the team removed DNA switches that help activate the fish equivalent of the LMX1B gene. Parts of the upper fin skeleton then developed features normally found on the underside. The fins along the body's midline showed no comparable skeletal changes, indicating that different controls govern the gene's activity in different types of fins.\nClues to human limb development\nWhile the study helps answer questions about evolution, its significance extends beyond understanding the distant past. Previous studies have linked changes in genetic switches associated with LMX1B to rare human conditions affecting fingernails and kneecaps. By understanding how these developmental pathways function, researchers can gain deeper insight into the biological processes that shape limbs and other anatomical structures.\nFor Davis, the study demonstrates how fundamental biological research can help answer some of science's biggest questions. From the fins of fish to the hands and feet of humans, shared genetic instructions have been refined and adapted over hundreds of millions of years. By uncovering those connections, the research provides new insight into both the origins of vertebrate diversity and the developmental processes that shape the body long before birth.\nPublication details\nRebecca E. Dale et al., Vertebrate paired fins are specified by an ancient dorso-ventral patterning system, PLOS Biology (2026). DOI: 10.1371/journal.pbio.3004062",
+    "autor_fonte": "Western New England University",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/from-fish-fins-to-huma.jpg",
+    "imagem_arquivo": "imagens/biologia-fish-fins-offer-clues-to-how-limbs-got-d.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-fish-fins-clues-limbs-distinct.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "robotica",
+    "candidato": {
+      "id": "c6304d57258f",
+      "titulo": "How Hai Robotics doubled its contracted robots in three months",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "resumo": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-10T23:49:12+00:00",
+      "coletado_em": "2026-12-11T02:38:29.028218+00:00",
+      "imagem_feed": null,
+      "score": 5.099,
+      "cobertura": []
+    },
+    "texto_fonte": "Hai Robotics announced this week that more than 20,000 HaiClimber robots had been contracted for customer projects worldwide as of the end of November 2026. This is double the figure announced at its 10,000-robot milestone in August 2026.\n“Reaching the next 10,000 in just months reflects growing customer confidence in HaiPick Climb,” said Richie Chen, Founder and CEO of Hai Robotics. “Some customers are planning larger systems from the outset. Others are expanding after seeing how the system performs in live operations. Both point to a shift from evaluating a new solution to making it part of a long-term automation strategy.”\nThe company first released HaiPick Climb two years ago. HaiPick Climb is a simplified automated storage and retrieval system (ASRS) that uses tall, mobile robots to navigate narrow aisles and pick bins up to 12 meters (39.4 ft) high. The system can handle up to 4,000 totes per hour.\nThe company won a 2022 RBR50 Innovation Award.\nHai Robotics takes on larger, more complex projects\nOne of the biggest contributors to Hai doubling its contracted projects is an increase in large, complex deployments. Six HaiPick Climb projects now involve more than 1,000 contracted robots. This reflects a new era for the company, one in which it delivers large-scale, complex warehouse automation projects. The projects include demanding workflows, multiple fulfillment channels, and changing operational priorities.\nHai Robotics has announced several new customers since August. In September, it announced it will provide automation technology for a new large-scale e-commerce fulfillment center operated by a leading European fashion retailer. The company claimed the deployment was the world’s largest deployment of rack-climbing warehouse robots, including more than 1,500 HaiPick Climb robots.\nIn October, NAPA Auto Parts announced it will use Hai Robotics’ ASRS in its flow center operations. NAPA is a global distributor of automotive and industrial replacement parts. While the companies didn’t disclose the size of the deployment, NAPA’s distribution centers support nearly 6,000 auto parts stores and over 18,000 auto care centers in the U.S.\nGrowing existing deployments\nHai Robotics has also increased its contracted robots by growing its existing deployments. Sportswear company ANTA initially deployed 125 HaiClimber robots at a warehouse serving both retail stores and e-commerce customers.\nA few months after the first phase went live, ANTA added 166 robots in a second phase, bringing the fleet to 291. The expansion more than doubled ANTA’s fleet in just over six weeks, from the start of on-site implementation to go-live, without disrupting first-phase operations.\nThe site has now been operating for more than a year since the initial go-live. With room for higher throughput built into the original design, ANTA increased handling capacity within the existing system footprint. This allowed the company to align its initial investment with immediate needs and add capacity as demand grew.",
+    "autor_fonte": "The Robot Report Staff",
+    "site_fonte": "The Robot Report",
+    "imagem_url": "https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured.jpg",
+    "imagem_arquivo": "imagens/robotica-how-hai-robotics-doubled-its-contracted.jpg",
+    "imagem_credito": "The Robot Report",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "software",
+    "candidato": {
+      "id": "bd9b3d478c77",
+      "titulo": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "resumo": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-10T21:02:53+00:00",
+      "coletado_em": "2026-12-11T02:38:29.029207+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+      "score": 5.298,
+      "cobertura": []
+    },
+    "texto_fonte": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware.\nMicrosoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtually all versions of Windows as part of the .NET Framework.\nThe vulnerability stems from a series of logic flaws that can be exploited to inject malicious Visual Basic code into ASP.NET-generated source code. The vulnerability, which carries a severity rating of 9.8 out of a possible 10, was discovered by Searchlight Security, which over the past month has used OpenAI’s Daybreak models to review IIS security.\nConsider unpatched systems compromised\nWithin hours of Tuesday’s patch release, NemesIIS was already being targeted by hackers using Artex, an agentic AI offensive framework, to automate multiple attack chains. A second, broader wave started roughly eight hours later after public proof-of-concept code and scanner templates were released. Thousands of vulnerable organizations have now been hit by dozens of attack clusters.\n“It’s very bad,” Will Dormann, senior principal vulnerability analyst, at security firm Tharros, told Ars. “Every unpatched ASP.NET web server is exploitable. One hundred percent reliable exploit code is publicly available. If a system wasn’t patched on the 8th, it should probably be considered already compromised.”\nResearchers have observed attackers exploiting the vulnerability to achieve multiple objectives, including:\n- Stealing cloud secrets and then replaying them to move into a target’s cloud environment, sometimes in as little as 15 minutes.\n- Extracting machineKey values in an attempt to plant a backdoor that allows for code execution even after a machine has been patched.\n- Installing Cobalt Strike beacons, custom malware, and cryptominers. Some of the custom .NET assemblies being installed are loaded directly into the IIS worker process to ensure code is executed in memory without leaving any files on the disk.\n- Deploying multiple ransomware families, including one known as Mallox.",
+    "autor_fonte": "Dan Goodin",
+    "site_fonte": "Ars Technica",
+    "imagem_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+    "imagem_arquivo": "imagens/software-critical-windows-vulnerability-is-under.jpg",
+    "imagem_credito": "Ars Technica",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "hardware",
+    "candidato": {
+      "id": "3c01b9930e11",
+      "titulo": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+      "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+      "resumo": "HP confirmed its EliteBook G3a will launch with a next-gen AMD CPU in the summer, finally putting a timeline for AMD's highly-anticipated Zen 6 rollout.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-10T15:02:43+00:00",
+      "coletado_em": "2026-12-10T15:18:36.035623+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/UEy49gQg6DwjVvfz44jXAT-1920-80.jpg",
+      "score": 6.224,
+      "cobertura": [
+        "https://www.techspot.com/news/114917-hp-confirms-laptops-featuring-amd-zen-6-mobile.html"
+      ]
+    },
+    "texto_fonte": "HP has confirmed that we'll see \"a next-generation AMD processor\" in its EliteBook X G3a by summer 2027. Although expected that HP would launch a flagship device with AMD's next-gen CPUs, this is the first confirmation we have of any timeline for the Zen 6 rollout. It sets up AMD's Zen 6 mobile release, codenamed Medusa Point, for some time between Computex and IFA next year.\nAMD first revealed its Zen 6 microarchitecture with EPYC Venice data center CPUs, which are rolling out to enterprise customers now. On the consumer front, crickets. Despite formerly unveiling Zen 6 in June, and teasing the architecture for even longer, AMD has made no mention of its plans for consumer Zen 6 CPUs, neither on desktop nor mobile. The timeline has been all the more confusing given the data center-first approach AMD has taken this year, breaking with the traditional way it releases CPUs in the Ryzen era.\nUnder normal circumstances, we usually see a new AMD microarchitecture show up for desktop every two years in the fall, at least going back to Zen 3 CPUs. Given the surge of AI demand and AMD's rapidly expanding enterprise business, that timeline has changed, creating a wave of speculation around when AMD plans to release its next-gen CPUs.\nNow, at the very least, we know that Medusa Point mobile chips will be available by summer of next year. It's possible HP is late to the game here, and Zen 6 mobile CPUs will launch sooner. However, the device in question is HP's EliteBook X G3a, its flagship business laptop, which is usually one of HP's vehicles for delivering the latest silicon to customers. In other words, this device is certainly on the list of laptops where we first expect to see Zen 6 CPUs.\nAs for desktops, it's hard to say. In the previous generation, AMD released its mobile Ryzen AI 300 and desktop Ryzen 9000 CPUs fairly close together, with mobile arriving in June 2024 and Ryzen 9000 following up in August. It's possible AMD follows a similar rollout for Zen 6, just a year delayed from its typical two-year cadence.\nThere's a slight wrinkle in that timeline, however, which is CES 2027. The annual trade show is arriving in a matter of weeks, and AMD has teased that it will show the \"next era of computing\" at the event. The keynote is headed by AMD's Jack Huynh, vice president and general manager of AMD's computing and graphics business, focused on consumer products. Although AMD is sure to talk plenty about AI at CES this year, Huynh is not the executive you send on stage to launch new data center products.\nSo, we expect to see something on the consumer front at CES from AMD, but it's not clear what exactly that will be. It's possible we get a look at desktop Zen 6 first, perhaps in a bid to outclass Intel's announced Nova Lake reveal at CES in the headlines pouring out of the show. Of course, we'll have a much clearer picture of how the consumer Zen 6 rollout will look following CES, regardless of whether it actually shows up in the keynote or not.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nAlongside the AMD tease, HP confirmed the EliteBook X G3i will launch with a Nova Lake processor from Intel, confirming a 70 TOPS NPU that had been previously rumored. HP didn't provide a release date for its Intel-powered EliteBook, though given the timing of its announcement, we expect to learn more in January at CES.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.",
+    "autor_fonte": "Jake Roach",
+    "site_fonte": "Tom's Hardware",
+    "imagem_url": "https://cdn.mos.cms.futurecdn.net/UEy49gQg6DwjVvfz44jXAT-2560-80.jpg",
+    "imagem_arquivo": "imagens/hardware-hp-confirms-next-gen-amd-zen-6-mobile-pr.jpg",
+    "imagem_credito": "Tom's Hardware",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "astrofisica",
+    "candidato": {
+      "id": "10738703c49c",
+      "titulo": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+      "url": "https://www.eso.org/public/news/eso2615/",
+      "resumo": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
+      "fonte": "ESO",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-10T08:00:00+00:00",
+      "coletado_em": "2026-12-10T15:18:36.036487+00:00",
+      "imagem_feed": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+      "score": 6.981,
+      "cobertura": [
+        "https://phys.org/news/2026-12-gas-youngest-dead-galaxy-deepens.html",
+        "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question"
+      ]
+    },
+    "texto_fonte": "Press Release\nGas found in youngest \"dead\" galaxy deepens cosmic mystery\n10 December 2026\nAstronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.\n\"It is like a fire that has gone out in a room full of firewood,\" says Antonio Pensabene, an astronomer at the Cosmic Dawn Center and DTU Space in Denmark who took part in the study accepted for publication in Astronomy & Astrophysics.\nDiscovered in 2024, the RUBIES-UDS-QG-z7 galaxy is extremely far away: we see it as it was when the Universe was just 700 million years old, or 5% of its age. This makes RUBIES-UDS-QG-z7 the youngest \"dead\" galaxy ever discovered (or, for astronomers, the earliest quiescent galaxy ever found). In the short time after it formed, it grew very massive very quickly, with the gas in it pulling together to form many stars. Then it mysteriously stopped.\n“A galaxy this massive should not have had time to grow and then shut down so early,” says study-leader Francesco Valentino, also an astronomer at the Cosmic Dawn Center and DTU Space. “Even more surprisingly, it hasn’t run out of gas. It just isn’t using it.”\nIf it has gas available, why did this galaxy stop forming stars? The new observations with ALMA, in which the European Southern Observatory (ESO) is a partner, provide some clues. The gas reservoir is substantial. However, most of the gas is not in the galaxy itself but in a huge cloud around it, extending some 40 times farther out than the galaxy’s stars.\nALMA, located in Chile’s Atacama Desert, also revealed signs that the gas in this cloud is moving away from the galaxy, suggesting that something pushed it out. Earlier observations with the James Webb Space Telescope, a joint mission of NASA, the European Space Agency and the Canadian Space Agency, had already hinted at this. “One suspect is a supermassive black hole at the galaxy’s centre, which may have blown much of the gas outwards in the past,” says Pensabene.\nLarge reservoirs of gas have been found in far-away galaxies before, but never in a \"dead\" distant galaxy like RUBIES-UDS-QG-z7. “Understanding how galaxies formed and evolved in the early Universe is part of understanding how we came to exist on our planet, in our own galaxy,” says co-author Andrea Weibel of the University of Geneva in Switzerland, now at the University of Hawai'i at Manoa, USA, who led the study that first identified the galaxy.\nThe gas may not stay away forever. According to the team, it is unlikely to escape the galaxy’s gravity and could fall back in, possibly reviving the galaxy and allowing it to form stars once again.\nMore information\nThis research was presented in a paper to appear in Astronomy & Astrophysics (doi:10.1051/0004-6361/202661551).\nThe team is composed of F. Valentino (Cosmic Dawn Center, Denmark [DAWN] and DTU Space, Technical University of Denmark, Denmark [DTU Space]), A. Pensabene (DAWN and DTU Space), A. Weibel (Department of Astronomy, University of Geneva, Switzerland [Geneva] and Institute for Astronomy, University of Hawai'i at Manoa, USA), A. de Graaff (Center for Astrophysics, Harvard & Smithsonian, USA and Max-Planck-Institut für Astronomie, Germany), D. J. Setton (Department of Astrophysical Sciences, Princeton University, USA [Princeton]), P. Oesch (Geneva, DAWN and Niels Bohr Institute, University of Copenhagen, Denmark [NBI]), G. Brammer (DAWN and NBI), W. M. Baker (DARK, NBI), R. Bezanson (Department of Physics and Astronomy and PITTPACC, University of Pittsburgh, USA), J. E. Greene (Princeton), K. E. Heintz (DAWN, DTU Space and NBI), K. Ito (DAWN and DTU Space), M. Lee (DAWN and DTU Space), J. Leja (Department of Astronomy & Astrophysics, Institute for Computational & Data Sciences and Institute for Gravitation and the Cosmos, The Pennsylvania State University, USA), J. Matthee (Institute of Science and Technology Austria, Austria), B. Wang (Princeton), K. E. Whitaker (Department of Astronomy, University of Massachusetts, USA and DAWN), C. C. Williams (NSF National Optical-Infrared Astronomy Research Laboratory, USA and Steward Observatory, University of Arizona, USA), and P. Zhu (朱芃佩) (DAWN, DTU Space and INAF-Osservatorio Astrofisico di Arcetri, Italy).\nThe Atacama Large Millimeter/submillimeter Array (ALMA), an international astronomy facility, is a partnership of ESO, the U.S. National Science Foundation (NSF) and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council (NSTC) in Taiwan and by NINS in cooperation with the Academia Sinica (AS) in Taiwan and the Korea Astronomy and Space Science Institute (KASI). ALMA construction and operations are led by ESO on behalf of its Member States; by the National Radio Astronomy Observatory (NRAO), managed by Associated Universities, Inc. (AUI), on behalf of North America; and by the National Astronomical Observatory of Japan (NAOJ) on behalf of East Asia. The Joint ALMA Observatory (JAO) provides the unified leadership and management of the construction, commissioning and operation of ALMA.\nThe European Southern Observatory (ESO) enables scientists worldwide to discover the secrets of the Universe for the benefit of all. We design, build and operate world-class observatories on the ground — which astronomers use to tackle exciting questions and spread the fascination of astronomy — and promote international collaboration for astronomy. Established as an intergovernmental organisation in 1962, today ESO is supported by 16 Member States (Austria, Belgium, Czechia, Denmark, France, Finland, Germany, Ireland, Italy, the Netherlands, Poland, Portugal, Spain, Sweden, Switzerland and the United Kingdom), along with the host state of Chile and with Australia as a Strategic Partner. ESO’s headquarters and its visitor centre and planetarium, the ESO Supernova, are located close to Munich in Germany, while the Chilean Atacama Desert, a marvellous place with unique conditions to observe the sky, hosts our telescopes. ESO operates three observing sites: La Silla, Paranal and Chajnantor. At Paranal, ESO operates the Very Large Telescope and its Very Large Telescope Interferometer, as well as survey telescopes such as VISTA. Also at Paranal, ESO will host and operate the south array of the Cherenkov Telescope Array Observatory, the world’s largest and most sensitive gamma-ray observatory. Together with international partners, ESO operates ALMA on Chajnantor, a facility that observes the skies in the millimetre and submillimetre range. At Cerro Armazones, near Paranal, we are building “the world’s biggest eye on the sky” — ESO’s Extremely Large Telescope. From our offices in Santiago, Chile we support our operations in the country and engage with Chilean partners and society.\nLinks\n- Research paper\n- Photos of ALMA\n- Videos of ALMA\n- For journalists: subscribe to receive our releases under embargo in your language\n- For scientists: got a story? Pitch your research\nContacts\nFrancesco Valentino\nCosmic Dawn Center and DTU Space, Technical University of Denmark\nLyngby, Denmark\nTel: +45 50157234\nEmail: fmava@dtu.dk\nAntonio Pensabene\nCosmic Dawn Center and DTU Space, Technical University of Denmark\nLyngby, Denmark\nTel: +45 71687443\nEmail: anpen@dtu.dk\nAndrea Weibel\nInstitute for Astronomy, University of Hawai'i at Manoa\nHonolulu, USA\nTel: +41 77 458 69 62\nEmail: aweibel@hawaii.edu\nAnna de Graaff\nCenter for Astrophysics, Harvard & Smithsonian, USA and Max-Planck-Institut für Astronomie\nHeidelberg, Germany\nEmail: degraaff@mpia.de\nBárbara Ferreira\nESO Media Manager\nGarching bei München, Germany\nTel: +49 89 3200 6670\nCell: +49 151 241 664 00\nEmail: press@eso.org\nOur use of Cookies\nWe use cookies that are essential for accessing our websites and using our services. We also use cookies to analyse, measure and improve our websites’ performance, to enable content sharing via social media and to display media content hosted on third-party platforms.\nESO Cookies Policy\nThe European Organisation for Astronomical Research in the Southern Hemisphere (ESO) is the pre-eminent intergovernmental science and technology organisation in astronomy. It carries out an ambitious programme focused on the design, construction and operation of powerful ground-based observing facilities for astronomy.\nThis Cookies Policy is intended to provide clarity by outlining the cookies used on the ESO public websites, their functions, the options you have for controlling them, and the ways you can contact us for additional details.\nWhat are cookies?\nCookies are small pieces of data stored on your device by websites you visit. They serve various purposes, such as remembering login credentials and preferences and enhance your browsing experience.\nCategories of cookies we use\nEssential cookies (always active): These cookies are strictly necessary for the proper functioning of our website. Without these cookies, the website cannot operate correctly, and certain services, such as logging in or accessing secure areas, may not be available; because they are essential for the website’s operation, they cannot be disabled.\nFunctional Cookies: These cookies enhance your browsing experience by enabling additional features and personalization, such as remembering your preferences and settings. While not strictly necessary for the website to function, they improve usability and convenience; these cookies are only placed if you provide your consent.\nAnalytics cookies: These cookies collect information about how visitors interact with our website, such as which pages are visited most often and how users navigate the site. This data helps us improve website performance, optimize content, and enhance the user experience; these cookies are only placed if you provide your consent. We use the following analytics cookies.\nMatomo Cookies:\nThis website uses Matomo (formerly Piwik), an open source software which enables the statistical analysis of website visits. Matomo uses cookies (text files) which are saved on your computer and which allow us to analyze how you use our website. The website user information generated by the cookies will only be saved on the servers of our IT Department. We use this information to analyze www.eso.org visits and to prepare reports on website activities. These data will not be disclosed to third parties.\nOn behalf of ESO, Matomo will use this information for the purpose of evaluating your use of the website, compiling reports on website activity and providing other services relating to website activity and internet usage.\nMatomo cookies settings:\nAdditional Third-party cookies on ESO websites: some of our pages display content from external providers, e.g. YouTube.\nSuch third-party services are outside of ESO control and may, at any time, change their terms of service, use of cookies, etc.\nYouTube: Some videos on the ESO website are embedded from ESO’s official YouTube channel. We have enabled YouTube’s privacy-enhanced mode, meaning that no cookies are set unless the user actively clicks on the video to play it. Additionally, in this mode, YouTube does not store any personally identifiable cookie data for embedded video playbacks. For more details, please refer to YouTube’s embedding videos information page.\nCookies can also be classified based on the following elements.\nRegarding the domain, there are:\n- First-party cookies, set by the website you are currently visiting. They are stored by the same domain that you are browsing and are used to enhance your experience on that site;\n- Third-party cookies, set by a domain other than the one you are currently visiting.\nAs for their duration, cookies can be:\n- Browser-session cookies, which are deleted when the user closes the browser;\n- Stored cookies, which stay on the user's device for a predetermined period of time.\nHow to manage cookies\nCookie settings: You can modify your cookie choices for the ESO webpages at any time by clicking on the link Cookie settings at the bottom of any page.\nIn your browser: If you wish to delete cookies or instruct your browser to delete or block cookies by default, please visit the help pages of your browser:\nPlease be aware that if you delete or decline cookies, certain functionalities of our website may be not be available and your browsing experience may be affected.\nYou can set most browsers to prevent any cookies being placed on your device, but you may then have to manually adjust some preferences every time you visit a site/page. And some services and functionalities may not work properly at all (e.g. profile logging-in, shop check out).\nUpdates to the ESO Cookies Policy\nThe ESO Cookies Policy may be subject to future updates, which will be made available on this page.\nAdditional information\nFor any queries related to cookies, please contact: pdprATesoDOTorg.\nAs ESO public webpages are managed by our Department of Communication, your questions will be dealt with the support of the said Department.",
+    "autor_fonte": null,
+    "site_fonte": "eso.org",
+    "imagem_url": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+    "imagem_arquivo": "imagens/astrofisica-gas-found-in-youngest-dead-galaxy-deepen.jpg",
+    "imagem_credito": "eso.org",
+    "imagem_licenca": "ESO — CC BY 4.0; manter crédito ESO",
+    "imagem_pagina": "https://www.eso.org/public/news/eso2615/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": []
+  },
+  {
+    "categoria": "quantica",
+    "candidato": {
+      "id": "2df7a2ba3da4",
+      "titulo": "A new protocol 'purifies' qubits to preserve their fragile states",
+      "url": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
+      "resumo": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponentially many combinations of 0s and 1s and in the future should be able to carry out far more complicated computations at much faster rates than today's classical computers can.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-10T18:20:01+00:00",
+      "coletado_em": "2026-12-11T02:38:29.033602+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-bits.jpg",
+      "score": 7.788,
+      "cobertura": [
+        "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
+        "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209"
+      ]
+    },
+    "texto_fonte": "A new protocol 'purifies' qubits to preserve their fragile states\nGet Instant Summarized Text (GIST)\nQuantum purity amplification uses symmetry across repeated preparations to reduce noise without prior knowledge of the state or noise. On superconducting processors, the protocol improved fidelity by up to about 10 percentage points using up to five copies of a two-qubit state.\nThis summary was automatically generated using AI. Full disclaimer\nQuantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponentially many combinations of 0s and 1s and in the future should be able to carry out far more complicated computations at much faster rates than today's classical computers can.\nBut qubits are also notoriously fragile. A qubit's interactions with its environment and with other qubits can generate noise that disrupts a qubit's value. Rooting out such noise is anything but straightforward: In another twist of quantum mechanics, any direct measurement of a qubit would cause its superposition to collapse. Dealing with noise has therefore been a central roadblock to advancing practical quantum computers.\nNow, physicists at MIT have developed a method to weed out noise and preserve the quantum state of one or more qubits without needing detailed knowledge of the noise or the underlying quantum state.\n\"We know there is a theoretical advantage to quantum computing. The only thing keeping us from seeing this advantage in the real world is noise,\" says study author Zhaoyi Li, a graduate student in MIT's Department of Physics.\nThe researchers call the new approach a \"quantum purity amplification\" (QPA) protocol, which they present in a paper appearing in PRX Quantum.\nThey liken the approach to comparing multiple blurry photos of the same scene. In each photo, the blur, or noise, may be slightly different, while the actual scene remains the same. By overlaying the photos, the sameness among them emerges out of the noise, amplifying the scene's \"pure\" form.\nThe researchers tested a small-scale version of the QPA protocol on IBM's superconducting quantum processors, which comprise 156 qubits. The team applied QPA to up to five copies of a two-qubit state on the IBM system and found the approach boosted the state's fidelity by up to about 10 percentage points.\nThough preliminary, the results demonstrate that QPA can be used in combination with other methods to efficiently reduce noise while preserving fragile quantum states. In principle, the method can be applied to quantum systems of arbitrary size, and the team plans to test the protocol on other platforms, including arrays of neutral atoms and trapped ions.\n\"We're contributing to a toolset of methods to reduce quantum noise,\" Li says. \"All these tools can be at hand, and you can stack them together to reduce noise and bring useful quantum computing closer to reality.\"\nThe study's MIT co-authors include Takuya Isogawa, a graduate student in nuclear science and engineering; Caio Silva '26, a recent graduate in physics; and Isaac Chuang, the Julius A. Stratton Professor in Electrical Engineering and Physics, along with former MIT postdoc Honghao Fu of Concordia University in Montreal.\nHammer time\nScientists are finding ways to physically realize qubits in the form of electrons, atoms and photons. Certain properties of these particles can be prepared in a quantum superposition, making them suitable candidates for qubits. But noise in one qubit can quickly cascade into errors across many qubits in unpredictable patterns that are nearly impossible to trace, let alone erase.\n\"For a system of several thousand atoms, the noise could become extremely complicated,\" Li says. \"The atoms could talk to each other when you don't want them to talk to each other, which could cause correlated errors.\"\nTo reduce noise, scientists have mainly applied quantum error correction, or QEC. This method protects a single qubit against noise by spreading its information across many qubits. To effectively implement QEC, scientists have to account for errors beginning before the qubits are prepared and continue doing so throughout the entire computation.\nQEC typically involves redesigning the quantum circuit—the instructions for preparing qubits and performing computations—to encode a logical qubit's information across many physical qubits. The method relies on carefully structured codes and requires the quantum state to be encoded before it can be protected.\nIn contrast, the MIT team found that quantum purity amplification could provide a more agnostic, one-size-fits-all approach to reducing quantum noise.\n\"It's sort of a big-hammer approach,\" Li says. \"The idea is that you're accepting the noise. After the computations are done, you synthesize the noisy states to remove the noise, as opposed to digging into the details of the computation.\"\nThe concept of quantum purity amplification has been around since the 1990s. Physicists then had toyed around with the idea of combining multiple noisy quantum states to produce a cleaner, purer state.\n\"There were indications this protocol would work, but beyond one or two qubits, no one knew the best possible way to do it,\" Li says.\nErasing blur\nIn their new study, the MIT team presents an efficient mathematical description of how to implement quantum purity amplification. As in the analogy of taking multiple photos of the same scene, the team's protocol calls for preparing the same quantum state multiple times. Each preparation may contain some random noise that is slightly different from the noise in the others. The protocol then brings together the noisy preparations of the same quantum state and preserves only what each preparation has in common.\n\"We can quantify what part of the quantum state is the same, what is different,\" Li explains. \"We just throw away the difference as noise, and we keep a purer snapshot. Crucially, the entire process preserves the quantum nature of the qubits, which can be used in another computation.\"\nAs a demonstration, the team applied the protocol to a practical quantum circuit. The researchers utilized IBM's Marrakesh and Boston superconducting processors—experimental quantum computing chips that each comprise 156 qubits. Each qubit is an artificial atom known as a transmon—a microscopic, fabricated superconducting circuit that exhibits multiple energy states, similar to electrons in an atom. The quantum chip is connected to the cloud, which researchers can tap into and upload their protocols to test how the chip's qubits might respond.\nLi and his colleagues uploaded the QPA protocol, which they implemented on five identical copies of a two-qubit state in the chip. The protocol presented the same general circuit, or a simple set of instructions for how each copy should be prepared. They assumed that, even when prepared in exactly the same way, each pair could experience different types and degrees of errors. To test the protocol under controlled conditions, the team also deliberately added varying amounts of noise.\nAfter each copy settled into what should be the same prepared quantum state, the protocol carried out a process of symmetrization, overlaying the copies on one another, like blurry photos of the same scene. The protocol then effectively erased the blur without having to know the exact nature of the noise or the quantum state of each copy.\n\"We're not directly measuring the state. We're just removing the bad information and not touching the good part,\" Li says. \"We boosted the fidelity by up to 10 percentage points or so.\"\n\"Quantum error correction engineers protection by construction, whereas purity amplification employs natural symmetries,\" says Chuang. \"It's rare that a decades-old question has such a clean answer, and rarer still that you can run it on today's machines.\"\nPublication details\nZhaoyi Li et al., Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility, PRX Quantum (2026). DOI: 10.1103/xk9x-3741\nThis story is republished courtesy of MIT News (web.mit.edu/newsoffice/), a popular site that covers news about MIT research, innovation and teaching.",
+    "autor_fonte": "Jennifer Chu",
+    "site_fonte": "Phys.org",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/quantum-bits.jpg",
+    "imagem_arquivo": "imagens/quantica-a-new-protocol-purifies-qubits-to-preser.jpg",
+    "imagem_credito": "Phys.org",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "computadores_pessoais",
+    "candidato": {
+      "id": "e5b30c0fcff3",
+      "titulo": "Nvidia Reflex 2 is finally here, improving latency on all RTX GPUs",
+      "url": "https://www.techspot.com/news/114915-nvidia-reflex-2-finally-here-improving-latency-all.html",
+      "resumo": "Nvidia Reflex 2 is now available in The Finals. The technology, which Nvidia claims can reduce input latency by up to 74%, supports RTX 20-series and newer GPUs, as well as all RTX Spark devices. Read Entire Article",
+      "fonte": "TechSpot",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-10T18:40:00+00:00",
+      "coletado_em": "2026-12-11T02:38:29.043105+00:00",
+      "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2021/01/2021-01-18-ts3_thumbs-21f.jpg",
+      "score": 5.662,
+      "cobertura": [
+        "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+        "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals"
+      ]
+    },
+    "texto_fonte": "In a nutshell: Nvidia first announced Reflex 2 and its new Frame Warp technology at CES 2025, but it took the company nearly two years to bring the feature to market. Frame Warp, which adjusts a game's camera position after a frame is rendered but before it reaches the display, is currently available in only one title, though more games are likely to adopt it soon.\nNvidia Reflex 2 is now available in The Finals. The technology, which Nvidia claims can reduce input latency by up to 74%, supports RTX 20-series and newer GPUs, as well as all RTX Spark devices.\nThe original Reflex has seen widespread adoption since its introduction in 2020. It can reduce latency – the time it takes for mouse or controller input to appear onscreen – by up to 50% by keeping the CPU's instructions in sync with the GPU's rendering pipeline. Although the technology primarily targets fast-paced competitive games, Reflex has virtually become a standard across the PC gaming landscape.\nReflex 2 aims to reduce latency even further by working between the rendering pipeline and the display. When a player moves the camera after the GPU has rendered a frame, the game typically has to wait until the next frame to reflect the new position, potentially wasting crucial milliseconds in fast-paced titles. To minimize this delay, Nvidia's new Frame Warp technology adjusts previously rendered frames to match the latest mouse or controller inputs before they reach the display.\nNvidia acknowledges that shifting already-rendered frames creates gaps containing scene details from the new perspective that haven't been rendered yet. To compensate, a predictive algorithm fills in the missing details using camera, color, and depth data.\nThe company claims that, on an RTX 5070 running in DLSS 4K Quality mode, Reflex 1 reduces latency from 50ms to 26ms, while Reflex 2 cuts it further to 13ms – a 74% improvement. However, unlike the original Reflex, Reflex 2 can also help in CPU-limited scenarios. For example, on an RTX 5090 running at 1080p, Frame Warp can reduce latency by around 21%, whereas Reflex 1 delivers no improvement.\nNvidia Reflex 2 is now available with the latest Nvidia drivers and the latest update for The Finals. Users can find it in the game's video settings menu under the label \"Nvidia Reflex Frame Warp,\" just below the Low Latency setting. Early footage from the technology's initial unveiling also showed it running in Valorant, suggesting that the game could be next. Nvidia says the public SDK is coming soon.",
+    "autor_fonte": "Daniel Sims",
+    "site_fonte": "TechSpot",
+    "imagem_url": "https://www.techspot.com/images2/news/ts3_thumbs/2021/01/2021-01-18-ts3_thumbs-21f.jpg",
+    "imagem_arquivo": "imagens/computadores_pessoais-nvidia-reflex-2-is-finally-here-improvin.jpg",
+    "imagem_credito": "TechSpot",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://www.techspot.com/news/114915-nvidia-reflex-2-finally-here-improving-latency-all.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "inteligencia_artificial",
+    "candidato": {
+      "id": "149684d94c8b",
+      "titulo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora",
+      "url": "https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/",
+      "resumo": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora Durante a HP Amplify Conference 2026 ,a HP apresentou sua nova estratégia para levar a inteligência artificial diretamente para o hardware , reduzindo a dependência da nuvem e ampliando o controle corporativo sobre dados sensíveis. Com foco em produtividade híbrida e processamento local, a fabricante renovou seu portfólio comercial e de alta performance para atender desde processamento mobile até cargas pesadas de engenharia. Entre os destaques anunciados, a companhia concentrou seus maiores esforços em duas frentes principais: a nova geração de notebooks e workstations equipados com chips Intel Core Ultra Series 4, AMD Ryzen AI Max PRO 400 e NVIDIA RTX Spark ; e a integração do Microsoft Copilot e da vetorização por IA diretamente em suas impressoras. Workstations e PCs prontos para IA Em hardware, os destaques são as workstations HP ZBook Ultra G3a 14 e Z2 Mini G3a , equipadas com chips AMD Ryzen AI Max PRO 400 e até 192 GB de memória unificada para rodar modelos locais ao lado de softwares 3D (como o Autodesk Fusion com agentes Perplexity). A linha corporativa ganha ainda os notebooks EliteBook X",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "software",
+        "hardware",
+        "computadores_pessoais",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-10T21:08:00+00:00",
+      "coletado_em": "2026-12-11T02:38:29.059633+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/1mw9lE4CMl7zqiFJXwvJnIIJdrw=/1200x675/smart/filters:format(webp):quality(85)/c0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg",
+      "score": 5.555,
+      "cobertura": []
+    },
+    "texto_fonte": "HP aposta em IA local com novos EliteBook, workstations AMD e Copilot na impressora\nPor Raphael Giannotti |\nDurante a HP Amplify Conference 2026,a HP apresentou sua nova estratégia para levar a inteligência artificial diretamente para o hardware, reduzindo a dependência da nuvem e ampliando o controle corporativo sobre dados sensíveis. Com foco em produtividade híbrida e processamento local, a fabricante renovou seu portfólio comercial e de alta performance para atender desde processamento mobile até cargas pesadas de engenharia.\nEntre os destaques anunciados, a companhia concentrou seus maiores esforços em duas frentes principais: a nova geração de notebooks e workstations equipados com chips Intel Core Ultra Series 4, AMD Ryzen AI Max PRO 400 e NVIDIA RTX Spark; e a integração do Microsoft Copilot e da vetorização por IA diretamente em suas impressoras.\nWorkstations e PCs prontos para IA\nEm hardware, os destaques são as workstations HP ZBook Ultra G3a 14 e Z2 Mini G3a, equipadas com chips AMD Ryzen AI Max PRO 400 e até 192 GB de memória unificada para rodar modelos locais ao lado de softwares 3D (como o Autodesk Fusion com agentes Perplexity). A linha corporativa ganha ainda os notebooks EliteBook X G3i com as CPUs Intel Core Ultra Series 4 (que ainda nem foram anunciadas) e o tablet ElitePad G2i, além da expansão empresarial com NVIDIA RTX Spark e da workstation ZGX Fury (com Blackwell GB300).\nImpressoras com IA\nNo segmento de impressão, a atualização HP for Microsoft Copilot permite que funcionários façam login na tela sensível ao toque das impressoras LaserJet para resumir, traduzir ou transcrever documentos escaneados e arquivos do OneDrive sem voltar ao PC. Já as impressoras de grande formato DesignJet e PageWide XL passam a converter plantas em papel diretamente para arquivos CAD editáveis via IA na nuvem, economizando até 80% do tempo de desenho.\nComplementando os anúncios, a HP apresentou ainda o HP IQ e o Project Clarity Beta, soluções multimodais que integram transferência rápida de arquivos entre PCs e Android e capturam anotações de reuniões e quadros brancos. A empresa também revelou o monitor QD-OLED Series 7 Pro de 34 polegadas, o mouse sem bateria HP 835M (recarregável via supercapacitor em três minutos) e ferramentas corporativas como o WXP AI Command e o HP Nexus (em parceria com a OpenAI) para governança de IA e suporte a parceiros.",
+    "autor_fonte": "Raphael Giannotti",
+    "site_fonte": "Canaltech",
+    "imagem_url": "https://tl.ctcdn.com.br/1mw9lE4CMl7zqiFJXwvJnIIJdrw=/1200x675/smart/filters:format(webp):quality(85)/c0c75d35-06de-4e1a-b4ea-8c00bd179cc6.jpeg",
+    "imagem_arquivo": "imagens/inteligencia_artificial-hp-aposta-em-ia-local-com-novos-eliteboo.jpg",
+    "imagem_credito": "Canaltech",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://canaltech.com.br/hardware/hp-aposta-em-ia-local-com-novos-elitebook-workstations-amd-e-copilot-na-impressora/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "energia_materiais",
+    "candidato": {
+      "id": "a7d41a9cce9e",
+      "titulo": "A perovskite solar cell built to last: Manufacturing method slows crystal growth to improve durability",
+      "url": "https://techxplore.com/news/2026-12-perovskite-solar-cell-built-method.html",
+      "resumo": "Solar cells made of thin-film crystalline semiconductors called perovskites are being widely investigated for next-generation energy harvesting applications. One of the biggest challenges is developing perovskite crystals that convert sunlight into electricity efficiently while remaining stable over time and under real-world conditions.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-10T21:00:08+00:00",
+      "coletado_em": "2026-12-11T02:38:29.047699+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-perovskite-solar-cel.jpg",
+      "score": 4.994,
+      "cobertura": []
+    },
+    "texto_fonte": "A perovskite solar cell built to last: Manufacturing method slows crystal growth to improve durability\nGet Instant Summarized Text (GIST)\nOctafluoronaphthalene slowed crystallization of formamidinium lead iodide without entering the lattice, reducing structural defects. Solar cells exceeded 25% power conversion efficiency and retained 97% of peak performance after more than three months at 85°C without encapsulation. Encapsulated cells maintained 98% of expected power output during eight months outdoors.\nThis summary was automatically generated using AI. Full disclaimer\nSolar cells made of thin-film crystalline semiconductors called perovskites are being widely investigated for next-generation energy harvesting applications. One of the biggest challenges is developing perovskite crystals that convert sunlight into electricity efficiently while remaining stable over time and under real-world conditions.\nPreviously, researchers have achieved stable crystal formation by adding positively charged ions (cations) to the perovskite material formamidinium lead iodide (FAPbI3). These cations guide the formation of stable crystal lattices at a chemical level, but they can never be distributed perfectly evenly throughout the mixture. This compositional variability leads to tiny irregularities in the crystal lattice that, over time, act as seeds for degradation.\nNow, researchers in the Photovoltaics and Thin Film Electronics Laboratory (PV-lab) in EPFL's School of Engineering, led by Christophe Ballif, have reported a new approach to stable perovskite crystal formation that uses a pure form of FAPbI3. Rather than relying on a mixture of stabilizing cations, the researchers investigated several different compounds, notably octafluoronaphthalene (OCFP). With its larger molecular structure, OCFP guides slower, more stable crystal formation without becoming integrated into the lattice itself.\nThe resulting devices achieve solar conversion efficiencies of over 25% while demonstrating unprecedented long-term durability compared with that of state-of-the-art perovskite technologies. The research has been published in Science, and the authors have filed for a patent for their innovation.\nEight months of stable rooftop performance\nThe researchers tested their devices in experiments at the PV-lab, based at EPFL's Neuchatel campus. Even without protective layers (encapsulation), the 0.1 cm2 device retained 97% of its average peak performance over more than three months at a temperature of 85°C.\nTo test the technology's potential for scale-up and commercial deployment, other experiments in collaboration with researchers at CSEM focused on larger, industry-standard perovskite \"minimodules.\" After over two months of continuous operation at 75°C, 4 cm2 encapsulated minimodules lost less than 4% of their initial power conversion efficiency.\n\"This result is among the highest stability reported to date for single-junction perovskite devices and minimodules,\" says PV-lab scientist and first author Mostafa Othman. \"More importantly, it shows that material stability can be engineered to regulate crystallization and suppress structural defects.\"\nFinally, the team installed three encapsulated solar cells on a rooftop in Berlin, Germany, for eight months. The devices maintained 98% of their expected power output throughout the trial, meaning they displayed minimal performance loss even under real weather conditions.\nThe authors are now exploring how their new stabilization method can be integrated into scalable multi-junction photovoltaic devices that combine perovskites and silicon and can reach efficiencies of over 30%.\n\"Our approach establishes a new benchmark for the development of efficient, durable and bankable perovskite photovoltaic technologies,\" says PV-lab team leader Christian Wolff.\nPublication details\nMostafa Othman et al., Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics, Science (2026). DOI: 10.1126/science.aee1827. www.science.org/doi/10.1126/science.aee1827",
+    "autor_fonte": "Ecole Polytechnique Federale de Lausanne",
+    "site_fonte": "Tech Xplore",
+    "imagem_url": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-perovskite-solar-cel.jpg",
+    "imagem_arquivo": "imagens/energia_materiais-a-perovskite-solar-cell-built-to-last-ma.jpg",
+    "imagem_credito": "Tech Xplore",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://techxplore.com/news/2026-12-perovskite-solar-cell-built-method.html",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  },
+  {
+    "categoria": "ciberseguranca",
+    "candidato": {
+      "id": "e6aedd8e6266",
+      "titulo": "Nestlé confirma ataque hacker que atingiu dados de funcionários e clientes",
+      "url": "https://olhardigital.com.br/2026/12/10/seguranca/nestle-confirma-ataque-hacker-que-atingiu-dados-de-funcionarios-e-clientes/",
+      "resumo": "A empresa investiga o incidente, orienta possíveis afetados contra fraudes e afirma que suas operações continuam funcionando normalmente O post Nestlé confirma ataque hacker que atingiu dados de funcionários e clientes apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-10T14:06:10+00:00",
+      "coletado_em": "2026-12-10T15:18:36.052940+00:00",
+      "imagem_feed": null,
+      "score": 3.419,
+      "cobertura": []
+    },
+    "texto_fonte": "A Nestlé confirmou nesta quinta-feira (10) que sofreu um ataque hacker que permitiu o acesso não autorizado a dados de funcionários, consumidores e parceiros comerciais.\nA multinacional suíça afirma que adotou medidas para conter o incidente e que suas operações continuam funcionando normalmente.\nSegundo a companhia, especialistas externos em segurança cibernética foram contratados para investigar o ataque e avaliar a extensão do acesso indevido às informações. Até o momento, porém, a empresa não revelou quais dados foram acessados, quantas pessoas podem ter sido afetadas nem quando ocorreu a invasão.\nInvestigação e falta de detalhes\nA confirmação veio três dias depois de a Nestlé informar que investigava indícios de um incidente de segurança cibernética. Na segunda-feira (7), a companhia afirmou que ainda não tinha condições de comentar o caso e que não havia identificado impactos em suas atividades. O Olhar Digital já havia noticiado a investigação inicial da empresa.\nAs primeiras informações sobre o possível ataque foram divulgadas após uma publicação de um portal francês especializado em segurança digital, segundo a agência de notícias suíça Keystone-SDA.\nA Nestlé também informou que está notificando as autoridades competentes e, quando necessário, as pessoas que possam ter sido afetadas.\nEm comunicado, declarou: “A empresa leva essa situação muito a sério e lamenta a preocupação que isso possa causar”.\nRecomendações contra fraudes\nDiante do incidente, a multinacional recomendou que consumidores e outras pessoas potencialmente afetadas fiquem atentos a tentativas de fraude. Entre as orientações estão:\n- Desconfiar de e-mails, mensagens de texto e ligações inesperadas que solicitem senhas ou informações de pagamento;\n- Evitar clicar em links suspeitos;\n- Não abrir anexos enviados por remetentes desconhecidos ou não confiáveis.\nA Nestlé afirmou que continua reforçando seus sistemas de segurança para proteger informações corporativas e dados pessoais. A investigação segue em andamento, e a empresa pretende divulgar novas atualizações conforme surgirem informações sobre o caso.\nAtaques também atingiram empresas em outros países\nAlém do caso da Nestlé, outros ataques cibernéticos afetaram companhias de diferentes setores na segunda-feira (7).\nNa Coreia do Sul, a fabricante de baterias LG Energy Solution, fornecedora da Tesla, suspendeu a produção em suas 15 unidades espalhadas pelo mundo após identificar um ataque no domingo (6). A empresa desligou seus sistemas de rede para evitar danos maiores e iniciou uma operação de emergência para restabelecer as atividades.\nAté a atualização mais recente, dez unidades haviam retomado a produção: sete nos Estados Unidos e outras três na China e na Polônia. As demais aguardavam verificações de segurança. A companhia não confirmou vazamento de dados pessoais ou de clientes.\nOutra empresa do grupo LG também identificou problemas. A LG CNS encontrou sinais de possíveis invasões em sistemas de computadores baseados em nuvem que opera para outras companhias do conglomerado. Como medida preventiva, bloqueou o acesso aos sistemas afetados.\nNo Japão, a empresa de software WHI Holdings, apoiada pelo fundo Bain Capital, desistiu de realizar sua oferta pública inicial de ações (IPO) para concentrar esforços na resposta a um ataque.\nNa África do Sul, a operadora estatal de logística Transnet teve cinco terminais de contêineres afetados durante o fim de semana. Já o banco britânico Standard Chartered informou que havia restabelecido serviços bancários por celular em mercados como Singapura e Hong Kong, após suspender temporariamente operações pela internet e por aplicativos em diferentes países.",
+    "autor_fonte": "Valdir Antonelli",
+    "site_fonte": "Olhar Digital",
+    "imagem_url": "https://olhardigital.com.br/wp-content/uploads/2026/12/nestle-1.jpg",
+    "imagem_arquivo": "imagens/ciberseguranca-nestle-confirma-ataque-hacker-que-atingi.jpg",
+    "imagem_credito": "Olhar Digital",
+    "imagem_licenca": "© do veículo/autor original — uso SOMENTE com autorização ou como referência; considere substituir por imagem livre (NASA, ESA, Wikimedia, banco próprio)",
+    "imagem_pagina": "https://olhardigital.com.br/2026/12/10/seguranca/nestle-confirma-ataque-hacker-que-atingiu-dados-de-funcionarios-e-clientes/",
+    "status": "falhou",
+    "erro": "claude-cli: Claude Code CLI não instalado (npm i -g @anthropic-ai/claude-code) | gemini: GEMINI_API_KEY não definida (crie grátis em https://aistudio.google.com/apikey)",
+    "artigo": null,
+    "backend": null,
+    "alertas_automaticos": [
+      "Imagem protegida por direitos autorais do veículo de origem: confirmar autorização ou substituir por imagem livre antes de publicar."
+    ]
+  }
+]
