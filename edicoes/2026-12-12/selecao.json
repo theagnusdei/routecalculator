@@ -1,0 +1,773 @@
+{
+  "medicina": [
+    {
+      "id": "c2f8ce9f16b9",
+      "titulo": "Routine HIV care can also help patients manage high blood pressure",
+      "url": "https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html",
+      "resumo": "In Africa, people with HIV are living much longer due to expanded access to antiretroviral therapy. However, this increase in life expectancy is accompanied by a rise in other chronic conditions, including cardiovascular disease (CVD), such as heart attack, stroke, heart failure and peripheral arterial disease.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-12T02:00:03+00:00",
+      "coletado_em": "2026-12-12T02:29:07.247591+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-lagosnigeria.jpg",
+      "score": 5.995,
+      "cobertura": []
+    },
+    {
+      "id": "bd4455f1e431",
+      "titulo": "Q&A: Researcher discusses statistical methods for studying what health data cannot show directly",
+      "url": "https://medicalxpress.com/news/2026-12-qa-discusses-statistical-methods-health.html",
+      "resumo": "In a new thesis from Karolinska Institutet, statistical methods have been developed for health data in which important parts of the disease process are never observed directly, such as when a cancer starts, and in which what gets recorded depends on earlier test results. The methods were applied to data from PSA testing for prostate cancer in Stockholm and to survival data in which some patients are cured. The research was completed by Ph.D. student Birzhan Akynkozhayev at the Department of Medical Epidemiology and Biostatistics.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-11T19:40:06+00:00",
+      "coletado_em": "2026-12-12T02:29:07.247591+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/health-data-1.jpg",
+      "score": 5.899,
+      "cobertura": []
+    },
+    {
+      "id": "e583f9f363c2",
+      "titulo": "The promise—and potential perils—of peptides",
+      "url": "https://medicalxpress.com/news/2026-12-potential-perils-peptides.html",
+      "resumo": "Peptides are the latest buzzword in health and wellness. The U.S. Department of Health and Human Services recently relaxed its enforcement rules, allowing compounding pharmacies to produce and distribute six peptides that have not been approved by the Food and Drug Administration (FDA).",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-12T00:20:04+00:00",
+      "coletado_em": "2026-12-12T02:29:07.247591+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/peptides-1.jpg",
+      "score": 5.816,
+      "cobertura": []
+    },
+    {
+      "id": "d1cdf2bfdf75",
+      "titulo": "Genetic study of idiopathic nephrotic syndrome reveals new path toward precision medicine",
+      "url": "https://medicalxpress.com/news/2026-12-genetic-idiopathic-nephrotic-syndrome-reveals.html",
+      "resumo": "Genetic testing in patients with idiopathic nephrotic syndrome (INS) uncovered hidden inherited causes of disease, identified patients at higher risk of kidney failure and helped predict serious complications such as blood clots and heart disease.",
+      "fonte": "Medical Xpress",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "medicina"
+      ],
+      "publicado": "2026-12-11T22:40:06+00:00",
+      "coletado_em": "2026-12-12T02:29:07.247591+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/genetic-study-of-idiop.jpg",
+      "score": 5.654,
+      "cobertura": []
+    }
+  ],
+  "biologia": [
+    {
+      "id": "be0ba8d25c05",
+      "titulo": "Hornbills swallow fruit other birds can't, helping Asia's tropical forests regrow",
+      "url": "https://phys.org/news/2026-12-hornbills-swallow-fruit-birds-asia.html",
+      "resumo": "Scientists at the National University of Singapore (NUS) have found that the loss of threatened fruit-eating birds could significantly undermine the natural recovery of tropical forests. By examining the ecological roles of fruit-eating birds worldwide, the team revealed that many threatened species perform unique seed-dispersal functions that other birds may not be able to replace, highlighting the importance of protecting these birds to support forest regeneration.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-11T19:40:01+00:00",
+      "coletado_em": "2026-12-12T02:29:07.248831+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/threatened-fruit-eatin.jpg",
+      "score": 4.899,
+      "cobertura": []
+    },
+    {
+      "id": "a25d32757130",
+      "titulo": "Wild worms reveal how collective behavior evolves",
+      "url": "https://phys.org/news/2026-12-wild-worms-reveal-behavior-evolves.html",
+      "resumo": "Many animals gather into groups: European starlings form huge flocks in the sky, while army ants march by the thousands across the forest floor. But within each species, not all animals group the same way. The question then becomes: How did these differences come about? In other words, what is the mechanism of evolution in the collective behavior of a species?",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-11T19:00:03+00:00",
+      "coletado_em": "2026-12-12T02:29:07.248831+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/wild-worms-reveal-how.jpg",
+      "score": 4.848,
+      "cobertura": []
+    },
+    {
+      "id": "2b0bfd993bf0",
+      "titulo": "Individuals make the difference: How animal behavior shapes nature",
+      "url": "https://phys.org/news/2026-12-individuals-difference-animal-behavior-nature.html",
+      "resumo": "A new article led by Senckenberg researchers and the Swiss Ornithological Institute shows how individual behavioral differences among animals of the same species influence ecological processes.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-11T22:40:02+00:00",
+      "coletado_em": "2026-12-12T02:29:07.248831+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/northern-nutcrackers.jpg",
+      "score": 4.654,
+      "cobertura": []
+    },
+    {
+      "id": "bbe1c7a09a57",
+      "titulo": "This gene makes roller pigeons do backflips",
+      "url": "https://www.sciencenews.org/article/glrx2-gene-roller-pigeons-backflips",
+      "resumo": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "biologia"
+      ],
+      "publicado": "2026-12-11T16:00:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.465141+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_TS_roller-pigeons_main-still.jpg?w=800",
+      "score": 4.591,
+      "cobertura": []
+    }
+  ],
+  "robotica": [
+    {
+      "id": "e7e142fa6c8e",
+      "titulo": "The hidden data problem holding back physical AI",
+      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "resumo": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-11T22:37:08+00:00",
+      "coletado_em": "2026-12-12T02:29:07.250070+00:00",
+      "imagem_feed": null,
+      "score": 5.0,
+      "cobertura": []
+    },
+    {
+      "id": "83ac555cda44",
+      "titulo": "Why cataract surgery is an eye-opening challenge for robots",
+      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+      "resumo": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-11T18:52:13+00:00",
+      "coletado_em": "2026-12-12T02:29:07.250070+00:00",
+      "imagem_feed": null,
+      "score": 4.188,
+      "cobertura": []
+    },
+    {
+      "id": "2b842a9ca22a",
+      "titulo": "Q&A: Robotics—after a decade of action, looking ahead to interaction",
+      "url": "https://techxplore.com/news/2026-12-qa-robotics-decade-action-interaction.html",
+      "resumo": "Manipulation is a core problem that the next decade of robotics is poised to solve, according to leading researchers, but they argue that the control approaches that enabled two-legged walking won't be enough on their own.",
+      "fonte": "Tech Xplore",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-10T21:00:04+00:00",
+      "coletado_em": "2026-12-11T16:18:59.421342+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-roboticsafter-a-dec.jpg",
+      "score": 3.914,
+      "cobertura": []
+    },
+    {
+      "id": "c6304d57258f",
+      "titulo": "How Hai Robotics doubled its contracted robots in three months",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "resumo": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+      "fonte": "The Robot Report",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "robotica"
+      ],
+      "publicado": "2026-12-10T23:49:12+00:00",
+      "coletado_em": "2026-12-11T16:18:59.421178+00:00",
+      "imagem_feed": null,
+      "score": 3.829,
+      "cobertura": []
+    }
+  ],
+  "software": [
+    {
+      "id": "6c8c8716d832",
+      "titulo": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "resumo": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
+      "fonte": "InfoQ",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-11T12:00:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.421593+00:00",
+      "imagem_feed": "https://res.infoq.com/news/2026/12/gitlab-19-6-ai-governance/en/headerimage/generatedHeaderImage-1796134451142.jpg",
+      "score": 5.066,
+      "cobertura": []
+    },
+    {
+      "id": "0a944b29ee42",
+      "titulo": "Zorin OS 18.2: distro Linux para quem quer sair do Windows tem nova versão",
+      "url": "https://tecnoblog.net/noticias/zorin-os-18-2-distro-linux-para-quem-quer-sair-do-windows-tem-nova-versao/",
+      "resumo": "Zorin OS 18.2 chega com kernel Linux 7.0, base no Ubuntu e Wine 11 para executar softwares do Windows. Zorin OS 18.2: distro Linux para quem quer sair do Windows tem nova versão",
+      "fonte": "Tecnoblog",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "software",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-11T18:04:13+00:00",
+      "coletado_em": "2026-12-12T02:29:07.263675+00:00",
+      "imagem_feed": "https://files.tecnoblog.net/wp-content/uploads/2026/12/zorin-os-18-2.jpg",
+      "score": 4.98,
+      "cobertura": []
+    },
+    {
+      "id": "df5b8031f3cd",
+      "titulo": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "resumo": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "fonte": "Ars Technica",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-11T21:21:37+00:00",
+      "coletado_em": "2026-12-12T02:29:07.250576+00:00",
+      "imagem_feed": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
+      "score": 4.838,
+      "cobertura": []
+    },
+    {
+      "id": "5d38188ee47a",
+      "titulo": "[$] Better response time on heterogeneous systems",
+      "url": "https://lwn.net/Articles/1112689/",
+      "resumo": "The Linux CPU scheduler is the result of the work of developers over decades, always trying to ensure that the right processes receive the CPU time they need without delay. The rotating staircase deadline scheduler attempt by Con Kolivas, the completely fair scheduler , the EEVDF scheduler , and the extensible scheduler class all have focus on picking the correct task to run. But how a task runs is also important for responsiveness, especially on today's complex CPUs. This series from Qais Yousef is aimed at ensuring that latency-sensitive tasks not only run quickly, but that they run on the correct CPU, operating at at the right frequency as well.",
+      "fonte": "LWN.net",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "software"
+      ],
+      "publicado": "2026-12-11T15:04:35+00:00",
+      "coletado_em": "2026-12-11T16:18:59.422150+00:00",
+      "imagem_feed": null,
+      "score": 4.585,
+      "cobertura": []
+    }
+  ],
+  "hardware": [
+    {
+      "id": "9d148cb0de1b",
+      "titulo": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
+      "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang",
+      "resumo": "“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Rep. Rick Crawford (R-Ark.) told reporters.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-11T12:27:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.422633+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/T852C88xRTReipSMdogf2K-1920-80.png",
+      "score": 6.089,
+      "cobertura": [
+        "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "https://www.techspot.com/news/114933-dont-think-ceo-lawmakers-slam-jensen-huang-following.html"
+      ]
+    },
+    {
+      "id": "3c01b9930e11",
+      "titulo": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+      "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+      "resumo": "HP confirmed its EliteBook G3a will launch with a next-gen AMD CPU in the summer, finally putting a timeline for AMD's highly-anticipated Zen 6 rollout.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-10T15:02:43+00:00",
+      "coletado_em": "2026-12-11T16:18:59.422633+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/UEy49gQg6DwjVvfz44jXAT-1920-80.jpg",
+      "score": 5.458,
+      "cobertura": [
+        "https://www.techspot.com/news/114917-hp-confirms-laptops-featuring-amd-zen-6-mobile.html"
+      ]
+    },
+    {
+      "id": "6c8a2e6226ba",
+      "titulo": "Final Fantasy 7 Revelation no PC vai exigir um SSD inteiro; veja requisitos",
+      "url": "https://canaltech.com.br/games/final-fantasy-7-revelation-no-pc-veja-requisitos-para-jogar/",
+      "resumo": "Final Fantasy 7 Revelation no PC vai exigir um SSD inteiro; veja requisitos A terceira e última parte do remake de Final Fantasy 7, chamada de Revelation, chega em abril de 2027 e a versão de PC já ganhou os requisitos de sistema completos. Enquanto a recomendação de hardware é algo semelhante ao que vimos em Rebirth, o que chama a atenção mesmo é o espaço de armazenamento exigido: mais de 200 GB . Com pouca diferença nos requisitos de placas de vídeo, dá para imaginar que Revelation não deve ser tão distante de Rebirth em termos gráficos, embora a segunda parte do remake tenha sido amplamente criticada pela falta de um sistema de iluminação mais avançado e problemas de stuttering, questões resolvidas pela comunidade com mods. Requisito mínimo para rodar Final Fantasy 7 Revelation Assim como já acontecia em FF7 Rebirth, a Square Enix recomenda placas de vídeo mainstream de várias gerações passadas como o mínimo para jogar em 1080p, com preset gráfico no baixo e a 30 FPS . Em termos de CPUs, houve um leve aumento nas indicações. Requisito mínimo para rodar Final Fantasy 7 Revelation Processador Intel Core i5-8400 / AMD Ryzen 5 3600 Placa de vídeo NVIDIA GeForce RTX 2060 / AMD Radeon",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "hardware",
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-11T18:15:00+00:00",
+      "coletado_em": "2026-12-12T02:29:07.267009+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/zQQ9aJt_AvApelyB6xLkN7a2jv0=/1200x675/smart/filters:format(webp):quality(85)/be23eceb-a17f-4d4c-a8c8-c29a9ad533ac.jpg",
+      "score": 5.343,
+      "cobertura": []
+    },
+    {
+      "id": "d71d2c99acc9",
+      "titulo": "Novo recurso do DirectX 12 vai extrair mais desempenho de IA de GPUs atuais",
+      "url": "https://canaltech.com.br/hardware/novo-recurso-do-directx-12-vai-extrair-mais-desempenho-de-ia-de-gpus-atuais/",
+      "resumo": "Novo recurso do DirectX 12 vai extrair mais desempenho de IA de GPUs atuais A Microsoft não quer ser a culpada por impedir o potencial total do hardware em inferência e treinamento de IA. Por isso, ela está desenvolvendo o DirectX Compute Graph Compiler (DXCGC), uma tecnologia integrada ao DirectX 12 projetada para extrair significativamente mais desempenho de inteligência artificial das placas de vídeo e processadores já existentes. Segundo engenheiros da empresa, cargas de trabalho de aprendizado de máquina costumam atingir apenas entre 5% e 10% do desempenho teórico anunciado pela fabricante do hardware devido a gargalos na movimentação constante de dados entre a memória e as unidades de processamento. O DXCGC atua otimizando automaticamente essas cargas de trabalho para o chip, combinando múltiplos cálculos para reduzir transferências desnecessárias de memória e elevar a eficiência. Desenvolvido em parceria com AMD, NVIDIA, Intel e Qualcomm para criar uma base unificada de aceleração de IA no Windows, o compilador está em fase de testes privados desde setembro de 2026 e deve ganhar uma prévia pública no início de 2027 . Além de acelerar assistentes locais e softwares de edição ",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware",
+        "inteligencia_artificial",
+        "software"
+      ],
+      "publicado": "2026-12-11T14:04:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.443267+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/1JPYeC7_zGpvpnfkkHizd9Mw_wQ=/1200x675/smart/filters:format(webp):quality(85)/96d6dd89-eac7-44d6-8774-ce7ad2159281.jpeg",
+      "score": 5.076,
+      "cobertura": []
+    }
+  ],
+  "astrofisica": [
+    {
+      "id": "10738703c49c",
+      "titulo": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+      "url": "https://www.eso.org/public/news/eso2615/",
+      "resumo": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
+      "fonte": "ESO",
+      "peso_fonte": 1.0,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-10T08:00:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.423617+00:00",
+      "imagem_feed": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+      "score": 6.472,
+      "cobertura": [
+        "https://phys.org/news/2026-12-gas-youngest-dead-galaxy-deepens.html",
+        "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question"
+      ]
+    },
+    {
+      "id": "937db0a32f8d",
+      "titulo": "Every space and sci-fi game at The Game Awards 2026",
+      "url": "https://www.space.com/entertainment/space-games/every-space-and-sci-fi-game-at-the-game-awards-2026",
+      "resumo": "Another year and another batch of good-looking space and sci-fi games worth keeping tabs on after gaming's biggest night.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-11T14:00:22+00:00",
+      "coletado_em": "2026-12-11T16:18:59.424536+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/9amwfsvnjqFMVnvK4c53yT-1920-80.jpg",
+      "score": 5.373,
+      "cobertura": [
+        "https://canaltech.com.br/games/12-anuncios-surpreendentes-do-the-game-awards-2026/",
+        "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/"
+      ]
+    },
+    {
+      "id": "070f12e11bbd",
+      "titulo": "Watch the Geminid meteor shower peak online with these free livestreams",
+      "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
+      "resumo": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-11T18:00:00+00:00",
+      "coletado_em": "2026-12-12T02:29:07.252632+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/aQy3RRbgQB8JBafJZey9bK-1920-80.jpg",
+      "score": 5.125,
+      "cobertura": [
+        "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+      ]
+    },
+    {
+      "id": "1ee03c85cec5",
+      "titulo": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
+      "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
+      "resumo": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
+      "fonte": "Space.com",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "astrofisica"
+      ],
+      "publicado": "2026-12-10T22:00:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.424536+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/4RZsexBMCmheS8VNsdppGd-1920-80.png",
+      "score": 4.786,
+      "cobertura": [
+        "https://www.eso.org/public/news/eso2615/"
+      ]
+    }
+  ],
+  "quantica": [
+    {
+      "id": "7dfc2548662e",
+      "titulo": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+      "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+      "resumo": "Insider Brief Alice & Bob has been selected to join Phase 2 of PROQCIMA, France’s national programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates advancing to the programme’s competition phase, which will focus on experimental quantum error correction and algorithmic demonstrations on logical qubits. During Phase 1, Alice […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-11T19:30:52+00:00",
+      "coletado_em": "2026-12-12T02:29:07.253021+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-12_00-29.png",
+      "score": 6.037,
+      "cobertura": []
+    },
+    {
+      "id": "beb398bf6136",
+      "titulo": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine",
+      "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+      "resumo": "Insider Brief IonQ researchers estimate that 19 linked trapped-ion processors could complete certain quantum simulations as quickly as a single processor using the same underlying design. The modeled system had 418 logical qubits and matched the single processor’s speed at about 2,100 entangled pairs per second per module at 97.6% fidelity. The 19-module design required […]",
+      "fonte": "The Quantum Insider",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-11T12:59:35+00:00",
+      "coletado_em": "2026-12-11T16:18:59.424946+00:00",
+      "imagem_feed": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-7.52.09-AM.png",
+      "score": 5.117,
+      "cobertura": []
+    },
+    {
+      "id": "2df7a2ba3da4",
+      "titulo": "A new protocol 'purifies' qubits to preserve their fragile states",
+      "url": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
+      "resumo": "Quantum computers store information in quantum bits, or qubits. Whereas today's classical bits represent information as one of two values, a single qubit, under the weird laws of quantum mechanics, can exist in superpositions of 0 and 1. An array of qubits, then, can be in a superposition of exponentially many combinations of 0s and 1s and in the future should be able to carry out far more complicated computations at much faster rates than today's classical computers can.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-10T18:20:01+00:00",
+      "coletado_em": "2026-12-11T16:18:59.425310+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-bits.jpg",
+      "score": 4.862,
+      "cobertura": []
+    },
+    {
+      "id": "884800c7457e",
+      "titulo": "Chaotic quantum systems could make the most precise stopwatches",
+      "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+      "resumo": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part—a hallmark of quantum chaos. Even so, a small part of the system can act as a \"stopwatch\" if its state changes often enough to tell one moment apart from the next.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "quantica"
+      ],
+      "publicado": "2026-12-11T20:20:06+00:00",
+      "coletado_em": "2026-12-12T02:29:07.253225+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/chaotic-quantum-system.jpg",
+      "score": 4.452,
+      "cobertura": []
+    }
+  ],
+  "computadores_pessoais": [
+    {
+      "id": "040d655849ab",
+      "titulo": "Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd",
+      "resumo": "You can save $1,500 on this Skytech gaming PC with an RTX 5090 and 9800X3D, along with 32GB of DDR5 RAM and a 2TB SSD, now priced at just $8,099.99.",
+      "fonte": "Tom's Hardware",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais",
+        "hardware"
+      ],
+      "publicado": "2026-12-11T11:04:16+00:00",
+      "coletado_em": "2026-12-11T16:18:59.422633+00:00",
+      "imagem_feed": "https://cdn.mos.cms.futurecdn.net/KsTWL3MrKcaQ2No6Li5iqL-1920-80.png",
+      "score": 4.521,
+      "cobertura": []
+    },
+    {
+      "id": "6c995226835b",
+      "titulo": "The PC hardware crisis could spark a golden age of software",
+      "url": "https://www.pcworld.com/article/3309112/the-pc-hardware-crisis-could-usher-in-a-golden-age-of-software.html",
+      "resumo": "For decades, one of the easiest ways to make your PC’s software run better was to throw more hardware at it. Slap some more RAM in your computer. Buy a faster graphics card. Upgrade to an SSD. The relentless march of PC hardware gave software developers plenty of breathing room to add new features and functionality, even if the software itself became increasingly bloated along the way. Well, have you seen RAM prices lately? The AI industry’s voracious appetite for memory is wreaking havoc on practically every corner of the PC ecosystem, and things are going to get worse before they get better. Last week, analysts at IDC predicted that PC shipments would plummet another 11 percent in 2027, to their lowest levels since 2005, with relief from the memory crisis not expected until the second half of 2028. It’s a miserable time to be a PC enthusiast. But if developers can no longer count on us buying faster hardware to make their software run better, the hardware crisis might wind up being one of the best things to happen to PC software in years. Making Windows 11 better Back in June, Microsoft CEO Satya Nadella made a fascinating admission in an interview with Stratechery . When Ben Tho",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-10T14:00:43+00:00",
+      "coletado_em": "2026-12-11T16:18:59.426107+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/12/3309112-0-12892200-1796911243-pcw08_Gaming-Setup_RGBeci.jpg?quality=50&strip=all",
+      "score": 4.443,
+      "cobertura": []
+    },
+    {
+      "id": "a8fbce434f6b",
+      "titulo": "\"I don't think he should be CEO\": Lawmakers slam Jensen Huang following closed-door hearing",
+      "url": "https://www.techspot.com/news/114933-dont-think-ceo-lawmakers-slam-jensen-huang-following.html",
+      "resumo": "That quote came from Texas Republican Pat Fallon, who told reporters he was \"saddened\" by Huang's answers after Thursday's classified hearing before the House Intelligence Committee. Read Entire Article",
+      "fonte": "TechSpot",
+      "peso_fonte": 0.7,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-11T14:46:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.430910+00:00",
+      "imagem_feed": "https://www.techspot.com/images2/news/ts3_thumbs/2026/12/2026-12-11-ts3_thumbs-e31.jpg",
+      "score": 4.416,
+      "cobertura": [
+        "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang"
+      ]
+    },
+    {
+      "id": "d101544a3736",
+      "titulo": "Best 5 VPNs for streaming Netflix and other services",
+      "url": "https://www.pcworld.com/article/618517/best-vpn-for-streaming-netflix.html",
+      "resumo": "VPNs are best known for protecting your privacy online, but they’re also one of the most useful tools for streaming. Whether you’re traveling abroad, trying to access content from another country, or simply looking to avoid regional restrictions, a good VPN can open up libraries on services such as Netflix, Disney+, Hulu, Max, BBC iPlayer, Amazon Prime Video, and more. Of course, not every VPN is up to the challenge. Streaming platforms actively work to detect and block VPN traffic, and many services struggle to maintain reliable access or deliver the speeds needed for smooth HD and 4K viewing. To find the VPNs that actually work, I tested the top providers for streaming performance, reliability, and their ability to access streaming services around the world. The VPNs below proved to be the best options for unlocking content while still delivering a fast, headache-free streaming experience. Why you should trust PCWorld for VPN reviews and buying advice: Here at PCWorld we’ve been testing computer hardware, software, and services since the 1980s. As reviewers and users of PC hardware and software, we put every product through its paces using rigorous benchmarking and hands-on evalu",
+      "fonte": "PCWorld",
+      "peso_fonte": 0.8,
+      "categorias": [
+        "computadores_pessoais"
+      ],
+      "publicado": "2026-12-11T17:00:00+00:00",
+      "coletado_em": "2026-12-12T02:29:07.254067+00:00",
+      "imagem_feed": "https://www.pcworld.com/wp-content/uploads/2026/09/618517-0-23081400-1790184634-Netflix-Hintergrund.jpg?quality=50&strip=all",
+      "score": 4.356,
+      "cobertura": []
+    }
+  ],
+  "inteligencia_artificial": [
+    {
+      "id": "f8d3f37b3e12",
+      "titulo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
+      "url": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+      "resumo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Você já deve ter percebido como a inteligência artificial vem contribuindo para diversas áreas, e não é diferente na astronomia. Com o Claude, modelo de IA generativa da Anthropic, cientistas identificaram um possível planeta anão — mas, claro, confirmaram a detecção por outros meios antes de divulgar a descoberta. Agora conhecido como TESS TNO-2, o planeta anão foi, na verdade, identificado de forma independente por Nolan Koblischke , pesquisador da Universidade de Toronto, e uma equipe de cientistas, sendo que ambos usaram uma inteligência artificial para a detecção. Com base no brilho, os pesquisadores estimam que o mundo em questão tem cerca de 900 km de diâmetro, o equivalente a 30% do tamanho de Plutão . Além disso, ele parece estar a uma distância duas vezes maior que aquela de Plutão. Planeta anão Segundo Koblische, há cerca de 20 candidatos a planetas anões com aproximadamente 300 km de diâmetro, mas só um deles foi identificado nos últimos cinco anos. Para o autor, é possível que os outros ficaram “escondidos” em determinadas áreas da nossa galáxia, onde há tantas estrelas que torna-se difí",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "biologia",
+        "hardware",
+        "astrofisica",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-11T21:00:00+00:00",
+      "coletado_em": "2026-12-12T02:29:07.267009+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/mBkfYYuZbz4wwkwiBHxrlIl47rs=/1200x675/smart/filters:format(webp):quality(85)/29775db9-4492-4bdb-8689-9f442e3775af.jpg",
+      "score": 5.557,
+      "cobertura": []
+    },
+    {
+      "id": "704abe9d6f54",
+      "titulo": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "resumo": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger pattern. This spring, Elon Musk’s xAI (since renamed SpaceXAI) told a federal court in Colorado that every choice in building Grok is an expressive act, and that Grok’s outputs are protected speech. When Grok praised Hitler last summer, xAI said the posts came from a code update independent of the model, and the apology appeared under Grok’s own name. When the output causes harm, the companies deny responsibility. It is the machine’s doing , or a product no sensible person would rely on, or the user’s misuse. When a state or a plaintiff would hold the company to account , the same output beco",
+      "fonte": "IEEE Spectrum",
+      "peso_fonte": 0.95,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-11T13:06:01+00:00",
+      "coletado_em": "2026-12-11T16:18:59.432564+00:00",
+      "imagem_feed": "https://spectrum.ieee.org/media-library/human-hand-and-robot-hand-holding-balanced-scales.jpg?id=68858998&width=980",
+      "score": 5.073,
+      "cobertura": []
+    },
+    {
+      "id": "45498801eed1",
+      "titulo": "An AI ‘smellorator’ serves up made-to-order scents",
+      "url": "https://www.sciencenews.org/article/ai-smellorator-scents",
+      "resumo": "When asked for the smell of a participant's beach honeymoon or sister's hug, an AI model crafted custom scents that wafted out of a companion device.",
+      "fonte": "Science News",
+      "peso_fonte": 0.9,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-11T14:00:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.465141+00:00",
+      "imagem_feed": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_KH_smellerator_main.jpg?w=800",
+      "score": 4.972,
+      "cobertura": []
+    },
+    {
+      "id": "8ac5eb328e38",
+      "titulo": "Spectacular Geminid meteor shower will peak in intensity this weekend",
+      "url": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "This weekend, the Geminid meteor shower will reach full intensity and the conveniently waxing crescent moon will reduce light pollution and boost visibility",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-11T06:00:00+00:00",
+      "coletado_em": "2026-12-11T16:18:59.464059+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323735996.jpg",
+      "score": 4.963,
+      "cobertura": [
+        "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams"
+      ]
+    }
+  ],
+  "energia_materiais": [
+    {
+      "id": "9dd0d6e3f8ab",
+      "titulo": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
+      "url": "https://techxplore.com/news/2026-12-solar-cells-loosen-powered-electrodes.html",
+      "resumo": "Insights from the field of photovoltaics regarding charge-selective contacts are broadening the options for next-generation photoelectrodes. This is demonstrated by a new study from HZB.",
+      "fonte": "Phys.org",
+      "peso_fonte": 0.75,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-11T19:00:08+00:00",
+      "coletado_em": "2026-12-12T02:29:07.259546+00:00",
+      "imagem_feed": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-approach-to-bett.jpg",
+      "score": 4.848,
+      "cobertura": []
+    },
+    {
+      "id": "f8d3f37b3e12",
+      "titulo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
+      "url": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+      "resumo": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Você já deve ter percebido como a inteligência artificial vem contribuindo para diversas áreas, e não é diferente na astronomia. Com o Claude, modelo de IA generativa da Anthropic, cientistas identificaram um possível planeta anão — mas, claro, confirmaram a detecção por outros meios antes de divulgar a descoberta. Agora conhecido como TESS TNO-2, o planeta anão foi, na verdade, identificado de forma independente por Nolan Koblischke , pesquisador da Universidade de Toronto, e uma equipe de cientistas, sendo que ambos usaram uma inteligência artificial para a detecção. Com base no brilho, os pesquisadores estimam que o mundo em questão tem cerca de 900 km de diâmetro, o equivalente a 30% do tamanho de Plutão . Além disso, ele parece estar a uma distância duas vezes maior que aquela de Plutão. Planeta anão Segundo Koblische, há cerca de 20 candidatos a planetas anões com aproximadamente 300 km de diâmetro, mas só um deles foi identificado nos últimos cinco anos. Para o autor, é possível que os outros ficaram “escondidos” em determinadas áreas da nossa galáxia, onde há tantas estrelas que torna-se difí",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "biologia",
+        "hardware",
+        "astrofisica",
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-11T21:00:00+00:00",
+      "coletado_em": "2026-12-12T02:29:07.267009+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/mBkfYYuZbz4wwkwiBHxrlIl47rs=/1200x675/smart/filters:format(webp):quality(85)/29775db9-4492-4bdb-8689-9f442e3775af.jpg",
+      "score": 4.557,
+      "cobertura": []
+    },
+    {
+      "id": "089c5d9c0b0e",
+      "titulo": "Fusion reactor in China smashes duration power record",
+      "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "resumo": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
+      "fonte": "New Scientist",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-11T15:32:05+00:00",
+      "coletado_em": "2026-12-11T16:18:59.464059+00:00",
+      "imagem_feed": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323742661.jpg",
+      "score": 4.412,
+      "cobertura": []
+    },
+    {
+      "id": "acb6ecc6e089",
+      "titulo": "Leapmotor B10 ganha versão elétrica topo de linha com recarga em 18 min",
+      "url": "https://canaltech.com.br/carros/leapmotor-b10-ganha-versao-eletrica-topo-de-linha-com-recarga-em-18-min/",
+      "resumo": "Leapmotor B10 ganha versão elétrica topo de linha com recarga em 18 min Resumo: Uma nova versão do Leapmotor B10 estreou no Brasil . Chamada Design EV, a versão totalmente elétrica do SUV já está disponível para pré-reserva para quem desembolsar R$ 189.990 , valor R$ 7.000 acima da opção de entrada Comfort EV. A nova configuração vai ter as primeiras unidades entregues no início de 2027. Com a chegada do elétrico, a linha nacional do B10 passa a contar com as opções Design REEV (R$ 179.990), Comfort EV (R$ 182.990) e Design EV (R$ 189.990) . O principal avanço da nova versão está na adoção de uma bateria maior e recarga mais rápida, que corrige a limitação de alcance do modelo básico. Outra novidade é a bateria do B10 Design EV, que troca o conjunto de 56,2 kWh por uma bateria de fosfato de ferro-lítio (LFP) de 67,1 kWh . Com isso, a autonomia homologada pelo Programa Brasileiro de Etiquetagem Veicular (PBEV) salta de 288 km para 339 km. Como é o Leapmotor B10 elétrico A potência de recarga rápida em corrente contínua subiu de 140 kW para 168 kW , o que permite recuperar de 30% a 80% da carga em 18 minutos; o carregador em corrente alternada, por sua vez, permanece em 11 kW. Na mec",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "inteligencia_artificial",
+        "energia_materiais"
+      ],
+      "publicado": "2026-12-11T23:31:00+00:00",
+      "coletado_em": "2026-12-12T02:29:07.267009+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/0AFsODxVoxGWQcfIjRLb-I7xba0=/1200x675/smart/filters:format(webp):quality(85)/ba712802-0f97-4acb-8f99-972fe8a23d2f.jpg",
+      "score": 4.285,
+      "cobertura": []
+    }
+  ],
+  "ciberseguranca": [
+    {
+      "id": "f6e39d4af18d",
+      "titulo": "Hackers mantêm acesso a servidores Windows mesmo após atualização",
+      "url": "https://olhardigital.com.br/2026/12/11/seguranca/hackers-mantem-acesso-a-servidores-windows-mesmo-apos-atualizacao/",
+      "resumo": "Falha permite invadir servidores, roubar credenciais e instalar programas maliciosos, incluindo mineradores de criptomoedas e ransomware O post Hackers mantêm acesso a servidores Windows mesmo após atualização apareceu primeiro em Olhar Digital .",
+      "fonte": "Olhar Digital",
+      "peso_fonte": 0.65,
+      "categorias": [
+        "software",
+        "computadores_pessoais",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-12T01:31:33+00:00",
+      "coletado_em": "2026-12-12T02:29:07.262660+00:00",
+      "imagem_feed": null,
+      "score": 4.342,
+      "cobertura": []
+    },
+    {
+      "id": "e217e8084ae4",
+      "titulo": "Jogo do Ano 2026: GTA 6 vence o The Game Awards e leva 8 prêmios",
+      "url": "https://canaltech.com.br/games/gta-6-vence-jogo-do-ano-the-game-awards-2026/",
+      "resumo": "Jogo do Ano 2026: GTA 6 vence o The Game Awards e leva 8 prêmios GTA 6 foi eleito como o Melhor Jogo do Ano na noite desta quinta-feira (10) no The Game Awards 2026. Além disso, a megaprodução da Rockstar Games faturou outras 7 estatuetas e se consolidou como o grande vencedor da noite de celebrações promovida por Geoff Keighley . Mesmo tendo sido lançado na véspera do prazo máximo para ser elegível ao TGA 2026, GTA 6 levou os prêmios de Melhor Direção de Jogo, Melhor Narrativa, Melhor Trilha Sonora, Melhor Design de Áudio, Melhor Jogo de Ação/Aventura, Melhor Performance/Atuação (para Manni L. Perez) e Voz dos Jogadores. A única indicação que o game não conquistou foi a de Melhor Direção de Arte, que foi para The Legend of Zelda: Ocarina of Time Remake. A trajetória até aqui ajuda a entender o peso do prêmio. Foram 13 anos desde GTA V, dois adiamentos e uma série de vazamentos que chegaram a virar caso de polícia. Segundo a Take-Two, o jogo vendeu 32,5 milhões de cópias antes do lançamento e arrecadou US$ 3,79 bilhões nas primeiras 24 horas , contra os US$ 815,7 milhões de GTA V no mesmo intervalo em 2013. GTA 6 mereceu ser o grande vencedor do TGA O principal argumento a favor de",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-11T04:17:48+00:00",
+      "coletado_em": "2026-12-11T16:18:59.443267+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/O45-H9Fcw1kkidaIu5BFynAdGKM=/1200x675/smart/filters:format(webp):quality(85)/ae84a864-eccc-43ce-9a47-6176d5edb56e.png",
+      "score": 4.155,
+      "cobertura": [
+        "https://www.space.com/entertainment/space-games/every-space-and-sci-fi-game-at-the-game-awards-2026"
+      ]
+    },
+    {
+      "id": "67c7edf77cdb",
+      "titulo": "Linha Realme 17 tem preços vazados; versão Ultra pode custar mais de R$ 5 mil",
+      "url": "https://canaltech.com.br/smartphone/linha-realme-17-tem-precos-vazados-versao-ultra-pode-custar-mais-de-r-5-mil/",
+      "resumo": "Linha Realme 17 tem preços vazados; versão Ultra pode custar mais de R$ 5 mil A linha Realme 17 teve seus possíveis preços revelados antes do lançamento. De acordo com um novo vazamento, a série terá três modelos principais, e o mais avançado deles, o Realme 17 Ultra , pode custar o equivalente a R$ 5,6 mil no mercado indiano. Além dos preços, as informações divulgadas também dão uma ideia do que esperar das especificações de cada aparelho, com detalhes sobre os chipsets e as combinações de memória RAM e armazenamento interno. O Realme 17 Ultra, que já teve sua existência confirmada pela fabricante, deve ser equipado com o chipset Snapdragon 8 Gen 5. Segundo o informante, a marca pretende posicionar o aparelho como um smartphone gamer. Ele terá 12 GB de RAM com opções de 256 GB ou 512 GB de armazenamento interno e será vendido nas cores Ultra Silver (prata) e Ultra Red (vermelho). Já o Realme 17 Pro, que já teve especificações vazadas nas últimas semanas, deve contar com o chipset Snapdragon 7 Gen 4, apesar de rumores anteriores apontarem para o MediaTek Dimensity 7300 . O modelo terá versões de 8 GB ou 12 GB de RAM, ambas com 256 GB de armazenamento interno. Por fim, o Realme 17 5",
+      "fonte": "Canaltech",
+      "peso_fonte": 0.6,
+      "categorias": [
+        "astrofisica",
+        "ciberseguranca",
+        "computadores_pessoais",
+        "hardware",
+        "inteligencia_artificial"
+      ],
+      "publicado": "2026-12-11T13:27:55+00:00",
+      "coletado_em": "2026-12-11T16:18:59.443267+00:00",
+      "imagem_feed": "https://tl.ctcdn.com.br/519PFIbx7RG-t9b1tITBzEOS-a0=/1200x675/smart/filters:format(webp):quality(85)/31989519-efab-4af9-a64a-8063f0531926.jpg",
+      "score": 3.543,
+      "cobertura": []
+    },
+    {
+      "id": "548024698358",
+      "titulo": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "resumo": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+      "fonte": "Krebs on Security",
+      "peso_fonte": 0.85,
+      "categorias": [
+        "ciberseguranca"
+      ],
+      "publicado": "2026-12-11T13:07:34+00:00",
+      "coletado_em": "2026-12-11T16:18:59.434419+00:00",
+      "imagem_feed": null,
+      "score": 3.474,
+      "cobertura": []
+    }
+  ]
+}
